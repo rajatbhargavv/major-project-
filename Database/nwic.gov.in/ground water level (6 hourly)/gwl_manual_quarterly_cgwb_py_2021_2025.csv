@@ -1,0 +1,202 @@
+SlNo,Station,Agency,State LGD Code,State,District LGD Code,District,Tehsil,Block,Village,River,Basin,Tributary,Subtributary,SubSubtributary,Local River,Latitude,Longitude,RL_MSL,Data Acquisition Time,Groundwater Level Quarterly Manual (meter)
+1,Bandurlanka-DW13,CGWB,34,Puducherry,9999,Yanam,Yanam Taluk,Yanam,Yanam,-,-,-,-,-,-,16.73027778,82.21388889,,10-01-2021 00:00,2.85
+2,Bandurlanka-DW13,CGWB,34,Puducherry,9999,Yanam,Yanam Taluk,Yanam,Yanam,-,-,-,-,-,-,16.73027778,82.21388889,,31-08-2021 06:00,2.68
+3,Bandurlanka-DW13,CGWB,34,Puducherry,9999,Yanam,Yanam Taluk,Yanam,Yanam,-,-,-,-,-,-,16.73027778,82.21388889,,30-11-2021 06:00,2.09
+4,Bandurlanka-DW13,CGWB,34,Puducherry,9999,Yanam,Yanam Taluk,Yanam,Yanam,-,-,-,-,-,-,16.73027778,82.21388889,,30-01-2022 07:00,3.29
+5,Bandurlanka-DW13,CGWB,34,Puducherry,9999,Yanam,Yanam Taluk,Yanam,Yanam,-,-,-,-,-,-,16.73027778,82.21388889,,20-05-2022 06:00,3.46
+6,Bandurlanka-DW13,CGWB,34,Puducherry,9999,Yanam,Yanam Taluk,Yanam,Yanam,-,-,-,-,-,-,16.73027778,82.21388889,,20-08-2022 06:00,2.45
+7,Bandurlanka-DW13,CGWB,34,Puducherry,9999,Yanam,Yanam Taluk,Yanam,Yanam,-,-,-,-,-,-,16.73027778,82.21388889,,01-11-2022 06:00,2.44
+8,Karaikal DW,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.93222000,79.83139000,,20-05-2023 00:00,3
+9,Karaikal DW,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.93222000,79.83139000,,30-08-2023 00:00,3.4
+10,Karaikal DW,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.93222000,79.83139000,,30-05-2024 00:00,2.73
+11,Karaikal DW,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.93222000,79.83139000,,30-08-2024 00:00,3.68
+12,Karaikal DW,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.93222000,79.83139000,,30-11-2024 00:00,2.12
+13,KARAI KOVILPATHU,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.98242000,79.82070000,,30-05-2024 00:00,11.82
+14,KARAI KOVILPATHU,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.98242000,79.82070000,,30-08-2024 00:00,12.97
+15,KARUVADUKUPPAM_1,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.97230400,79.81321200,,30-05-2024 00:00,33.06
+16,KARUVADUKUPPAM_2,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.97230400,79.81321200,,30-05-2024 00:00,35.11
+17,Katterikuppam,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Katterikuppam,-,-,-,-,-,-,12.00000000,79.70000000,,30-08-2022 06:00,2.21
+18,Kattukuppam,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Kattukuppam,-,-,-,-,-,-,11.80000000,79.78333333,,10-01-2021 00:00,0.82
+19,Kattukuppam,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Kattukuppam,-,-,-,-,-,-,11.80000000,79.78333333,,31-08-2021 06:00,2.05
+20,Kattukuppam,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Kattukuppam,-,-,-,-,-,-,11.80000000,79.78333333,,30-11-2021 06:00,0.83
+21,Kattukuppam,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Kattukuppam,-,-,-,-,-,-,11.80000000,79.78333333,,30-01-2022 07:00,1.6
+22,Kattukuppam,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Kattukuppam,-,-,-,-,-,-,11.80000000,79.78333333,,30-05-2022 06:00,2.01
+23,Kattukuppam,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Kattukuppam,-,-,-,-,-,-,11.80000000,79.78333333,,30-08-2022 06:00,2.21
+24,Kattukuppam,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Kattukuppam,-,-,-,-,-,-,11.80000000,79.78333333,,30-11-2022 06:00,1.06
+25,Kattukuppam,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Kattukuppam,-,-,-,-,-,-,11.80000000,79.78333333,,20-01-2023 10:00,0.82000005
+26,Kattukuppam,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Kattukuppam,-,-,-,-,-,-,11.80000000,79.78333333,,31-05-2023 00:00,1.37
+27,Kattukuppam,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Kattukuppam,-,-,-,-,-,-,11.80000000,79.78333333,,30-08-2023 00:00,1.6
+28,Kattukuppam,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Kattukuppam,-,-,-,-,-,-,11.80000000,79.78333333,,10-11-2023 00:00,1.3199999
+29,Kattukuppam,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Kattukuppam,-,-,-,-,-,-,11.80000000,79.78333333,,10-01-2024 00:00,1.22
+30,Kattukuppam,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Kattukuppam,-,-,-,-,-,-,11.80000000,79.78333333,,30-05-2024 00:00,1.5
+31,Kilakasakudi,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kilakasakudi,-,-,-,-,-,-,10.93333333,79.84166667,,10-01-2021 00:00,0.81
+32,Kilakasakudi,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kilakasakudi,-,-,-,-,-,-,10.93333333,79.84166667,,31-08-2021 06:00,3.15
+33,Kilakasakudi,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kilakasakudi,-,-,-,-,-,-,10.93333333,79.84166667,,30-11-2021 06:00,1.2
+34,Kilakasakudi,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kilakasakudi,-,-,-,-,-,-,10.93333333,79.84166667,,20-01-2023 10:00,2.32
+35,Kilakasakudi,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kilakasakudi,-,-,-,-,-,-,10.93333333,79.84166667,,20-05-2023 00:00,2.06
+36,Kilakasakudi,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kilakasakudi,-,-,-,-,-,-,10.93333333,79.84166667,,30-08-2023 00:00,2.46
+37,Kilakasakudi,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kilakasakudi,-,-,-,-,-,-,10.93333333,79.84166667,,10-11-2023 00:00,1.56
+38,Kilakasakudi,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kilakasakudi,-,-,-,-,-,-,10.93333333,79.84166667,,30-05-2024 00:00,1.8
+39,Kilakasakudi,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kilakasakudi,-,-,-,-,-,-,10.93333333,79.84166667,,30-08-2024 00:00,2.25
+40,Kilakasakudi,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kilakasakudi,-,-,-,-,-,-,10.93333333,79.84166667,,30-11-2024 00:00,0.86
+41,Kottucherry,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kottucherry,-,-,-,-,-,-,10.95833333,79.81666667,,10-01-2021 00:00,0.7
+42,Kottucherry,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kottucherry,-,-,-,-,-,-,10.95833333,79.81666667,,31-08-2021 06:00,4.1
+43,Kottucherry,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kottucherry,-,-,-,-,-,-,10.95833333,79.81666667,,30-11-2021 06:00,2.5
+44,Kottucherry,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kottucherry,-,-,-,-,-,-,10.95833333,79.81666667,,20-01-2023 10:00,3.65
+45,Kottucherry,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kottucherry,-,-,-,-,-,-,10.95833333,79.81666667,,20-05-2023 00:00,2.9
+46,Kottucherry,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kottucherry,-,-,-,-,-,-,10.95833333,79.81666667,,30-08-2023 00:00,3.7
+47,Kottucherry,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kottucherry,-,-,-,-,-,-,10.95833333,79.81666667,,10-11-2023 00:00,2.6000001
+48,Kottucherry,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kottucherry,-,-,-,-,-,-,10.95833333,79.81666667,,30-05-2024 00:00,2.05
+49,Kottucherry,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kottucherry,-,-,-,-,-,-,10.95833333,79.81666667,,30-08-2024 00:00,3.61
+50,Kottucherry,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Kottucherry,-,-,-,-,-,-,10.95833333,79.81666667,,30-11-2024 00:00,1.22
+51,Madagadipattu,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Madagadipattu,-,-,-,-,-,-,11.92500000,79.63333333,,30-05-2022 06:00,24.72
+52,MANAMEDU_1,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.80883400,79.68706000,,30-05-2024 00:00,27.36
+53,MANAMEDU_1,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.80883400,79.68706000,,30-11-2024 00:00,24.75
+54,MANAMEDU_2,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.80883400,79.68706000,,30-05-2024 00:00,26.85
+55,Manapattu EW,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.79917000,79.77472000,,30-08-2023 00:00,22
+56,Manapattu EW,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.79917000,79.77472000,,30-05-2024 00:00,22.85
+57,Manapattu EW,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.79917000,79.77472000,,30-08-2024 00:00,21.1
+58,Manapattu EW,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.79917000,79.77472000,,30-11-2024 00:00,20.1
+59,Manapattu EW_1,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.79920000,79.77470000,13.60,20-01-2023 10:00,17
+60,Manapattu OW,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.79917000,79.77472000,,30-08-2023 00:00,5.48
+61,Manapattu OW,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.79917000,79.77472000,,30-05-2024 00:00,5.05
+62,Manapattu OW,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.79917000,79.77472000,,30-08-2024 00:00,4.72
+63,Manapattu OW,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.79917000,79.77472000,,30-11-2024 00:00,4.1
+64,Manapattu OW_1,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.79920000,79.77470000,13.60,20-01-2023 10:00,3.6599998
+65,Mangalam1,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.92555556,79.73611111,,10-01-2021 00:00,22.84
+66,Mangalam1,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.92555556,79.73611111,,31-08-2021 06:00,20.97
+67,Mangalam1,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.92555556,79.73611111,,30-11-2021 06:00,21.03
+68,Mangalam1,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.92555556,79.73611111,,30-01-2022 07:00,21.72
+69,Mangalam1,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.92555556,79.73611111,,30-05-2022 06:00,23.74
+70,Mangalam1,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.92555556,79.73611111,,30-08-2022 06:00,19.17
+71,Mangalam1,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.92555556,79.73611111,,30-11-2022 06:00,18.5
+72,Mangalam1,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.92555556,79.73611111,,31-05-2023 00:00,22.27
+73,Mangalam1,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.92555556,79.73611111,,30-08-2023 00:00,24.26
+74,Mangalam1,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.92555556,79.73611111,,10-11-2023 00:00,17.81
+75,Mangalam1,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.92555556,79.73611111,,10-01-2024 00:00,17.5
+76,Mangalam1,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.92555556,79.73611111,,30-05-2024 00:00,20.7
+77,Mangalam1,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.92555556,79.73611111,,30-08-2024 00:00,17.44
+78,Mangalam1,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.92555556,79.73611111,,30-11-2024 00:00,23.029999
+79,Mangalam1_1,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.92560000,79.73610000,10.70,20-01-2023 10:00,18.9
+80,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,10-01-2021 00:00,23.75
+81,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,31-08-2021 06:00,21.8
+82,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-11-2021 06:00,22.33
+83,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-01-2022 07:00,20.15
+84,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-05-2022 06:00,22.86
+85,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-08-2022 06:00,18.6
+86,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-11-2022 06:00,18.2
+87,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,20-01-2023 10:00,18.65
+88,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,31-05-2023 00:00,17.92
+89,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-08-2023 00:00,22.4
+90,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,10-11-2023 00:00,17.81
+91,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,10-01-2024 00:00,17.6
+92,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-05-2024 00:00,20.6
+93,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-08-2024 00:00,18.16
+94,Mangalam2,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-11-2024 00:00,25.5
+95,Mangalam3,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,10-01-2021 00:00,27.9
+96,Mangalam3,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,31-08-2021 06:00,27
+97,Mangalam3,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-11-2021 06:00,24.64
+98,Mangalam3,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-01-2022 07:00,21.98
+99,Mangalam3,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-05-2022 06:00,23.71
+100,Mangalam3,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-11-2022 06:00,22.59
+101,Mangalam3,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,20-01-2023 10:00,17.859999
+102,Mangalam3,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,31-05-2023 00:00,17.76
+103,Mangalam3,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-08-2023 00:00,24.87
+104,Mangalam3,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,10-11-2023 00:00,24.3
+105,Mangalam3,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,10-01-2024 00:00,22
+106,Mangalam3,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-05-2024 00:00,25.96
+107,Mangalam3,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-08-2024 00:00,24.56
+108,Mangalam4,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,10-01-2021 00:00,25.56
+109,Mangalam4,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,31-08-2021 06:00,20.8
+110,Mangalam4,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-11-2021 06:00,22.85
+111,Mangalam4,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-01-2022 07:00,20.04
+112,Mangalam4,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-05-2022 06:00,24.85
+113,Mangalam4,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-08-2022 06:00,22.71
+114,Mangalam4,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-11-2022 06:00,21.45
+115,Mangalam4,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,20-01-2023 10:00,22.15
+116,Mangalam4,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,31-05-2023 00:00,24.94
+117,Mangalam4,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-08-2023 00:00,17.8
+118,Mangalam4,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,10-11-2023 00:00,23.869999
+119,Mangalam4,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,10-01-2024 00:00,21.5
+120,Mangalam4,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-05-2024 00:00,25.46
+121,Mangalam4,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-08-2024 00:00,24.03
+122,Mangalam5,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,10-01-2021 00:00,22.79
+123,Mangalam5,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-11-2021 06:00,20.25
+124,Mangalam5,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-01-2022 07:00,17.42
+125,Mangalam5,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-05-2022 06:00,20.68
+126,Mangalam5,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-08-2022 06:00,19.85
+127,Mangalam5,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-11-2022 06:00,19.04
+128,Mangalam5,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,20-01-2023 10:00,21.4
+129,Mangalam5,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,31-05-2023 00:00,24.63
+130,Mangalam5,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-08-2023 00:00,17.69
+131,Mangalam5,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Mangalam,-,-,-,-,-,-,11.89222222,79.73611111,,30-08-2024 00:00,21.67
+132,M.N.Kuppam,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.90000000,79.81667000,,01-01-2023 00:00,5.65
+133,M.N.Kuppam,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.90000000,79.81667000,,31-05-2023 00:00,5.05
+134,M.N.Kuppam,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.90000000,79.81667000,,30-08-2023 00:00,6.95
+135,M.N.Kuppam,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.90000000,79.81667000,,10-01-2024 00:00,5.4
+136,M.N.Kuppam,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.90000000,79.81667000,,30-05-2024 00:00,7.3
+137,M.N.Kuppam,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.90000000,79.81667000,,30-08-2024 00:00,6.6
+138,M.N.Kuppam,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.90000000,79.81667000,,30-11-2024 00:00,6.63
+139,Nedungadu,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Nedungadu,-,-,-,-,-,-,10.97500000,79.77500000,,10-01-2021 00:00,1.75
+140,PILLAICHAVADI,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,12.01464400,79.85024400,,30-05-2024 00:00,45.51
+141,PILLAICHAVADI,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,12.01464400,79.85024400,,30-11-2024 00:00,45.86
+142,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,10-01-2021 00:00,2.73
+143,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,31-08-2021 06:00,3.71
+144,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,30-11-2021 06:00,2.3
+145,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,30-01-2022 07:00,2.49
+146,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,30-05-2022 06:00,2.77
+147,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,30-08-2022 06:00,3.77
+148,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,30-11-2022 06:00,2.35
+149,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,20-01-2023 10:00,2.8500001
+150,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,31-05-2023 00:00,4.47
+151,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,30-08-2023 00:00,3.25
+152,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,10-11-2023 00:00,3.2500002
+153,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,10-01-2024 00:00,2.55
+154,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,30-05-2024 00:00,3.16
+155,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,30-08-2024 00:00,3.33
+156,Pondicherry,CGWB,34,Puducherry,600,Puducherry,Puducherry,-,-,-,-,-,-,-,-,11.91194444,79.82333333,,30-11-2024 00:00,3.07
+157,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,10-01-2021 00:00,2.27
+158,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,31-08-2021 06:00,3.2
+159,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,30-11-2021 06:00,0.83
+160,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,30-01-2022 07:00,2.17
+161,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,30-05-2022 06:00,2.6
+162,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,30-08-2022 06:00,2.98
+163,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,30-11-2022 06:00,1.6
+164,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,20-01-2023 10:00,2.29
+165,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,31-05-2023 00:00,2.85
+166,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,30-08-2023 00:00,2.9
+167,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,10-11-2023 00:00,2.62
+168,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,10-01-2024 00:00,1.84
+169,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,30-05-2024 00:00,3.18
+170,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,30-08-2024 00:00,3.45
+171,Reddichavadi,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Reddichavadi,-,-,-,-,-,-,11.88333333,79.76666667,,30-11-2024 00:00,2.29
+172,THENOOR_1,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.92936200,79.78375200,,30-05-2024 00:00,8.02
+173,THENOOR_1,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.92936200,79.78375200,,30-08-2024 00:00,9.77
+174,THENOOR_1,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.92936200,79.78375200,,30-11-2024 00:00,7.98
+175,Thirunallur,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.92611000,79.79222000,,20-05-2023 00:00,1.75
+176,Thirunallur,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.92611000,79.79222000,,30-05-2024 00:00,2.13
+177,Thirunallur,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.92611000,79.79222000,,30-08-2024 00:00,2.81
+178,Thirunallur,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.92611000,79.79222000,,30-11-2024 00:00,1.29
+179,THIRVETTAKUDY,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.99339100,79.84329200,,30-05-2024 00:00,3.85
+180,THIRVETTAKUDY,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.99307500,79.84106500,,30-05-2024 00:00,16
+181,THIRVETTAKUDY,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.99307500,79.84106500,,30-08-2024 00:00,4.54
+182,THIRVETTAKUDY,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.99339100,79.84329200,,30-08-2024 00:00,13.56
+183,THIRVETTAKUDY,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.99307500,79.84106500,,30-11-2024 00:00,2.4
+184,THIRVETTAKUDY_1,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.99415800,79.85146700,,30-05-2024 00:00,17.55
+185,THIRVETTAKUDY_1,CGWB,34,Puducherry,598,Karaikal,-,-,-,-,-,-,-,-,-,10.99415800,79.85146700,,30-08-2024 00:00,17.43
+186,Tirunallar,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Tirunallar,-,-,-,-,-,-,10.97500000,79.77500000,,31-08-2021 06:00,2.15
+187,Tirunallar,CGWB,34,Puducherry,598,Karaikal,Karaikal,Karaikal,Tirunallar,-,-,-,-,-,-,10.97500000,79.77500000,,30-08-2023 00:00,2.45
+188,Villanur,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Villanur,-,-,-,-,-,-,11.91666667,79.75833333,,10-01-2021 00:00,3.05
+189,Villanur,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Villanur,-,-,-,-,-,-,11.91666667,79.75833333,,30-11-2021 06:00,1.65
+190,Villanur,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Villanur,-,-,-,-,-,-,11.91666667,79.75833333,,30-01-2022 07:00,2.7
+191,Villanur,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Villanur,-,-,-,-,-,-,11.91666667,79.75833333,,30-05-2022 06:00,3.16
+192,Villanur,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Villanur,-,-,-,-,-,-,11.91666667,79.75833333,,30-08-2022 06:00,4.55
+193,Villanur,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Villanur,-,-,-,-,-,-,11.91666667,79.75833333,,30-11-2022 06:00,3.45
+194,Villanur,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Villanur,-,-,-,-,-,-,11.91666667,79.75833333,,20-01-2023 10:00,2.85
+195,Villanur,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Villanur,-,-,-,-,-,-,11.91666667,79.75833333,,31-05-2023 00:00,4.98
+196,Villanur,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Villanur,-,-,-,-,-,-,11.91666667,79.75833333,,10-11-2023 00:00,5.79
+197,Villanur,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Villanur,-,-,-,-,-,-,11.91666667,79.75833333,,10-01-2024 00:00,1.75
+198,Villanur,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Villanur,-,-,-,-,-,-,11.91666667,79.75833333,,30-05-2024 00:00,5.02
+199,Villanur,CGWB,34,Puducherry,600,Puducherry,Puducherry,Pondicherry,Villanur,-,-,-,-,-,-,11.91666667,79.75833333,,30-08-2024 00:00,5.49
+200,VILLIANUR_1,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.90922100,79.75112700,,30-05-2024 00:00,25.62
+201,VILLIANUR_1,CGWB,34,Puducherry,600,Puducherry,-,-,-,-,-,-,-,-,-,11.90922100,79.75112700,,30-11-2024 00:00,25.07

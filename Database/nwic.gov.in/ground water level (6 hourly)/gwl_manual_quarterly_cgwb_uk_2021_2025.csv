@@ -1,0 +1,1290 @@
+SlNo,Station,Agency,State LGD Code,State,District LGD Code,District,Tehsil,Block,Village,River,Basin,Tributary,Subtributary,SubSubtributary,Local River,Latitude,Longitude,RL_MSL,Data Acquisition Time,Groundwater Level Quarterly Manual (meter)
+1,Amritpur (Ranibagh),CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.29250000,79.55111100,,30-01-2023 08:00,54.55
+2,Amritpur (Ranibagh),CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.29250000,79.55111100,,30-05-2023 10:00,4.96
+3,Amritpur (Ranibagh),CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.29250000,79.55111100,,03-08-2023 10:00,4.96
+4,Amritpur (Ranibagh),CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.29250000,79.55111100,,30-08-2023 10:00,92.31
+5,Amritpur (Ranibagh),CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.29250000,79.55111100,,30-11-2023 10:00,30
+6,Amritpur (Ranibagh),CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.29250000,79.55111100,,30-01-2024 10:00,12
+7,Angadpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Angadpur,-,-,-,-,-,-,29.32500000,78.77500000,,10-01-2021 00:00,5.05
+8,Angadpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Angadpur,-,-,-,-,-,-,29.32500000,78.77500000,,30-11-2021 06:00,6.21
+9,Angadpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Angadpur,-,-,-,-,-,-,29.32500000,78.77500000,,30-01-2022 07:00,6.21
+10,Angadpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Angadpur,-,-,-,-,-,-,29.32500000,78.77500000,,30-05-2022 06:00,15.82
+11,Angadpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Angadpur,-,-,-,-,-,-,29.32500000,78.77500000,,30-08-2022 06:00,9.24
+12,Angadpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Angadpur,-,-,-,-,-,-,29.32500000,78.77500000,,30-11-2022 06:00,6.17
+13,Angadpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Angadpur,-,-,-,-,-,-,29.32500000,78.77500000,,30-01-2023 08:00,7.06
+14,Angadpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Angadpur,-,-,-,-,-,-,29.32500000,78.77500000,,30-05-2023 10:00,11.19
+15,Angadpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Angadpur,-,-,-,-,-,-,29.32500000,78.77500000,,03-08-2023 10:00,11.19
+16,Angadpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Angadpur,-,-,-,-,-,-,29.32500000,78.77500000,,30-08-2023 10:00,5.72
+17,Angadpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Angadpur,-,-,-,-,-,-,29.32500000,78.77500000,,30-11-2023 10:00,7.1
+18,Angadpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Angadpur,-,-,-,-,-,-,29.32500000,78.77500000,,30-01-2024 10:00,6.86
+19,Badaripur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,-,-,-,-,-,-,-,-,-,29.14138900,79.18944400,,30-01-2023 08:00,3.99
+20,Badaripur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,-,-,-,-,-,-,-,-,-,29.14138900,79.18944400,,30-05-2023 10:00,9.85
+21,Badaripur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,-,-,-,-,-,-,-,-,-,29.14138900,79.18944400,,03-08-2023 10:00,9.85
+22,Badaripur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,-,-,-,-,-,-,-,-,-,29.14138900,79.18944400,,30-08-2023 10:00,6.92
+23,Badaripur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,-,-,-,-,-,-,-,-,-,29.14138900,79.18944400,,30-01-2024 10:00,4.38
+24,Badripur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.40138900,77.75111100,,30-01-2023 08:00,9.11
+25,Badripur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.40138900,77.75111100,,30-05-2023 10:00,9.19
+26,Badripur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.40138900,77.75111100,,30-11-2023 10:00,8.87
+27,Badripur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.40138900,77.75111100,,30-01-2024 10:00,9.09
+28,Bahabalpur HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bahabalpur,-,-,-,-,-,-,29.98722222,77.81027778,,30-01-2023 08:00,2.99
+29,Bahabalpur HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bahabalpur,-,-,-,-,-,-,29.98722222,77.81027778,,30-05-2023 10:00,3.81
+30,Bahabalpur HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bahabalpur,-,-,-,-,-,-,29.98722222,77.81027778,,30-08-2023 10:00,2.14
+31,Bahabalpur HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bahabalpur,-,-,-,-,-,-,29.98722222,77.81027778,,30-11-2023 10:00,3.84
+32,Bahabalpur HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bahabalpur,-,-,-,-,-,-,29.98722222,77.81027778,,30-01-2024 10:00,6.35
+33,Bahdrabad,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bahdrabad,-,-,-,-,-,-,29.91750000,78.04388889,,30-01-2023 08:00,12.93
+34,Bahdrabad,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bahdrabad,-,-,-,-,-,-,29.91750000,78.04388889,,30-05-2023 10:00,14.19
+35,Bahdrabad,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bahdrabad,-,-,-,-,-,-,29.91750000,78.04388889,,30-08-2023 10:00,2.82
+36,Bahdrabad,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bahdrabad,-,-,-,-,-,-,29.91750000,78.04388889,,30-11-2023 10:00,4.93
+37,Bahdrabad,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bahdrabad,-,-,-,-,-,-,29.91750000,78.04388889,,30-01-2024 10:00,5.43
+38,Baluwala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.44444400,77.78250000,,30-01-2023 08:00,35.24
+39,Baluwala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.44444400,77.78250000,,30-05-2023 10:00,40.07
+40,Baluwala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.44444400,77.78250000,,30-11-2023 10:00,34.69
+41,Baluwala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.44444400,77.78250000,,30-01-2024 10:00,35.45
+42,Banbasa HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Banbasa Hp,-,-,-,-,-,-,29.08333333,80.00027778,,10-01-2021 00:00,4.73
+43,Banbasa HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Banbasa Hp,-,-,-,-,-,-,29.08333333,80.00027778,,30-11-2022 06:00,2.81
+44,Banbasa HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Banbasa Hp,-,-,-,-,-,-,29.08333333,80.00027778,,30-01-2023 08:00,3.99
+45,Banbasa HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Banbasa Hp,-,-,-,-,-,-,29.08333333,80.00027778,,30-05-2023 10:00,5.71
+46,Banbasa HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Banbasa Hp,-,-,-,-,-,-,29.08333333,80.00027778,,30-01-2024 10:00,4.99
+47,Bandarjud,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,30.05305600,77.93861100,,30-01-2023 08:00,13.32
+48,Bandarjud,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,30.05305600,77.93861100,,30-05-2023 10:00,11.96
+49,Bandarjud,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,30.05305600,77.93861100,,30-08-2023 10:00,9.05
+50,Bandarjud,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,30.05305600,77.93861100,,30-11-2023 10:00,7.2
+51,Baniya Diggi,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.59388900,79.46527800,,30-01-2023 08:00,1.88
+52,Baniya Diggi,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.59388900,79.46527800,,30-05-2023 10:00,0.53
+53,Baniya Diggi,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.59388900,79.46527800,,30-08-2023 10:00,4.4
+54,Baniya Diggi,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.59388900,79.46527800,,30-11-2023 10:00,6.86
+55,Baniya Diggi,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.59388900,79.46527800,,30-01-2024 10:00,3.38
+56,Banna Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Banna Khera,-,-,-,-,-,-,29.26333333,79.16472222,,10-01-2021 00:00,3.68
+57,Banna Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Banna Khera,-,-,-,-,-,-,29.26333333,79.16472222,,31-08-2021 06:00,3.43
+58,Banna Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Banna Khera,-,-,-,-,-,-,29.26333333,79.16472222,,30-11-2021 06:00,3.52
+59,Banna Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Banna Khera,-,-,-,-,-,-,29.26333333,79.16472222,,30-01-2022 07:00,3.61
+60,Banna Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Banna Khera,-,-,-,-,-,-,29.26333333,79.16472222,,30-08-2022 06:00,4.07
+61,Banna Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Banna Khera,-,-,-,-,-,-,29.26333333,79.16472222,,30-11-2022 06:00,3.53
+62,Banna Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Banna Khera,-,-,-,-,-,-,29.26333333,79.16472222,,30-01-2023 08:00,3.32
+63,Banna Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Banna Khera,-,-,-,-,-,-,29.26333333,79.16472222,,30-05-2023 10:00,6.03
+64,Banna Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Banna Khera,-,-,-,-,-,-,29.26333333,79.16472222,,03-08-2023 10:00,6.03
+65,Banna Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Banna Khera,-,-,-,-,-,-,29.26333333,79.16472222,,30-08-2023 10:00,2.96
+66,Banna Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Banna Khera,-,-,-,-,-,-,29.26333333,79.16472222,,30-11-2023 10:00,3.88
+67,Banna Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Banna Khera,-,-,-,-,-,-,29.26333333,79.16472222,,30-01-2024 10:00,3.72
+68,Bara,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bara,-,-,-,-,-,-,28.86944444,79.60416667,,10-01-2021 00:00,2.27
+69,Bara,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bara,-,-,-,-,-,-,28.86944444,79.60416667,,31-08-2021 06:00,1.29
+70,Bara,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bara,-,-,-,-,-,-,28.86944444,79.60416667,,30-11-2021 06:00,1.57
+71,Bara,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bara,-,-,-,-,-,-,28.86944444,79.60416667,,30-01-2022 07:00,1.65
+72,Bara,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bara,-,-,-,-,-,-,28.86944444,79.60416667,,30-05-2022 06:00,2.15
+73,Bara,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bara,-,-,-,-,-,-,28.86944444,79.60416667,,30-08-2022 06:00,1.89
+74,Bara,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bara,-,-,-,-,-,-,28.86944444,79.60416667,,30-11-2022 06:00,3.84
+75,Bara,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bara,-,-,-,-,-,-,28.86944444,79.60416667,,30-01-2023 08:00,1.92
+76,Bara,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bara,-,-,-,-,-,-,28.86944444,79.60416667,,30-05-2023 10:00,2.1
+77,Bara,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bara,-,-,-,-,-,-,28.86944444,79.60416667,,03-08-2023 10:00,2.1
+78,Bara,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bara,-,-,-,-,-,-,28.86944444,79.60416667,,30-08-2023 10:00,1.11
+79,Bara,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bara,-,-,-,-,-,-,28.86944444,79.60416667,,30-11-2023 10:00,1.75
+80,Bara,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bara,-,-,-,-,-,-,28.86944444,79.60416667,,30-01-2024 10:00,2.01
+81,Barianjaniya,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Khatima,-,-,-,-,-,-,-,-,28.87138900,79.92250000,,30-01-2023 08:00,3.57
+82,Barianjaniya,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Khatima,-,-,-,-,-,-,-,-,28.87138900,79.92250000,,30-05-2023 10:00,5.87
+83,Barianjaniya,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Khatima,-,-,-,-,-,-,-,-,28.87138900,79.92250000,,03-08-2023 10:00,5.87
+84,Barianjaniya,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Khatima,-,-,-,-,-,-,-,-,28.87138900,79.92250000,,30-08-2023 10:00,1.63
+85,Barianjaniya,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Khatima,-,-,-,-,-,-,-,-,28.87138900,79.92250000,,30-11-2023 10:00,3.3
+86,Barianjaniya,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Khatima,-,-,-,-,-,-,-,-,28.87138900,79.92250000,,30-01-2024 10:00,4.17
+87,Barkhare Pande,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15277778,78.96388889,,10-01-2021 00:00,3.25
+88,Barkhare Pande,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15277778,78.96388889,,30-01-2022 07:00,1.47
+89,Barkhare Pande,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15277778,78.96388889,,30-11-2022 06:00,6.07
+90,Barkhare Pande,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15277778,78.96388889,,30-01-2023 08:00,2.33
+91,Barkhare Pande,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15277778,78.96388889,,30-05-2023 10:00,16.8
+92,Barkhare Pande,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15277778,78.96388889,,03-08-2023 10:00,16.8
+93,Barkhare Pande,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15277778,78.96388889,,30-11-2023 10:00,1
+94,Barkhare Pande,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15277778,78.96388889,,30-01-2024 10:00,5.66
+95,Barkhare Pande HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15833333,78.96611111,,30-11-2021 06:00,6.95
+96,Barkhare Pande HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15833333,78.96611111,,30-05-2022 06:00,15.55
+97,Barkhare Pande HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15833333,78.96611111,,30-08-2022 06:00,12.37
+98,Barkhare Pande HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15833333,78.96611111,,30-11-2022 06:00,6.07
+99,Barkhare Pande HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15833333,78.96611111,,30-05-2023 10:00,16.8
+100,Barkhare Pande HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15833333,78.96611111,,30-11-2023 10:00,1
+101,Barkhare Pande HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Barkhare Pande,-,-,-,-,-,-,29.15833333,78.96611111,,30-01-2024 10:00,5.66
+102,Barkot_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.80916700,78.21111100,,30-01-2023 08:00,16.45
+103,Barkot_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.80916700,78.21111100,,30-05-2023 10:00,17.6
+104,Barkot_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.80916700,78.21111100,,30-08-2023 10:00,15.71
+105,Barkot_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.80916700,78.21111100,,30-11-2023 10:00,16.65
+106,Barkot_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.80916700,78.21111100,,30-01-2024 10:00,16.87
+107,Baronwala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.30055600,77.95333300,,30-01-2023 08:00,17.58
+108,Baronwala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.30055600,77.95333300,,30-05-2023 10:00,33.7
+109,Baronwala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.30055600,77.95333300,,30-08-2023 10:00,8.44
+110,Baronwala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.30055600,77.95333300,,30-11-2023 10:00,22.09
+111,Baronwala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.30055600,77.95333300,,30-01-2024 10:00,22.87
+112,Barothiwala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43416700,77.79111100,,30-01-2023 08:00,4.82
+113,Barothiwala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43416700,77.79111100,,30-05-2023 10:00,23.25
+114,Barothiwala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43416700,77.79111100,,30-11-2023 10:00,4.67
+115,Barothiwala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43416700,77.79111100,,30-01-2024 10:00,4.15
+116,Bastia HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Bastia Hp,-,-,-,-,-,-,29.12055556,80.00000000,,10-01-2021 00:00,26.74
+117,Bastia HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Bastia Hp,-,-,-,-,-,-,29.12055556,80.00000000,,30-11-2021 06:00,30.29
+118,Bastia HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Bastia Hp,-,-,-,-,-,-,29.12055556,80.00000000,,30-05-2022 06:00,39.28
+119,Bastia HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Bastia Hp,-,-,-,-,-,-,29.12055556,80.00000000,,30-08-2022 06:00,39.37
+120,Bastia HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Bastia Hp,-,-,-,-,-,-,29.12055556,80.00000000,,30-11-2022 06:00,31.26
+121,Bastia HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Bastia Hp,-,-,-,-,-,-,29.12055556,80.00000000,,30-01-2023 08:00,26.2
+122,Bastia HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Bastia Hp,-,-,-,-,-,-,29.12055556,80.00000000,,30-05-2023 10:00,39.34
+123,Bastia HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Bastia Hp,-,-,-,-,-,-,29.12055556,80.00000000,,30-08-2023 10:00,26.31
+124,Bastia HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Bastia Hp,-,-,-,-,-,-,29.12055556,80.00000000,,30-11-2023 10:00,28.68
+125,Bastia HP,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Bastia Hp,-,-,-,-,-,-,29.12055556,80.00000000,,30-01-2024 10:00,38.72
+126,Bazpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bazpur,-,-,-,-,-,-,29.16750000,79.15833333,,10-01-2021 00:00,1.83
+127,Bazpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bazpur,-,-,-,-,-,-,29.16750000,79.15833333,,30-11-2021 06:00,0.58
+128,Bazpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bazpur,-,-,-,-,-,-,29.16750000,79.15833333,,30-05-2022 06:00,2.12
+129,Bazpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bazpur,-,-,-,-,-,-,29.16750000,79.15833333,,30-08-2022 06:00,1.83
+130,Bazpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bazpur,-,-,-,-,-,-,29.16750000,79.15833333,,30-11-2022 06:00,0.68
+131,Bazpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bazpur,-,-,-,-,-,-,29.16750000,79.15833333,,30-01-2023 08:00,1.45
+132,Bazpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bazpur,-,-,-,-,-,-,29.16750000,79.15833333,,30-05-2023 10:00,1.88
+133,Bazpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bazpur,-,-,-,-,-,-,29.16750000,79.15833333,,03-08-2023 10:00,1.88
+134,Bazpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bazpur,-,-,-,-,-,-,29.16750000,79.15833333,,30-11-2023 10:00,1.05
+135,Bazpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bazpur,-,-,-,-,-,-,29.16750000,79.15833333,,30-01-2024 10:00,1.36
+136,Begur Mod,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.87555600,79.65972200,,30-01-2023 08:00,3.32
+137,Begur Mod,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.87555600,79.65972200,,30-05-2023 10:00,4.43
+138,Begur Mod,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.87555600,79.65972200,,03-08-2023 10:00,4.43
+139,Begur Mod,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.87555600,79.65972200,,30-08-2023 10:00,2.18
+140,Begur Mod,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.87555600,79.65972200,,30-11-2023 10:00,3.84
+141,Begur Mod,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.87555600,79.65972200,,30-01-2024 10:00,3.65
+142,Belparao HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Belparao,-,-,-,-,-,-,29.31138889,79.21000000,,10-01-2021 00:00,61.77
+143,Belparao HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Belparao,-,-,-,-,-,-,29.31138889,79.21000000,,31-08-2021 06:00,56.3
+144,Belparao HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Belparao,-,-,-,-,-,-,29.31138889,79.21000000,,30-11-2021 06:00,55.16
+145,Belparao HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Belparao,-,-,-,-,-,-,29.31138889,79.21000000,,30-05-2022 06:00,56.29
+146,Belparao HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Belparao,-,-,-,-,-,-,29.31138889,79.21000000,,30-08-2022 06:00,57.07
+147,Belparao HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Belparao,-,-,-,-,-,-,29.31138889,79.21000000,,30-11-2022 06:00,55.2
+148,Belparao HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Belparao,-,-,-,-,-,-,29.31138889,79.21000000,,30-01-2023 08:00,55.39
+149,Belparao HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Belparao,-,-,-,-,-,-,29.31138889,79.21000000,,30-05-2023 10:00,
+150,Belparao HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Belparao,-,-,-,-,-,-,29.31138889,79.21000000,,03-08-2023 10:00,
+151,Belparao HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Belparao,-,-,-,-,-,-,29.31138889,79.21000000,,30-08-2023 10:00,53.67
+152,Belparao HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Belparao,-,-,-,-,-,-,29.31138889,79.21000000,,30-11-2023 10:00,52.56
+153,Belparao HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Belparao,-,-,-,-,-,-,29.31138889,79.21000000,,30-01-2024 10:00,52.09
+154,Beria Daulat,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Beria Daulat,-,-,-,-,-,-,29.12638889,79.24000000,,10-01-2021 00:00,2.94
+155,Beria Daulat,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Beria Daulat,-,-,-,-,-,-,29.12638889,79.24000000,,31-08-2021 06:00,2.27
+156,Beria Daulat,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Beria Daulat,-,-,-,-,-,-,29.12638889,79.24000000,,30-01-2022 07:00,2.44
+157,Beria Daulat,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Beria Daulat,-,-,-,-,-,-,29.12638889,79.24000000,,30-05-2022 06:00,3.8
+158,Beria Daulat,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Beria Daulat,-,-,-,-,-,-,29.12638889,79.24000000,,30-08-2022 06:00,2.83
+159,Beria Daulat,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Beria Daulat,-,-,-,-,-,-,29.12638889,79.24000000,,30-11-2022 06:00,0.2
+160,Beria Daulat,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Beria Daulat,-,-,-,-,-,-,29.12638889,79.24000000,,03-08-2023 10:00,4.45
+161,Beria Daulat,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Beria Daulat,-,-,-,-,-,-,29.12638889,79.24000000,,30-01-2024 10:00,0.33
+162,Beria Daulat HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Beria Daulat,-,-,-,-,-,-,29.12666667,79.23722222,,31-08-2021 06:00,12.74
+163,Beria Daulat HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Beria Daulat,-,-,-,-,-,-,29.12666667,79.23722222,,30-11-2021 06:00,2.42
+164,Beria Daulat HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Beria Daulat,-,-,-,-,-,-,29.12666667,79.23722222,,30-01-2023 08:00,2.73
+165,Beria Daulat HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Beria Daulat,-,-,-,-,-,-,29.12666667,79.23722222,,30-05-2023 10:00,4.45
+166,Beria Daulat HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Beria Daulat,-,-,-,-,-,-,29.12666667,79.23722222,,30-11-2023 10:00,2.96
+167,Beria Daulat HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Beria Daulat,-,-,-,-,-,-,29.12666667,79.23722222,,30-01-2024 10:00,0.33
+168,Bhagtola,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.71166700,79.62750000,,30-05-2023 10:00,1.71
+169,Bhagtola,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.71166700,79.62750000,,30-08-2023 10:00,2.83
+170,Bhagtola,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.71166700,79.62750000,,30-11-2023 10:00,3.75
+171,Bhagtola,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.71166700,79.62750000,,30-01-2024 10:00,0.8
+172,Bhagwanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bhagwanpur,-,-,-,-,-,-,28.98861111,79.34638889,,10-01-2021 00:00,6.8
+173,Bhagwanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bhagwanpur,-,-,-,-,-,-,28.98861111,79.34638889,,31-08-2021 06:00,12.74
+174,Bhagwanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bhagwanpur,-,-,-,-,-,-,28.98861111,79.34638889,,30-11-2021 06:00,16.53
+175,Bhagwanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bhagwanpur,-,-,-,-,-,-,28.98861111,79.34638889,,30-05-2022 06:00,19.08
+176,Bhagwanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bhagwanpur,-,-,-,-,-,-,28.98861111,79.34638889,,30-08-2022 06:00,24.19
+177,Bhagwanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bhagwanpur,-,-,-,-,-,-,28.98861111,79.34638889,,30-11-2022 06:00,1.84
+178,Bhagwanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bhagwanpur,-,-,-,-,-,-,28.98861111,79.34638889,,30-01-2023 08:00,3.1
+179,Bhagwanpur HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bhagwanpur,-,-,-,-,-,-,29.94166667,77.81250000,,30-01-2023 08:00,21.61
+180,Bhagwanpur HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bhagwanpur,-,-,-,-,-,-,29.94166667,77.81250000,,30-05-2023 10:00,24.59
+181,Bhagwanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bhagwanpur,-,-,-,-,-,-,28.98861111,79.34638889,,30-05-2023 10:00,14.29
+182,Bhagwanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bhagwanpur,-,-,-,-,-,-,28.98861111,79.34638889,,03-08-2023 10:00,14.29
+183,Bhagwanpur HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bhagwanpur,-,-,-,-,-,-,29.94166667,77.81250000,,30-08-2023 10:00,18.78
+184,Bhagwanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bhagwanpur,-,-,-,-,-,-,28.98861111,79.34638889,,30-11-2023 10:00,3.52
+185,Bhagwanpur HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bhagwanpur,-,-,-,-,-,-,29.94166667,77.81250000,,30-11-2023 10:00,0.17
+186,Bhagwanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bhagwanpur,-,-,-,-,-,-,28.98861111,79.34638889,,30-01-2024 10:00,3.46
+187,Bhagwanpur HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bhagwanpur,-,-,-,-,-,-,29.94166667,77.81250000,,30-01-2024 10:00,1.55
+188,Bhaniawala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17777800,78.13444400,,30-01-2023 08:00,32.03
+189,Bhaniawala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17777800,78.13444400,,30-05-2023 10:00,40.35
+190,Bhaniawala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17777800,78.13444400,,30-08-2023 10:00,26.76
+191,Bhaniawala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17777800,78.13444400,,30-11-2023 10:00,21.72
+192,Bhaniawala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17777800,78.13444400,,30-01-2024 10:00,23.2
+193,Bharatpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bharatpur,-,-,-,-,-,-,29.25833333,78.92500000,,10-01-2021 00:00,9.85
+194,Bharatpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bharatpur,-,-,-,-,-,-,29.25833333,78.92500000,,30-11-2021 06:00,9.11
+195,Bharatpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bharatpur,-,-,-,-,-,-,29.25833333,78.92500000,,30-05-2022 06:00,4.88
+196,Bharatpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bharatpur,-,-,-,-,-,-,29.25833333,78.92500000,,30-08-2022 06:00,15.36
+197,Bharatpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bharatpur,-,-,-,-,-,-,29.25833333,78.92500000,,30-11-2022 06:00,2.55
+198,Bharatpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bharatpur,-,-,-,-,-,-,29.25833333,78.92500000,,30-01-2023 08:00,8.88
+199,Bharatpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bharatpur,-,-,-,-,-,-,29.25833333,78.92500000,,30-05-2023 10:00,16.09
+200,Bharatpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bharatpur,-,-,-,-,-,-,29.25833333,78.92500000,,03-08-2023 10:00,16.09
+201,Bharatpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bharatpur,-,-,-,-,-,-,29.25833333,78.92500000,,30-11-2023 10:00,10.73
+202,Bharatpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Bharatpur,-,-,-,-,-,-,29.25833333,78.92500000,,30-01-2024 10:00,9.21
+203,Bhatta Gaon,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,-,-,-,-,-,-,-,-,30.43583333,78.08500000,,30-01-2023 08:00,6.25
+204,Bhatta Gaon,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,-,-,-,-,-,-,-,-,30.43583333,78.08500000,,30-08-2023 10:00,61
+205,Bhatta Gaon,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,-,-,-,-,-,-,-,-,30.43583333,78.08500000,,30-11-2023 10:00,4.74
+206,Bhatta Gaon,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,-,-,-,-,-,-,-,-,30.43583333,78.08500000,,30-01-2024 10:00,3.73
+207,Bhikkampur,CGWB,5,Uttarakhand,50,Haridwar,Laksar,-,-,-,-,-,-,-,-,29.75000000,78.14166700,,30-01-2023 08:00,2.48
+208,Bhikkampur,CGWB,5,Uttarakhand,50,Haridwar,Laksar,-,-,-,-,-,-,-,-,29.75000000,78.14166700,,30-05-2023 10:00,4.35
+209,Bhikkampur,CGWB,5,Uttarakhand,50,Haridwar,Laksar,-,-,-,-,-,-,-,-,29.75000000,78.14166700,,30-08-2023 10:00,1.59
+210,Bhikkampur,CGWB,5,Uttarakhand,50,Haridwar,Laksar,-,-,-,-,-,-,-,-,29.75000000,78.14166700,,30-11-2023 10:00,3.4
+211,Bhikkampur,CGWB,5,Uttarakhand,50,Haridwar,Laksar,-,-,-,-,-,-,-,-,29.75000000,78.14166700,,30-01-2024 10:00,4
+212,Bhogpur_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.77750000,78.16888900,,30-01-2023 08:00,4.27
+213,Bhogpur_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.77750000,78.16888900,,30-05-2023 10:00,4.41
+214,Bhogpur_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.77750000,78.16888900,,30-08-2023 10:00,0.99
+215,Bhogpur_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.77750000,78.16888900,,30-11-2023 10:00,4.36
+216,Bhogpur_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.77750000,78.16888900,,30-01-2024 10:00,4.68
+217,Bhoopatwala,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.98156400,78.18240000,,30-01-2023 08:00,9.6
+218,Bhoopatwala,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.98156400,78.18240000,,30-05-2023 10:00,10.61
+219,Bhoopatwala,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.98156400,78.18240000,,30-08-2023 10:00,5.22
+220,Bhoopatwala,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.98156400,78.18240000,,30-11-2023 10:00,7.74
+221,Bhopalpani (Badawali),CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.25700200,78.15038500,,30-01-2023 08:00,7.03
+222,Bhopalpani (Badawali),CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.25700200,78.15038500,,30-05-2023 10:00,8.81
+223,Bhopalpani (Badawali),CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.25700200,78.15038500,,30-08-2023 10:00,0.44
+224,Bhopalpani (Badawali),CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.25700200,78.15038500,,30-11-2023 10:00,2.72
+225,Bhopalpani (Badawali),CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.25700200,78.15038500,,30-01-2024 10:00,7.32
+226,Bichai,CGWB,5,Uttarakhand,48,Champawat,-,-,-,-,-,-,-,-,-,29.04083300,80.09416700,,30-01-2023 08:00,8.64
+227,Bichai,CGWB,5,Uttarakhand,48,Champawat,-,-,-,-,-,-,-,-,-,29.04083300,80.09416700,,30-05-2023 10:00,10.29
+228,Bichai,CGWB,5,Uttarakhand,48,Champawat,-,-,-,-,-,-,-,-,-,29.04083300,80.09416700,,30-08-2023 10:00,5.52
+229,Bichai,CGWB,5,Uttarakhand,48,Champawat,-,-,-,-,-,-,-,-,-,29.04083300,80.09416700,,30-11-2023 10:00,8.41
+230,Bichai,CGWB,5,Uttarakhand,48,Champawat,-,-,-,-,-,-,-,-,-,29.04083300,80.09416700,,30-01-2024 10:00,9.37
+231,Bidora_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.93694400,79.76666700,,30-01-2023 08:00,1.62
+232,Bidora_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.93694400,79.76666700,,30-05-2023 10:00,5.26
+233,Bidora_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.93694400,79.76666700,,03-08-2023 10:00,5.26
+234,Bidora_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.93694400,79.76666700,,30-08-2023 10:00,2.91
+235,Bidora_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.93694400,79.76666700,,30-11-2023 10:00,2.02
+236,Bidora_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.93694400,79.76666700,,30-01-2024 10:00,2.33
+237,Budhwa Shahid,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Budhwa Shahid,-,-,-,-,-,-,30.08638889,77.88138889,,30-01-2023 08:00,4.58
+238,Budhwa Shahid,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Budhwa Shahid,-,-,-,-,-,-,30.08638889,77.88138889,,30-05-2023 10:00,6.2
+239,Budhwa Shahid,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Budhwa Shahid,-,-,-,-,-,-,30.08638889,77.88138889,,30-08-2023 10:00,2.2
+240,Budhwa Shahid,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Budhwa Shahid,-,-,-,-,-,-,30.08638889,77.88138889,,30-11-2023 10:00,2.99
+241,Budhwa Shahid,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Budhwa Shahid,-,-,-,-,-,-,30.08638889,77.88138889,,30-01-2024 10:00,4.07
+242,Bugawala HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bugawala,-,-,-,-,-,-,30.08333333,77.90222222,,30-01-2023 08:00,9.6
+243,Bugawala HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bugawala,-,-,-,-,-,-,30.08333333,77.90222222,,30-05-2023 10:00,9.47
+244,Bugawala HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bugawala,-,-,-,-,-,-,30.08333333,77.90222222,,30-08-2023 10:00,7.8
+245,Bugawala HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bugawala,-,-,-,-,-,-,30.08333333,77.90222222,,30-11-2023 10:00,6.57
+246,Bugawala HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Bugawala,-,-,-,-,-,-,30.08333333,77.90222222,,30-01-2024 10:00,7.02
+247,CGWB Office,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.32333300,78.01027800,,30-01-2023 08:00,54.94
+248,CGWB Office,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.32333300,78.01027800,,30-05-2023 10:00,60
+249,CGWB Office,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.32333300,78.01027800,,30-08-2023 10:00,54.54
+250,CGWB Office,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.32333300,78.01027800,,30-11-2023 10:00,52.43
+251,Chakarpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Chakarpur,-,-,-,-,-,-,28.97138889,80.02416667,,10-01-2021 00:00,4.59
+252,Chakarpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Chakarpur,-,-,-,-,-,-,28.97138889,80.02416667,,31-08-2021 06:00,3.61
+253,Chakarpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Chakarpur,-,-,-,-,-,-,28.97138889,80.02416667,,30-11-2021 06:00,3.32
+254,Chakarpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Chakarpur,-,-,-,-,-,-,28.97138889,80.02416667,,30-01-2022 07:00,3.77
+255,Chakarpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Chakarpur,-,-,-,-,-,-,28.97138889,80.02416667,,30-05-2022 06:00,6.49
+256,Chakarpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Chakarpur,-,-,-,-,-,-,28.97138889,80.02416667,,30-08-2022 06:00,4.91
+257,Chakarpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Chakarpur,-,-,-,-,-,-,28.97138889,80.02416667,,30-11-2022 06:00,4.47
+258,Chakarpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Chakarpur,-,-,-,-,-,-,28.97138889,80.02416667,,30-01-2023 08:00,4.07
+259,Chakarpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Chakarpur,-,-,-,-,-,-,28.97138889,80.02416667,,30-05-2023 10:00,7.41
+260,Chakarpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Chakarpur,-,-,-,-,-,-,28.97138889,80.02416667,,03-08-2023 10:00,7.41
+261,Chakarpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Chakarpur,-,-,-,-,-,-,28.97138889,80.02416667,,30-11-2023 10:00,4.12
+262,Chakarpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Chakarpur,-,-,-,-,-,-,28.97138889,80.02416667,,30-01-2024 10:00,6.44
+263,Chandmari,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17361100,78.11361100,,30-01-2023 08:00,32.65
+264,Chandmari,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17361100,78.11361100,,30-05-2023 10:00,37.69
+265,Chandmari,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17361100,78.11361100,,30-08-2023 10:00,34.31
+266,Chandmari,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17361100,78.11361100,,30-11-2023 10:00,25.98
+267,Chandmari,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17361100,78.11361100,,30-01-2024 10:00,28.29
+268,Chanoda_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.80555600,79.61638900,,30-01-2023 08:00,1.88
+269,Chanoda_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.80555600,79.61638900,,30-05-2023 10:00,0.92
+270,Chanoda_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.80555600,79.61638900,,30-08-2023 10:00,1.83
+271,Chanoda_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.80555600,79.61638900,,30-11-2023 10:00,1.94
+272,Chanoda_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.80555600,79.61638900,,30-01-2024 10:00,1.3
+273,Charethi HP,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.82111100,78.62638900,,30-01-2023 08:00,23.64
+274,Charethi HP,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.82111100,78.62638900,,30-05-2023 10:00,24.6
+275,Charethi HP,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.82111100,78.62638900,,30-08-2023 10:00,23.07
+276,Charethi HP,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.82111100,78.62638900,,30-11-2023 10:00,23.38
+277,Charethi HP,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.82111100,78.62638900,,30-01-2024 10:00,27.08
+278,Chhani Bartola,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.83277800,79.60250000,,30-01-2023 08:00,15
+279,Chhani Bartola,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.83277800,79.60250000,,30-05-2023 10:00,4.75
+280,Chhani Bartola,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.83277800,79.60250000,,30-08-2023 10:00,14.89
+281,Chhani Bartola,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.83277800,79.60250000,,30-11-2023 10:00,18.46
+282,Chhani Bartola,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.83277800,79.60250000,,30-01-2024 10:00,8.69
+283,Chhorba,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Chhorba,-,-,-,-,-,-,30.41944444,77.82611111,,10-01-2021 00:00,21.01
+284,Chhorba,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Chhorba,-,-,-,-,-,-,30.41944444,77.82611111,,31-08-2021 06:00,21.5
+285,Chhorba,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Chhorba,-,-,-,-,-,-,30.41944444,77.82611111,,30-11-2021 06:00,21.5
+286,Chhorba,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Chhorba,-,-,-,-,-,-,30.41944444,77.82611111,,30-01-2022 07:00,16.1
+287,Chhorba,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Chhorba,-,-,-,-,-,-,30.41944444,77.82611111,,30-05-2022 06:00,15.99
+288,Chhorba,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Chhorba,-,-,-,-,-,-,30.41944444,77.82611111,,30-08-2022 06:00,3.45
+289,Chhorba,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Chhorba,-,-,-,-,-,-,30.41944444,77.82611111,,30-05-2023 10:00,37.43
+290,Chhorba,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Chhorba,-,-,-,-,-,-,30.41944444,77.82611111,,30-08-2023 10:00,32.42
+291,Chhorba,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Chhorba,-,-,-,-,-,-,30.41944444,77.82611111,,30-11-2023 10:00,29.83
+292,Chhorba,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Chhorba,-,-,-,-,-,-,30.41944444,77.82611111,,30-01-2024 10:00,29.98
+293,Chhorba_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.41138900,77.81250000,,30-01-2023 08:00,29.4
+294,Chhorba_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.41138900,77.81250000,,30-05-2023 10:00,
+295,Chhorba Piezometer,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Chhorba,-,-,-,-,-,-,30.41944444,77.82611111,,30-05-2022 06:00,72.7
+296,Chhorba Piezometer,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Chhorba,-,-,-,-,-,-,30.41944444,77.82611111,,30-08-2022 06:00,62.37
+297,Chhorba Piezometer,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Chhorba,-,-,-,-,-,-,30.41944444,77.82611111,,30-11-2022 06:00,29.55
+298,Chhorba Piezometer,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Chhorba,-,-,-,-,-,-,30.41944444,77.82611111,,30-01-2023 08:00,61.09
+299,Chilkiya,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,-,-,-,-,-,-,-,-,29.36638900,79.09805600,,30-01-2023 08:00,56.38
+300,Chilkiya,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,-,-,-,-,-,-,-,-,29.36638900,79.09805600,,30-05-2023 10:00,57.13
+301,Chilkiya,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,-,-,-,-,-,-,-,-,29.36638900,79.09805600,,03-08-2023 10:00,57.13
+302,Chilkiya,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,-,-,-,-,-,-,-,-,29.36638900,79.09805600,,30-08-2023 10:00,52.78
+303,Chilkiya,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,-,-,-,-,-,-,-,-,29.36638900,79.09805600,,30-11-2023 10:00,49.94
+304,Chilkiya,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,-,-,-,-,-,-,-,-,29.36638900,79.09805600,,30-01-2024 10:00,51.83
+305,Chinyalisaur,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.57388900,78.32861100,,30-01-2023 08:00,5.06
+306,Chinyalisaur,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.57388900,78.32861100,,30-05-2023 10:00,18.31
+307,Chinyalisaur,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.57388900,78.32861100,,30-08-2023 10:00,11.01
+308,Chinyalisaur,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.57388900,78.32861100,,30-11-2023 10:00,10.93
+309,Chinyalisaur,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.57388900,78.32861100,,30-01-2024 10:00,11.69
+310,Chudiala Piezometer,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Chudiala,-,-,-,-,-,-,29.90722222,77.75805556,,30-01-2023 08:00,23.12
+311,Chudiala Piezometer,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Chudiala,-,-,-,-,-,-,29.90722222,77.75805556,,30-05-2023 10:00,21.44
+312,Chudiala Piezometer,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Chudiala,-,-,-,-,-,-,29.90722222,77.75805556,,30-08-2023 10:00,19.07
+313,Chudiala Piezometer,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Chudiala,-,-,-,-,-,-,29.90722222,77.75805556,,30-11-2023 10:00,20.1
+314,Chudiala Piezometer,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Chudiala,-,-,-,-,-,-,29.90722222,77.75805556,,30-01-2024 10:00,18.98
+315,Dakpatthar,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.49611100,77.79250000,,30-01-2023 08:00,36.47
+316,Dakpatthar,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.49611100,77.79250000,,30-05-2023 10:00,26.77
+317,Dakpatthar,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.49611100,77.79250000,,30-08-2023 10:00,22.37
+318,Dakpatthar,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.49611100,77.79250000,,30-11-2023 10:00,25.03
+319,Dakpatthar,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.49611100,77.79250000,,30-01-2024 10:00,26.27
+320,Dallawala,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.56666700,78.02500000,,30-01-2023 08:00,1.27
+321,Dallawala,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.56666700,78.02500000,,30-05-2023 10:00,0.88
+322,Dallawala,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.56666700,78.02500000,,30-08-2023 10:00,0.86
+323,Dallawala,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.56666700,78.02500000,,30-11-2023 10:00,0.4
+324,Dallawala,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.56666700,78.02500000,,30-01-2024 10:00,1.13
+325,Dalupuri,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.76000000,78.10583300,,30-01-2023 08:00,25.62
+326,Dalupuri,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.76000000,78.10583300,,30-05-2023 10:00,28.55
+327,Dalupuri,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.76000000,78.10583300,,30-08-2023 10:00,21.8
+328,Dalupuri,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.76000000,78.10583300,,30-11-2023 10:00,19.84
+329,Dalupuri,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.76000000,78.10583300,,30-01-2024 10:00,21.74
+330,Dandi_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.18000000,78.22833300,,30-05-2023 10:00,
+331,Deepakot,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.84277800,79.29722200,,30-01-2023 08:00,13.33
+332,Deepakot,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.84277800,79.29722200,,30-05-2023 10:00,8.53
+333,Deepakot,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.84277800,79.29722200,,30-08-2023 10:00,13.83
+334,Deepakot,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.84277800,79.29722200,,30-11-2023 10:00,11.54
+335,Deepakot,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.84277800,79.29722200,,30-01-2024 10:00,12
+336,Devidhar,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.68444400,78.34944400,,30-01-2023 08:00,9.02
+337,Devidhar,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.68444400,78.34944400,,30-05-2023 10:00,9.2
+338,Devidhar,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.68444400,78.34944400,,30-08-2023 10:00,8.3
+339,Devidhar,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.68444400,78.34944400,,30-11-2023 10:00,9.13
+340,Devidhar,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.68444400,78.34944400,,30-01-2024 10:00,12.08
+341,Dhakrani,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.44000000,77.70277800,,30-01-2023 08:00,18.97
+342,Dhakrani,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.44000000,77.70277800,,30-05-2023 10:00,19.8
+343,Dhakrani,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.44000000,77.70277800,,30-11-2023 10:00,12.49
+344,Dhakrani,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.44000000,77.70277800,,30-01-2024 10:00,16.49
+345,Dhalnagaon,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.93222200,79.34861100,,30-01-2023 08:00,4.69
+346,Dhalnagaon,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.93222200,79.34861100,,30-05-2023 10:00,4.59
+347,Dhalnagaon,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.93222200,79.34861100,,30-08-2023 10:00,23.5
+348,Dhalnagaon,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.93222200,79.34861100,,30-11-2023 10:00,11.43
+349,Dhalnagaon,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.93222200,79.34861100,,30-01-2024 10:00,8.8
+350,Dhanauri Patti HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Dhanauri Farm,-,-,-,-,-,-,29.27083333,79.01583333,,10-01-2021 00:00,3.69
+351,Dhanauri Patti HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Dhanauri Farm,-,-,-,-,-,-,29.27083333,79.01583333,,31-08-2021 06:00,1.07
+352,Dhanauri Patti HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Dhanauri Farm,-,-,-,-,-,-,29.27083333,79.01583333,,30-05-2022 06:00,3.56
+353,Dhanauri Patti HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Dhanauri Farm,-,-,-,-,-,-,29.27083333,79.01583333,,30-01-2023 08:00,0.09
+354,Dhanauri Patti HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Dhanauri Farm,-,-,-,-,-,-,29.27083333,79.01583333,,30-05-2023 10:00,4.4
+355,Dhanauri Patti HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Dhanauri Farm,-,-,-,-,-,-,29.27083333,79.01583333,,30-11-2023 10:00,0.42
+356,Dhanauri Patti HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Dhanauri Farm,-,-,-,-,-,-,29.27083333,79.01583333,,30-01-2024 10:00,0.21
+357,Dhanpura,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Dhanpura,-,-,-,-,-,-,29.88722222,78.13500000,,30-01-2023 08:00,7.59
+358,Dhanpura,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Dhanpura,-,-,-,-,-,-,29.88722222,78.13500000,,30-05-2023 10:00,8.26
+359,Dhanpura,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Dhanpura,-,-,-,-,-,-,29.88722222,78.13500000,,30-11-2023 10:00,5.4
+360,Dhanpura,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Dhanpura,-,-,-,-,-,-,29.88722222,78.13500000,,30-01-2024 10:00,6.84
+361,Dhansari,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.90861100,79.35444400,,30-01-2023 08:00,30
+362,Dhansari,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.90861100,79.35444400,,30-05-2023 10:00,3.39
+363,Dhansari,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.90861100,79.35444400,,30-08-2023 10:00,74.53
+364,Dhansari,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.90861100,79.35444400,,30-11-2023 10:00,54.55
+365,Dhansari,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.90861100,79.35444400,,30-01-2024 10:00,26.67
+366,Dharanaula,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.57083300,79.67638900,,30-01-2023 08:00,7.89
+367,Dharanaula,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.57083300,79.67638900,,30-05-2023 10:00,6.8
+368,Dharanaula,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.57083300,79.67638900,,30-08-2023 10:00,7.03
+369,Dharanaula,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.57083300,79.67638900,,30-11-2023 10:00,6.67
+370,Dharanaula,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.57083300,79.67638900,,30-01-2024 10:00,6
+371,Dharasu_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.60027800,78.31472200,,30-01-2023 08:00,8.4
+372,Dharasu_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.60027800,78.31472200,,30-05-2023 10:00,3.75
+373,Dharasu_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.60027800,78.31472200,,30-08-2023 10:00,10.45
+374,Dharasu_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.60027800,78.31472200,,30-11-2023 10:00,8.92
+375,Dharasu_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.60027800,78.31472200,,30-01-2024 10:00,11.56
+376,Dharmawala_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.41750000,77.72805600,,30-01-2023 08:00,3.59
+377,Dharmawala_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.41750000,77.72805600,,30-05-2023 10:00,
+378,Dharmawala_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.41750000,77.72805600,,30-08-2023 10:00,5.06
+379,Dhela HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhela,-,-,-,-,-,-,29.41805556,79.00000000,,10-01-2021 00:00,77.32
+380,Dhela HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhela,-,-,-,-,-,-,29.41805556,79.00000000,,31-08-2021 06:00,67.11
+381,Dhela HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhela,-,-,-,-,-,-,29.41805556,79.00000000,,30-05-2022 06:00,69.82
+382,Dhela HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhela,-,-,-,-,-,-,29.41805556,79.00000000,,30-01-2023 08:00,79.1
+383,Dhela HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhela,-,-,-,-,-,-,29.41805556,79.00000000,,30-05-2023 10:00,67.45
+384,Dhela HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhela,-,-,-,-,-,-,29.41805556,79.00000000,,03-08-2023 10:00,67.45
+385,Dhela HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhela,-,-,-,-,-,-,29.41805556,79.00000000,,30-08-2023 10:00,67.08
+386,Dhela HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhela,-,-,-,-,-,-,29.41805556,79.00000000,,30-11-2023 10:00,64.58
+387,Dhoniya HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhoniya,-,-,-,-,-,-,29.38611111,79.28694444,,10-01-2021 00:00,65.28
+388,Dhoniya HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhoniya,-,-,-,-,-,-,29.38611111,79.28694444,,31-08-2021 06:00,48.61
+389,Dhoniya HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhoniya,-,-,-,-,-,-,29.38611111,79.28694444,,30-11-2021 06:00,37.04
+390,Dhoniya HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhoniya,-,-,-,-,-,-,29.38611111,79.28694444,,30-05-2022 06:00,48.48
+391,Dhoniya HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhoniya,-,-,-,-,-,-,29.38611111,79.28694444,,30-01-2023 08:00,64.43
+392,Dhoniya HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhoniya,-,-,-,-,-,-,29.38611111,79.28694444,,30-05-2023 10:00,69.79
+393,Dhoniya HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhoniya,-,-,-,-,-,-,29.38611111,79.28694444,,03-08-2023 10:00,69.79
+394,Dhoniya HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhoniya,-,-,-,-,-,-,29.38611111,79.28694444,,30-08-2023 10:00,39.46
+395,Dhoniya HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhoniya,-,-,-,-,-,-,29.38611111,79.28694444,,30-11-2023 10:00,41.98
+396,Dhoniya HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Dhoniya,-,-,-,-,-,-,29.38611111,79.28694444,,30-01-2024 10:00,48.14
+397,Dhyanpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.99388900,79.77388900,,30-01-2023 08:00,1.17
+398,Dhyanpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.99388900,79.77388900,,30-05-2023 10:00,4.48
+399,Dhyanpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.99388900,79.77388900,,30-08-2023 10:00,0.85
+400,Dhyanpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.99388900,79.77388900,,30-11-2023 10:00,1.32
+401,Dhyanpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,28.99388900,79.77388900,,30-01-2024 10:00,2
+402,Dogaon,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.32861111,79.50555556,,30-01-2023 08:00,27.27
+403,Dogaon,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.32861111,79.50555556,,30-05-2023 10:00,14.39
+404,Dogaon,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.32861111,79.50555556,,03-08-2023 10:00,14.39
+405,Dogaon,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.32861111,79.50555556,,30-08-2023 10:00,46.11
+406,Dogaon,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.32861111,79.50555556,,30-11-2023 10:00,9.38
+407,Dogaon,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.32861111,79.50555556,,30-01-2024 10:00,37.5
+408,Dudhli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.21472200,78.05250000,,30-01-2023 08:00,44.21
+409,Dudhli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.21472200,78.05250000,,30-05-2023 10:00,41.4
+410,Dudhli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.21472200,78.05250000,,30-08-2023 10:00,37.06
+411,Dudhli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.21472200,78.05250000,,30-11-2023 10:00,24.58
+412,Dudhli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.21472200,78.05250000,,30-01-2024 10:00,29.69
+413,Dudhya Dayalwala,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.80305600,78.21166700,,30-01-2023 08:00,19.26
+414,Dudhya Dayalwala,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.80305600,78.21166700,,30-01-2024 10:00,16.34
+415,Dunda_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.71000000,78.34861100,,30-01-2023 08:00,33.54
+416,Dunda_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.71000000,78.34861100,,30-05-2023 10:00,33.4
+417,Dunda_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.71000000,78.34861100,,30-08-2023 10:00,29.14
+418,Dunda_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.71000000,78.34861100,,30-11-2023 10:00,32.08
+419,Dunda_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.71000000,78.34861100,,30-01-2024 10:00,37.06
+420,DWapur_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,-,-,-,-,-,-,-,-,29.29750000,78.95666700,,30-01-2023 08:00,3.47
+421,DWapur_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,-,-,-,-,-,-,-,-,29.29750000,78.95666700,,30-01-2024 10:00,3.52
+422,DWgiawala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17222200,78.23361100,,30-01-2023 08:00,6.39
+423,DWgiawala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17222200,78.23361100,,30-05-2023 10:00,7.4
+424,DWgiawala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17222200,78.23361100,,30-08-2023 10:00,4.9
+425,DWgiawala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17222200,78.23361100,,30-11-2023 10:00,5.9
+426,DWgiawala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.17222200,78.23361100,,30-01-2024 10:00,6.45
+427,Ganeshpur_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.75277800,78.47333300,,30-01-2023 08:00,17.14
+428,Ganeshpur_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.75277800,78.47333300,,30-05-2023 10:00,18.2
+429,Ganeshpur_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.75277800,78.47333300,,30-08-2023 10:00,15.23
+430,Ganeshpur_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.75277800,78.47333300,,30-11-2023 10:00,9.63
+431,Ganeshpur_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.75277800,78.47333300,,30-01-2024 10:00,10.05
+432,Ganganani Spring,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.90319400,78.68013900,,30-01-2023 08:00,131
+433,Ganganani Spring,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.90319400,78.68013900,,30-05-2023 10:00,9.6
+434,Ganganani Spring,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.90319400,78.68013900,,30-08-2023 10:00,450
+435,Ganganani Spring,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.90319400,78.68013900,,30-11-2023 10:00,270.02
+436,Ganganani Spring,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.90319400,78.68013900,,30-01-2024 10:00,231.58
+437,Gangapur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Gangapur,-,-,-,-,-,-,28.98361111,79.45277778,,10-01-2021 00:00,2.9
+438,Gangapur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Gangapur,-,-,-,-,-,-,28.98361111,79.45277778,,31-08-2021 06:00,3.58
+439,Gangapur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Gangapur,-,-,-,-,-,-,28.98361111,79.45277778,,30-11-2021 06:00,2.36
+440,Gangapur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Gangapur,-,-,-,-,-,-,28.98361111,79.45277778,,30-05-2022 06:00,4.59
+441,Gangapur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Gangapur,-,-,-,-,-,-,28.98361111,79.45277778,,30-08-2022 06:00,4.44
+442,Gangapur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Gangapur,-,-,-,-,-,-,28.98361111,79.45277778,,30-11-2022 06:00,2.26
+443,Gangapur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Gangapur,-,-,-,-,-,-,28.98361111,79.45277778,,30-01-2023 08:00,2.78
+444,Gangapur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Gangapur,-,-,-,-,-,-,28.98361111,79.45277778,,30-05-2023 10:00,5.18
+445,Gangapur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Gangapur,-,-,-,-,-,-,28.98361111,79.45277778,,30-08-2023 10:00,1.85
+446,Gangapur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Gangapur,-,-,-,-,-,-,28.98361111,79.45277778,,30-11-2023 10:00,2.75
+447,Gangapur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Gangapur,-,-,-,-,-,-,28.98361111,79.45277778,,30-01-2024 10:00,2.75
+448,Garampani,CGWB,5,Uttarakhand,51,Nainital,DHARI,-,-,-,-,-,-,-,-,29.48055556,79.48194444,,30-01-2023 08:00,60
+449,Garampani,CGWB,5,Uttarakhand,51,Nainital,DHARI,-,-,-,-,-,-,-,-,29.48055556,79.48194444,,30-05-2023 10:00,23.05
+450,Garampani,CGWB,5,Uttarakhand,51,Nainital,DHARI,-,-,-,-,-,-,-,-,29.48055556,79.48194444,,03-08-2023 10:00,23.05
+451,Garampani,CGWB,5,Uttarakhand,51,Nainital,DHARI,-,-,-,-,-,-,-,-,29.48055556,79.48194444,,30-08-2023 10:00,35.16
+452,Garampani,CGWB,5,Uttarakhand,51,Nainital,DHARI,-,-,-,-,-,-,-,-,29.48055556,79.48194444,,30-11-2023 10:00,22.22
+453,Garampani,CGWB,5,Uttarakhand,51,Nainital,DHARI,-,-,-,-,-,-,-,-,29.48055556,79.48194444,,30-01-2024 10:00,16.67
+454,Garjiya,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Garjiya,-,-,-,-,-,-,29.48861111,79.14194444,,10-01-2021 00:00,4
+455,Garjiya,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Garjiya,-,-,-,-,-,-,29.48861111,79.14194444,,31-08-2021 06:00,3
+456,Garjiya,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Garjiya,-,-,-,-,-,-,29.48861111,79.14194444,,30-05-2023 10:00,
+457,Garjiya,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Garjiya,-,-,-,-,-,-,29.48861111,79.14194444,,03-08-2023 10:00,
+458,Garjiya,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Garjiya,-,-,-,-,-,-,29.48861111,79.14194444,,30-08-2023 10:00,3.43
+459,Garjiya,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Garjiya,-,-,-,-,-,-,29.48861111,79.14194444,,30-11-2023 10:00,3.63
+460,Govardhanpur,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.70972200,77.96388900,,30-01-2023 08:00,2.18
+461,Govardhanpur,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.70972200,77.96388900,,30-05-2023 10:00,2.53
+462,Govardhanpur,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.70972200,77.96388900,,30-08-2023 10:00,0.19
+463,Govardhanpur,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.70972200,77.96388900,,30-11-2023 10:00,2.39
+464,Govardhanpur,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.70972200,77.96388900,,30-01-2024 10:00,2.17
+465,Gularghagti,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.24388900,78.13000000,,30-01-2023 08:00,11.6
+466,Gularghagti,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.24388900,78.13000000,,30-05-2023 10:00,14.02
+467,Gularghagti,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.24388900,78.13000000,,30-08-2023 10:00,5.95
+468,Gularghagti,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.24388900,78.13000000,,30-11-2023 10:00,10.01
+469,Gularghagti,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.24388900,78.13000000,,30-01-2024 10:00,11.83
+470,Guruda-I,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.81666700,79.61388900,,30-01-2023 08:00,3.52
+471,Guruda-I,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.81666700,79.61388900,,30-05-2023 10:00,1.26
+472,Guruda-I,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.81666700,79.61388900,,30-08-2023 10:00,3.24
+473,Guruda-I,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.81666700,79.61388900,,30-11-2023 10:00,1.94
+474,Guruda-I,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.81666700,79.61388900,,30-01-2024 10:00,13.64
+475,Gurukul Narsen,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.71333300,77.91111100,,30-01-2023 08:00,8.08
+476,Gurukul Narsen,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.71333300,77.91111100,,30-05-2023 10:00,5.49
+477,Gurukul Narsen,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.71333300,77.91111100,,30-08-2023 10:00,2.64
+478,Gurukul Narsen,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.71333300,77.91111100,,30-01-2024 10:00,4.92
+479,Harbanswala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.32333300,77.99222200,,30-01-2023 08:00,46.18
+480,Harbanswala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.32333300,77.99222200,,30-05-2023 10:00,51.52
+481,Harbanswala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.32333300,77.99222200,,30-08-2023 10:00,46.1
+482,Harbanswala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.32333300,77.99222200,,30-11-2023 10:00,44.07
+483,Harbanswala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.32333300,77.99222200,,30-01-2024 10:00,45.95
+484,Haripur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.51611100,77.83555600,,30-01-2023 08:00,10.17
+485,Haripur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.51611100,77.83555600,,30-05-2023 10:00,11.1
+486,Haripur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.51611100,77.83555600,,30-08-2023 10:00,7.42
+487,Haripur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.51611100,77.83555600,,30-11-2023 10:00,10.11
+488,Haripur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.51611100,77.83555600,,30-01-2024 10:00,10.76
+489,Herbertpur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43666700,77.74277800,,30-01-2023 08:00,10.42
+490,Herbertpur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43666700,77.74277800,,30-05-2023 10:00,10.25
+491,Herbertpur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43666700,77.74277800,,30-08-2023 10:00,6.29
+492,Herbertpur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43666700,77.74277800,,30-11-2023 10:00,9.24
+493,Herbertpur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43666700,77.74277800,,30-01-2024 10:00,9.69
+494,Hussainpur,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Hussainpur,-,-,-,-,-,-,29.77583333,77.99666667,,30-01-2023 08:00,1.73
+495,Hussainpur,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Hussainpur,-,-,-,-,-,-,29.77583333,77.99666667,,30-05-2023 10:00,2.31
+496,Hussainpur,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Hussainpur,-,-,-,-,-,-,29.77583333,77.99666667,,30-08-2023 10:00,0.51
+497,Hussainpur,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Hussainpur,-,-,-,-,-,-,29.77583333,77.99666667,,30-11-2023 10:00,1.91
+498,Hussainpur,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Hussainpur,-,-,-,-,-,-,29.77583333,77.99666667,,30-01-2024 10:00,2.03
+499,Imlikhera,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.93472200,77.89444400,,30-01-2023 08:00,15.64
+500,Imlikhera,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.93472200,77.89444400,,30-05-2023 10:00,25.61
+501,Imlikhera,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.93472200,77.89444400,,30-08-2023 10:00,18.94
+502,Imlikhera,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.93472200,77.89444400,,30-11-2023 10:00,19.64
+503,Imlikhera,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.93472200,77.89444400,,30-01-2024 10:00,22.3
+504,Iqbalpur HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Iqbalpur,-,-,-,-,-,-,29.87444444,77.80000000,,30-01-2023 08:00,17.81
+505,Iqbalpur HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Iqbalpur,-,-,-,-,-,-,29.87444444,77.80000000,,30-05-2023 10:00,17.36
+506,Iqbalpur HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Iqbalpur,-,-,-,-,-,-,29.87444444,77.80000000,,30-11-2023 10:00,17.59
+507,Iqbalpur HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Iqbalpur,-,-,-,-,-,-,29.87444444,77.80000000,,30-01-2024 10:00,16.17
+508,Itola_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.66194400,79.60833300,,30-01-2023 08:00,2.4
+509,Itola_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.66194400,79.60833300,,30-05-2023 10:00,1.56
+510,Itola_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.66194400,79.60833300,,30-08-2023 10:00,4.38
+511,Itola_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.66194400,79.60833300,,30-11-2023 10:00,3.24
+512,Itola_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.66194400,79.60833300,,30-01-2024 10:00,3.24
+513,Jamuna Pull,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.50611100,77.83472200,,30-01-2023 08:00,14.18
+514,Jamuna Pull,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.50611100,77.83472200,,30-05-2023 10:00,13.6
+515,Jamuna Pull,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.50611100,77.83472200,,30-08-2023 10:00,11.82
+516,Jamuna Pull,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.50611100,77.83472200,,30-11-2023 10:00,14.1
+517,Jaspur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jaspur,-,-,-,-,-,-,29.27861111,78.83416667,,10-01-2021 00:00,16.9
+518,Jaspur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jaspur,-,-,-,-,-,-,29.27861111,78.83416667,,31-08-2021 06:00,5.94
+519,Jaspur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jaspur,-,-,-,-,-,-,29.27861111,78.83416667,,30-11-2021 06:00,13.23
+520,Jaspur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jaspur,-,-,-,-,-,-,29.27861111,78.83416667,,30-01-2022 07:00,16.83
+521,Jaspur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jaspur,-,-,-,-,-,-,29.27861111,78.83416667,,30-05-2022 06:00,17.29
+522,Jaspur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jaspur,-,-,-,-,-,-,29.27861111,78.83416667,,30-11-2022 06:00,15.96
+523,Jaspur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jaspur,-,-,-,-,-,-,29.27861111,78.83416667,,30-01-2023 08:00,13.8
+524,Jaspur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jaspur,-,-,-,-,-,-,29.27861111,78.83416667,,30-05-2023 10:00,17.28
+525,Jaspur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jaspur,-,-,-,-,-,-,29.27861111,78.83416667,,30-11-2023 10:00,17.26
+526,Jaspur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jaspur,-,-,-,-,-,-,29.27861111,78.83416667,,30-01-2024 10:00,15.96
+527,Jassodharpur,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.77469400,78.42829700,,30-01-2023 08:00,4.25
+528,Jassodharpur,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.77469400,78.42829700,,30-05-2023 10:00,6.62
+529,Jassodharpur,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.77469400,78.42829700,,30-11-2023 10:00,3.67
+530,Jassodharpur,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.77469400,78.42829700,,30-01-2024 10:00,4.1
+531,Jaswawala,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.96111100,77.95777800,,30-01-2023 08:00,3.32
+532,Jaswawala,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.96111100,77.95777800,,30-05-2023 10:00,3.97
+533,Jaswawala,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.96111100,77.95777800,,30-11-2023 10:00,2.33
+534,Jaswawala,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.96111100,77.95777800,,30-01-2024 10:00,3.1
+535,Jhabreda HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Jhabreda,-,-,-,-,-,-,29.80750000,77.77583333,,30-01-2023 08:00,8.43
+536,Jhabreda HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Jhabreda,-,-,-,-,-,-,29.80750000,77.77583333,,30-05-2023 10:00,9.59
+537,Jhabreda HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Jhabreda,-,-,-,-,-,-,29.80750000,77.77583333,,30-11-2023 10:00,6.73
+538,Jhabreda HP,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Jhabreda,-,-,-,-,-,-,29.80750000,77.77583333,,30-01-2024 10:00,10.25
+539,Jhagarpuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jhagarpuri,-,-,-,-,-,-,29.06194444,79.22611111,,10-01-2021 00:00,5.47
+540,Jhagarpuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jhagarpuri,-,-,-,-,-,-,29.06194444,79.22611111,,31-08-2021 06:00,2.52
+541,Jhagarpuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jhagarpuri,-,-,-,-,-,-,29.06194444,79.22611111,,30-01-2022 07:00,4.44
+542,Jhagarpuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jhagarpuri,-,-,-,-,-,-,29.06194444,79.22611111,,30-05-2022 06:00,2.28
+543,Jhagarpuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jhagarpuri,-,-,-,-,-,-,29.06194444,79.22611111,,30-08-2022 06:00,5.18
+544,Jhagarpuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jhagarpuri,-,-,-,-,-,-,29.06194444,79.22611111,,30-11-2022 06:00,5.38
+545,Jhagarpuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jhagarpuri,-,-,-,-,-,-,29.06194444,79.22611111,,30-05-2023 10:00,7.46
+546,Jhagarpuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jhagarpuri,-,-,-,-,-,-,29.06194444,79.22611111,,30-01-2024 10:00,4.46
+547,Jhagarpuri HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jhagarpuri Hp,-,-,-,-,-,-,29.05861111,79.22555556,,31-08-2021 06:00,2.52
+548,Jhagarpuri HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jhagarpuri Hp,-,-,-,-,-,-,29.05861111,79.22555556,,30-11-2021 06:00,7.13
+549,Jhagarpuri HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jhagarpuri Hp,-,-,-,-,-,-,29.05861111,79.22555556,,30-01-2023 08:00,5.32
+550,Jhagarpuri HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jhagarpuri Hp,-,-,-,-,-,-,29.05861111,79.22555556,,30-11-2023 10:00,7.58
+551,Jhagarpuri HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jhagarpuri Hp,-,-,-,-,-,-,29.05861111,79.22555556,,30-01-2024 10:00,8.11
+552,Jhajra,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Jhajra,-,-,-,-,-,-,30.34000000,77.91666667,,10-01-2021 00:00,13.11
+553,Jhajra,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Jhajra,-,-,-,-,-,-,30.34000000,77.91666667,,31-08-2021 06:00,7.7
+554,Jhajra,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Jhajra,-,-,-,-,-,-,30.34000000,77.91666667,,30-11-2021 06:00,7.32
+555,Jhajra,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Jhajra,-,-,-,-,-,-,30.34000000,77.91666667,,30-01-2022 07:00,9.92
+556,Jhajra,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Jhajra,-,-,-,-,-,-,30.34000000,77.91666667,,30-05-2022 06:00,13.61
+557,Jhajra,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Jhajra,-,-,-,-,-,-,30.34000000,77.91666667,,30-08-2022 06:00,7
+558,Jhajra,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Jhajra,-,-,-,-,-,-,30.34000000,77.91666667,,30-11-2022 06:00,5.48
+559,Jhajra,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Jhajra,-,-,-,-,-,-,30.34000000,77.91666667,,30-05-2023 10:00,15.77
+560,Jhajra,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Jhajra,-,-,-,-,-,-,30.34000000,77.91666667,,30-11-2023 10:00,6.29
+561,Jhajra,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Jhajra,-,-,-,-,-,-,30.34000000,77.91666667,,30-01-2024 10:00,10.59
+562,Jhajra_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43861100,77.74777800,,30-01-2023 08:00,11.02
+563,Jhajra_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43861100,77.74777800,,30-01-2023 08:00,9.63
+564,Jhajra_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43861100,77.74777800,,30-05-2023 10:00,13.33
+565,Jhajra_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43861100,77.74777800,,30-05-2023 10:00,
+566,Jhajra_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43861100,77.74777800,,30-08-2023 10:00,6.26
+567,Jhajra_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43861100,77.74777800,,30-08-2023 10:00,5.15
+568,Jhajra_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43861100,77.74777800,,30-11-2023 10:00,6.32
+569,Jhajra_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43861100,77.74777800,,30-01-2024 10:00,9.37
+570,Jharkhandi,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,-,-,-,-,-,-,-,-,-,29.21166700,79.23138900,,30-01-2023 08:00,1.03
+571,Jharkhandi,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,-,-,-,-,-,-,-,-,-,29.21166700,79.23138900,,30-05-2023 10:00,3.02
+572,Jharkhandi,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,-,-,-,-,-,-,-,-,-,29.21166700,79.23138900,,30-11-2023 10:00,0.49
+573,Jharkhandi,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,-,-,-,-,-,-,-,-,-,29.21166700,79.23138900,,30-01-2024 10:00,0.53
+574,Jholi_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.63194400,79.60083300,,30-01-2023 08:00,17.65
+575,Jholi_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.63194400,79.60083300,,30-05-2023 10:00,10.08
+576,Jholi_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.63194400,79.60083300,,30-08-2023 10:00,10
+577,Jholi_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.63194400,79.60083300,,30-11-2023 10:00,10.34
+578,Jholi_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.63194400,79.60083300,,30-01-2024 10:00,9.38
+579,Jogipura HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jogipura,-,-,-,-,-,-,29.22861111,79.10500000,,10-01-2021 00:00,3.95
+580,Jogipura HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jogipura,-,-,-,-,-,-,29.22861111,79.10500000,,31-08-2021 06:00,4.71
+581,Jogipura HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jogipura,-,-,-,-,-,-,29.22861111,79.10500000,,30-11-2021 06:00,3.91
+582,Jogipura HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jogipura,-,-,-,-,-,-,29.22861111,79.10500000,,30-05-2022 06:00,5.98
+583,Jogipura HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jogipura,-,-,-,-,-,-,29.22861111,79.10500000,,30-08-2022 06:00,6.59
+584,Jogipura HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jogipura,-,-,-,-,-,-,29.22861111,79.10500000,,30-11-2022 06:00,7.86
+585,Jogipura HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jogipura,-,-,-,-,-,-,29.22861111,79.10500000,,30-01-2023 08:00,4.35
+586,Jogipura HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jogipura,-,-,-,-,-,-,29.22861111,79.10500000,,30-05-2023 10:00,5.53
+587,Jogipura HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jogipura,-,-,-,-,-,-,29.22861111,79.10500000,,30-11-2023 10:00,4.09
+588,Jogipura HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Jogipura,-,-,-,-,-,-,29.22861111,79.10500000,,30-01-2024 10:00,4.46
+589,Judli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.42388900,77.69555600,,30-01-2023 08:00,13.56
+590,Judli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.42388900,77.69555600,,30-05-2023 10:00,13.64
+591,Judli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.42388900,77.69555600,,30-11-2023 10:00,12.81
+592,Judli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.42388900,77.69555600,,30-01-2024 10:00,13.39
+593,Jyolikot,CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.34166700,79.48694400,,30-01-2023 08:00,16.22
+594,Jyolikot,CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.34166700,79.48694400,,03-08-2023 10:00,11.08
+595,Jyolikot,CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.34166700,79.48694400,,30-08-2023 10:00,56.55
+596,Jyolikot,CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.34166700,79.48694400,,30-11-2023 10:00,26.09
+597,Jyolikot,CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.34166700,79.48694400,,30-01-2024 10:00,15
+598,Kaladhungi HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Kaladhungi,-,-,-,-,-,-,29.30250000,79.32805556,,10-01-2021 00:00,29.55
+599,Kaladhungi HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Kaladhungi,-,-,-,-,-,-,29.30250000,79.32805556,,30-11-2021 06:00,26.58
+600,Kaladhungi HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Kaladhungi,-,-,-,-,-,-,29.30250000,79.32805556,,30-05-2022 06:00,29.4
+601,Kaladhungi HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Kaladhungi,-,-,-,-,-,-,29.30250000,79.32805556,,30-08-2022 06:00,27.67
+602,Kaladhungi HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Kaladhungi,-,-,-,-,-,-,29.30250000,79.32805556,,30-11-2022 06:00,26.74
+603,Kaladhungi HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Kaladhungi,-,-,-,-,-,-,29.30250000,79.32805556,,30-01-2023 08:00,27.65
+604,Kaladhungi HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Kaladhungi,-,-,-,-,-,-,29.30250000,79.32805556,,30-05-2023 10:00,29.25
+605,Kaladhungi HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Kaladhungi,-,-,-,-,-,-,29.30250000,79.32805556,,03-08-2023 10:00,29.25
+606,Kaladhungi HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Kaladhungi,-,-,-,-,-,-,29.30250000,79.32805556,,30-11-2023 10:00,26.15
+607,Kaladhungi HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Kaladhungi,-,-,-,-,-,-,29.30250000,79.32805556,,30-01-2024 10:00,27.39
+608,Kalyanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Kalyanpur,-,-,-,-,-,-,28.98861111,79.69805556,,10-01-2021 00:00,2.69
+609,Kalyanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Kalyanpur,-,-,-,-,-,-,28.98861111,79.69805556,,31-08-2021 06:00,3.55
+610,Kalyanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Kalyanpur,-,-,-,-,-,-,28.98861111,79.69805556,,30-11-2021 06:00,1.78
+611,Kalyanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Kalyanpur,-,-,-,-,-,-,28.98861111,79.69805556,,30-05-2022 06:00,3.11
+612,Kalyanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Kalyanpur,-,-,-,-,-,-,28.98861111,79.69805556,,30-08-2022 06:00,2
+613,Kalyanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Kalyanpur,-,-,-,-,-,-,28.98861111,79.69805556,,30-11-2022 06:00,1.91
+614,Kalyanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Kalyanpur,-,-,-,-,-,-,28.98861111,79.69805556,,30-01-2023 08:00,2.9
+615,Kalyanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Kalyanpur,-,-,-,-,-,-,28.98861111,79.69805556,,30-05-2023 10:00,4.14
+616,Kalyanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Kalyanpur,-,-,-,-,-,-,28.98861111,79.69805556,,30-08-2023 10:00,1.16
+617,Kalyanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Kalyanpur,-,-,-,-,-,-,28.98861111,79.69805556,,30-11-2023 10:00,1.54
+618,Kalyanpur HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Kalyanpur,-,-,-,-,-,-,28.98861111,79.69805556,,30-01-2024 10:00,2.96
+619,Kamaria Pakka HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kamaria Pakka,-,-,-,-,-,-,28.91444444,79.44916667,,10-01-2021 00:00,4.92
+620,Kamaria Pakka HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kamaria Pakka,-,-,-,-,-,-,28.91444444,79.44916667,,31-08-2021 06:00,7.88
+621,Kamaria Pakka HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kamaria Pakka,-,-,-,-,-,-,28.91444444,79.44916667,,30-11-2021 06:00,3.27
+622,Kamaria Pakka HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kamaria Pakka,-,-,-,-,-,-,28.91444444,79.44916667,,30-05-2022 06:00,8.72
+623,Kamaria Pakka HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kamaria Pakka,-,-,-,-,-,-,28.91444444,79.44916667,,30-08-2022 06:00,10.5
+624,Kamaria Pakka HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kamaria Pakka,-,-,-,-,-,-,28.91444444,79.44916667,,30-11-2022 06:00,3.48
+625,Kamaria Pakka HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kamaria Pakka,-,-,-,-,-,-,28.91444444,79.44916667,,30-01-2023 08:00,3.07
+626,Kamaria Pakka HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kamaria Pakka,-,-,-,-,-,-,28.91444444,79.44916667,,30-05-2023 10:00,9.32
+627,Kamaria Pakka HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kamaria Pakka,-,-,-,-,-,-,28.91444444,79.44916667,,30-08-2023 10:00,3.28
+628,Kamaria Pakka HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kamaria Pakka,-,-,-,-,-,-,28.91444444,79.44916667,,30-11-2023 10:00,3.05
+629,Kamaria Pakka HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kamaria Pakka,-,-,-,-,-,-,28.91444444,79.44916667,,30-01-2024 10:00,4.99
+630,Kamaria Pakki HP (new),CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kamaria Pakka,-,-,-,-,-,-,28.91444444,79.44916667,,30-01-2024 10:00,4.99
+631,Kanakpur_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Rudrapur,-,-,-,-,-,-,-,-,28.96638900,79.47722200,,30-01-2023 08:00,0
+632,Kanakpur_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Rudrapur,-,-,-,-,-,-,-,-,28.96638900,79.47722200,,30-05-2023 10:00,3.62
+633,Kanakpur_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Rudrapur,-,-,-,-,-,-,-,-,28.96638900,79.47722200,,30-08-2023 10:00,1.5
+634,Kanakpur_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Rudrapur,-,-,-,-,-,-,-,-,28.96638900,79.47722200,,30-11-2023 10:00,2.14
+635,Kanakpur_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Rudrapur,-,-,-,-,-,-,-,-,28.96638900,79.47722200,,30-01-2024 10:00,3.01
+636,Kanwali,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Kanwali,-,-,-,-,-,-,30.31527778,78.00722222,,10-01-2021 00:00,12.8
+637,Kanwali,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Kanwali,-,-,-,-,-,-,30.31527778,78.00722222,,31-08-2021 06:00,8.2
+638,Kanwali,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Kanwali,-,-,-,-,-,-,30.31527778,78.00722222,,30-11-2021 06:00,11.5
+639,Kanwali,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Kanwali,-,-,-,-,-,-,30.31527778,78.00722222,,30-05-2022 06:00,13.27
+640,Kanwali,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Kanwali,-,-,-,-,-,-,30.31527778,78.00722222,,30-08-2022 06:00,8.88
+641,Kanwali,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Kanwali,-,-,-,-,-,-,30.31527778,78.00722222,,30-11-2022 06:00,10.85
+642,Kanwali,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Kanwali,-,-,-,-,-,-,30.31527778,78.00722222,,30-01-2023 08:00,12.68
+643,Kanwali,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Kanwali,-,-,-,-,-,-,30.31527778,78.00722222,,30-05-2023 10:00,12.05
+644,Kanwali,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Kanwali,-,-,-,-,-,-,30.31527778,78.00722222,,30-08-2023 10:00,7.05
+645,Kanwali,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Kanwali,-,-,-,-,-,-,30.31527778,78.00722222,,30-11-2023 10:00,12.2
+646,Kanwali,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Kanwali,-,-,-,-,-,-,30.31527778,78.00722222,,30-01-2024 10:00,12.27
+647,Kashipur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kashipur,-,-,-,-,-,-,29.21250000,78.96333333,,30-01-2022 07:00,3.6
+648,Kashipur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kashipur,-,-,-,-,-,-,29.21250000,78.96333333,,30-08-2022 06:00,3.6
+649,Kashipur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kashipur,-,-,-,-,-,-,29.21250000,78.96333333,,30-01-2023 08:00,4.36
+650,Kashipur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kashipur,-,-,-,-,-,-,29.21250000,78.96333333,,30-05-2023 10:00,7.62
+651,Kashipur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kashipur,-,-,-,-,-,-,29.21250000,78.96333333,,30-11-2023 10:00,4.75
+652,Kashipur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kashipur,-,-,-,-,-,-,29.21250000,78.96333333,,30-01-2024 10:00,4.81
+653,Kashipur (New),CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kashipur,-,-,-,-,-,-,29.21222222,78.95944444,,30-11-2021 06:00,4.8
+654,Kashipur (New),CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kashipur,-,-,-,-,-,-,29.21222222,78.95944444,,30-05-2022 06:00,7.75
+655,Kashipur (New),CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kashipur,-,-,-,-,-,-,29.21222222,78.95944444,,30-11-2022 06:00,3.93
+656,Kashipur (New),CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kashipur,-,-,-,-,-,-,29.21222222,78.95944444,,30-01-2024 10:00,4.81
+657,Katarmal,CGWB,5,Uttarakhand,45,Almora,JAINTI,-,-,-,-,-,-,-,-,29.63611111,79.61416667,,30-01-2023 08:00,50
+658,Katarmal,CGWB,5,Uttarakhand,45,Almora,JAINTI,-,-,-,-,-,-,-,-,29.63611111,79.61416667,,30-05-2023 10:00,16.67
+659,Katarmal,CGWB,5,Uttarakhand,45,Almora,JAINTI,-,-,-,-,-,-,-,-,29.63611111,79.61416667,,30-08-2023 10:00,11.59
+660,Katarmal,CGWB,5,Uttarakhand,45,Almora,JAINTI,-,-,-,-,-,-,-,-,29.63611111,79.61416667,,30-11-2023 10:00,21.43
+661,Katarmal,CGWB,5,Uttarakhand,45,Almora,JAINTI,-,-,-,-,-,-,-,-,29.63611111,79.61416667,,30-01-2024 10:00,16.67
+662,Kathgodam HP,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,HALDWANI,Kathgodam,-,-,-,-,-,-,29.26833333,79.54527778,,10-01-2021 00:00,18.26
+663,Kathgodam HP,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,HALDWANI,Kathgodam,-,-,-,-,-,-,29.26833333,79.54527778,,31-08-2021 06:00,14.94
+664,Kathgodam HP,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,HALDWANI,Kathgodam,-,-,-,-,-,-,29.26833333,79.54527778,,30-11-2021 06:00,16.59
+665,Kathgodam HP,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,HALDWANI,Kathgodam,-,-,-,-,-,-,29.26833333,79.54527778,,30-05-2022 06:00,18.57
+666,Kathgodam HP,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,HALDWANI,Kathgodam,-,-,-,-,-,-,29.26833333,79.54527778,,30-08-2022 06:00,14.53
+667,Kathgodam HP,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,HALDWANI,Kathgodam,-,-,-,-,-,-,29.26833333,79.54527778,,30-11-2022 06:00,16.11
+668,Kathgodam HP,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,HALDWANI,Kathgodam,-,-,-,-,-,-,29.26833333,79.54527778,,30-01-2023 08:00,17.35
+669,Kathgodam HP,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,HALDWANI,Kathgodam,-,-,-,-,-,-,29.26833333,79.54527778,,30-05-2023 10:00,18.69
+670,Kathgodam HP,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,HALDWANI,Kathgodam,-,-,-,-,-,-,29.26833333,79.54527778,,03-08-2023 10:00,18.69
+671,Kathgodam HP,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,HALDWANI,Kathgodam,-,-,-,-,-,-,29.26833333,79.54527778,,30-11-2023 10:00,16.47
+672,Kathgodam HP,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,HALDWANI,Kathgodam,-,-,-,-,-,-,29.26833333,79.54527778,,30-01-2024 10:00,18.19
+673,Kaudia (Kotdwar),CGWB,5,Uttarakhand,52,PAURI GARHWAL,-,-,-,-,-,-,-,-,-,29.73111100,78.50750000,,30-01-2023 08:00,51.37
+674,Kaudia (Kotdwar),CGWB,5,Uttarakhand,52,PAURI GARHWAL,-,-,-,-,-,-,-,-,-,29.73111100,78.50750000,,30-05-2023 10:00,58.48
+675,Kaudia (Kotdwar),CGWB,5,Uttarakhand,52,PAURI GARHWAL,-,-,-,-,-,-,-,-,-,29.73111100,78.50750000,,30-08-2023 10:00,47.21
+676,Kaudia (Kotdwar),CGWB,5,Uttarakhand,52,PAURI GARHWAL,-,-,-,-,-,-,-,-,-,29.73111100,78.50750000,,30-11-2023 10:00,43.2
+677,Kaudia (Kotdwar),CGWB,5,Uttarakhand,52,PAURI GARHWAL,-,-,-,-,-,-,-,-,-,29.73111100,78.50750000,,30-01-2024 10:00,47.83
+678,Khaat Baas HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Khaat Baas,-,-,-,-,-,-,29.09888889,79.69277778,,10-01-2021 00:00,33.4
+679,Khaat Baas HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Khaat Baas,-,-,-,-,-,-,29.09888889,79.69277778,,31-08-2021 06:00,32.98
+680,Khaat Baas HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Khaat Baas,-,-,-,-,-,-,29.09888889,79.69277778,,30-11-2021 06:00,28
+681,Khaat Baas HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Khaat Baas,-,-,-,-,-,-,29.09888889,79.69277778,,30-05-2022 06:00,26.5
+682,Khaat Baas HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Khaat Baas,-,-,-,-,-,-,29.09888889,79.69277778,,30-08-2022 06:00,34.04
+683,Khaat Baas HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Khaat Baas,-,-,-,-,-,-,29.09888889,79.69277778,,30-11-2022 06:00,28.72
+684,Khaat Baas HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Khaat Baas,-,-,-,-,-,-,29.09888889,79.69277778,,30-01-2023 08:00,29.24
+685,Khaat Baas HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Khaat Baas,-,-,-,-,-,-,29.09888889,79.69277778,,30-05-2023 10:00,37.48
+686,Khaat Baas HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Khaat Baas,-,-,-,-,-,-,29.09888889,79.69277778,,03-08-2023 10:00,37.48
+687,Khaat Baas HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Khaat Baas,-,-,-,-,-,-,29.09888889,79.69277778,,30-11-2023 10:00,28.34
+688,Khaat Baas HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Khaat Baas,-,-,-,-,-,-,29.09888889,79.69277778,,30-01-2024 10:00,31.42
+689,Khadiri (Khadak Maf),CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.06444400,78.22333300,,30-01-2023 08:00,16.79
+690,Khadiri (Khadak Maf),CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.06444400,78.22333300,,30-05-2023 10:00,14.78
+691,Khadiri (Khadak Maf),CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.06444400,78.22333300,,30-08-2023 10:00,9.2
+692,Khadiri (Khadak Maf),CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.06444400,78.22333300,,30-11-2023 10:00,13.39
+693,Khadiri (Khadak Maf),CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.06444400,78.22333300,,30-01-2024 10:00,13.47
+694,Khandgaon,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.01611100,78.20500000,,30-01-2023 08:00,10.01
+695,Khandgaon,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.01611100,78.20500000,,30-05-2023 10:00,13.14
+696,Khandgaon,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.01611100,78.20500000,,30-08-2023 10:00,1.22
+697,Khandgaon,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.01611100,78.20500000,,30-11-2023 10:00,4.23
+698,Khandgaon,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.01611100,78.20500000,,30-01-2024 10:00,6.66
+699,Khandoli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.38666700,77.97305600,,30-01-2023 08:00,375
+700,Khandoli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.38666700,77.97305600,,30-05-2023 10:00,16.2
+701,Khandoli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.38666700,77.97305600,,30-08-2023 10:00,6.25
+702,Khandoli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.38666700,77.97305600,,30-11-2023 10:00,16.08
+703,Khandoli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.38666700,77.97305600,,30-01-2024 10:00,15.03
+704,Khatima,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Khatima,-,-,-,-,-,-,28.91916667,79.96611111,,10-01-2021 00:00,1.41
+705,Khatima,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Khatima,-,-,-,-,-,-,28.91916667,79.96611111,,31-08-2021 06:00,0.84
+706,Khatima,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Khatima,-,-,-,-,-,-,28.91916667,79.96611111,,30-11-2021 06:00,1.24
+707,Khatima,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Khatima,-,-,-,-,-,-,28.91916667,79.96611111,,30-01-2022 07:00,1.28
+708,Khatima,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Khatima,-,-,-,-,-,-,28.91916667,79.96611111,,30-05-2022 06:00,2.55
+709,Khatima,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Khatima,-,-,-,-,-,-,28.91916667,79.96611111,,30-08-2022 06:00,0.88
+710,Khatima,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Khatima,-,-,-,-,-,-,28.91916667,79.96611111,,30-11-2022 06:00,1.44
+711,Khatima,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Khatima,-,-,-,-,-,-,28.91916667,79.96611111,,30-01-2023 08:00,2.08
+712,Khatima,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Khatima,-,-,-,-,-,-,28.91916667,79.96611111,,30-05-2023 10:00,2.92
+713,Khatima,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Khatima,-,-,-,-,-,-,28.91916667,79.96611111,,30-11-2023 10:00,1.78
+714,Khatima,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Khatima,-,-,-,-,-,-,28.91916667,79.96611111,,30-01-2024 10:00,250.7
+715,Khera Jat_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.68277800,77.81194400,,30-01-2023 08:00,4.78
+716,Khera Jat_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.68277800,77.81194400,,30-05-2023 10:00,7.91
+717,Khera Jat_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.68277800,77.81194400,,30-11-2023 10:00,4.13
+718,Khera Jat_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.68277800,77.81194400,,30-01-2024 10:00,4.75
+719,Kichha,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kichha,-,-,-,-,-,-,28.90944444,79.52222222,,10-01-2021 00:00,8.47
+720,Kichha,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kichha,-,-,-,-,-,-,28.90944444,79.52222222,,31-08-2021 06:00,5.91
+721,Kichha,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kichha,-,-,-,-,-,-,28.90944444,79.52222222,,30-11-2021 06:00,7.92
+722,Kichha,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kichha,-,-,-,-,-,-,28.90944444,79.52222222,,30-01-2022 07:00,5.85
+723,Kichha,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kichha,-,-,-,-,-,-,28.90944444,79.52222222,,30-05-2022 06:00,6.77
+724,Kichha,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kichha,-,-,-,-,-,-,28.90944444,79.52222222,,30-08-2022 06:00,9.75
+725,Kichha,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kichha,-,-,-,-,-,-,28.90944444,79.52222222,,30-11-2022 06:00,7.76
+726,Kichha,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kichha,-,-,-,-,-,-,28.90944444,79.52222222,,30-01-2023 08:00,8.04
+727,Kichha,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kichha,-,-,-,-,-,-,28.90944444,79.52222222,,30-05-2023 10:00,10.04
+728,Kichha,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kichha,-,-,-,-,-,-,28.90944444,79.52222222,,30-11-2023 10:00,10.93
+729,Kichha,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Kichha,-,-,-,-,-,-,28.90944444,79.52222222,,30-01-2024 10:00,8.43
+730,Kopa Signal,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,-,-,-,-,-,-,-,-,29.11527800,79.29444400,,30-01-2023 08:00,0
+731,Kopa Signal,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,-,-,-,-,-,-,-,-,29.11527800,79.29444400,,30-05-2023 10:00,0.7
+732,Kopa Signal,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,-,-,-,-,-,-,-,-,29.11527800,79.29444400,,30-11-2023 10:00,0.46
+733,Kopa Signal,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,-,-,-,-,-,-,-,-,29.11527800,79.29444400,,30-01-2024 10:00,3
+734,Kota Muradnagar,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.97222200,77.94972200,,30-01-2023 08:00,9.92
+735,Kota Muradnagar,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.97222200,77.94972200,,30-05-2023 10:00,8.83
+736,Kota Muradnagar,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.97222200,77.94972200,,30-08-2023 10:00,0
+737,Kota Muradnagar,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.97222200,77.94972200,,30-11-2023 10:00,8.65
+738,Kota Muradnagar,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.97222200,77.94972200,,30-01-2024 10:00,10.82
+739,Kotimachak,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.24472200,78.20833300,,30-01-2023 08:00,19.28
+740,Kotimachak,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.24472200,78.20833300,,30-05-2023 10:00,21.12
+741,Kotimachak,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.24472200,78.20833300,,30-08-2023 10:00,8.42
+742,Kotimachak,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.24472200,78.20833300,,30-11-2023 10:00,16.48
+743,Kotimachak,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.24472200,78.20833300,,30-01-2024 10:00,19.31
+744,Kuanwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Kuanwala,-,-,-,-,-,-,30.24527778,78.10194444,,10-01-2021 00:00,5.73
+745,Kuanwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Kuanwala,-,-,-,-,-,-,30.24527778,78.10194444,,31-08-2021 06:00,1
+746,Kuanwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Kuanwala,-,-,-,-,-,-,30.24527778,78.10194444,,30-11-2021 06:00,2.75
+747,Kuanwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Kuanwala,-,-,-,-,-,-,30.24527778,78.10194444,,30-05-2022 06:00,7.89
+748,Kuanwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Kuanwala,-,-,-,-,-,-,30.24527778,78.10194444,,30-08-2022 06:00,0.61
+749,Kuanwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Kuanwala,-,-,-,-,-,-,30.24527778,78.10194444,,30-11-2022 06:00,1.91
+750,Kuanwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Kuanwala,-,-,-,-,-,-,30.24527778,78.10194444,,30-01-2023 08:00,4.77
+751,Kuanwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Kuanwala,-,-,-,-,-,-,30.24527778,78.10194444,,30-05-2023 10:00,5.95
+752,Kuanwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Kuanwala,-,-,-,-,-,-,30.24527778,78.10194444,,30-08-2023 10:00,0.65
+753,Kuanwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Kuanwala,-,-,-,-,-,-,30.24527778,78.10194444,,30-11-2023 10:00,1.67
+754,Kuanwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Kuanwala,-,-,-,-,-,-,30.24527778,78.10194444,,30-01-2024 10:00,3.49
+755,Kudaghat (Kuda Pahar),CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.37083300,79.46027800,,30-01-2023 08:00,9.38
+756,Kudaghat (Kuda Pahar),CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.37083300,79.46027800,,30-05-2023 10:00,2
+757,Kudaghat (Kuda Pahar),CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.37083300,79.46027800,,03-08-2023 10:00,2
+758,Kudaghat (Kuda Pahar),CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.37083300,79.46027800,,30-08-2023 10:00,36.88
+759,Kudaghat (Kuda Pahar),CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.37083300,79.46027800,,30-11-2023 10:00,8.57
+760,Kudaghat (Kuda Pahar),CGWB,5,Uttarakhand,51,Nainital,-,-,-,-,-,-,-,-,-,29.37083300,79.46027800,,30-01-2024 10:00,8.57
+761,Ladpur Pz *,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.31388900,78.07555600,,30-01-2023 08:00,84.3
+762,Ladpur Pz *,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.31388900,78.07555600,,30-05-2023 10:00,89.93
+763,Ladpur Pz *,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.31388900,78.07555600,,30-08-2023 10:00,81.14
+764,Ladpur Pz *,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.31388900,78.07555600,,30-11-2023 10:00,78.85
+765,Ladpur Pz *,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.31388900,78.07555600,,30-01-2024 10:00,82.61
+766,Lakhnauta,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.72888900,77.79722200,,30-01-2023 08:00,6.6
+767,Lakhnauta,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.72888900,77.79722200,,30-05-2023 10:00,7.71
+768,Lakhnauta,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.72888900,77.79722200,,30-08-2023 10:00,4.71
+769,Lakhnauta,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.72888900,77.79722200,,30-11-2023 10:00,5.81
+770,Lakhnauta,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.72888900,77.79722200,,30-01-2024 10:00,6.09
+771,Laksar,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Laksar,-,-,-,-,-,-,29.75888889,78.03611111,,30-05-2023 10:00,6.39
+772,Laksar,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Laksar,-,-,-,-,-,-,29.75888889,78.03611111,,30-08-2023 10:00,1.22
+773,Laksar,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Laksar,-,-,-,-,-,-,29.75888889,78.03611111,,30-01-2024 10:00,2.68
+774,Laksar_1,CGWB,5,Uttarakhand,50,Haridwar,Laksar,-,-,-,-,-,-,-,-,30.25861100,78.03666700,,30-01-2023 08:00,4.32
+775,Laksar_1,CGWB,5,Uttarakhand,50,Haridwar,Laksar,-,-,-,-,-,-,-,-,30.25861100,78.03666700,,30-08-2023 10:00,1.22
+776,Laksar_1,CGWB,5,Uttarakhand,50,Haridwar,Laksar,-,-,-,-,-,-,-,-,30.25861100,78.03666700,,30-11-2023 10:00,2.62
+777,Laksar_1,CGWB,5,Uttarakhand,50,Haridwar,Laksar,-,-,-,-,-,-,-,-,30.25861100,78.03666700,,30-01-2024 10:00,2.68
+778,Laldhang,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.85027800,78.31444400,,30-01-2023 08:00,58.5
+779,Laldhang,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.85027800,78.31444400,,30-05-2023 10:00,62.13
+780,Laldhang,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.85027800,78.31444400,,30-08-2023 10:00,52.62
+781,Laldhang,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.85027800,78.31444400,,30-11-2023 10:00,51.1
+782,Laldhang,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.85027800,78.31444400,,30-01-2024 10:00,53.42
+783,Lal kuan (new),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lal kuan (new),-,-,-,-,-,-,29.07444444,79.52222222,,10-01-2021 00:00,10.25
+784,Lal kuan (new),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lal kuan (new),-,-,-,-,-,-,29.07444444,79.52222222,,31-08-2021 06:00,12.4
+785,Lal kuan (new),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lal kuan (new),-,-,-,-,-,-,29.07444444,79.52222222,,30-11-2021 06:00,12.4
+786,Lal kuan (new),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lal kuan (new),-,-,-,-,-,-,29.07444444,79.52222222,,30-05-2022 06:00,12.4
+787,Lal kuan (new),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lal kuan (new),-,-,-,-,-,-,29.07444444,79.52222222,,30-08-2022 06:00,12.4
+788,Lal kuan (new),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lal kuan (new),-,-,-,-,-,-,29.07444444,79.52222222,,30-11-2022 06:00,13.9
+789,Lal kuan (new),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lal kuan (new),-,-,-,-,-,-,29.07444444,79.52222222,,30-01-2023 08:00,8.13
+790,Lal kuan (new),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lal kuan (new),-,-,-,-,-,-,29.07444444,79.52222222,,30-05-2023 10:00,15.78
+791,Lal kuan (new),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lal kuan (new),-,-,-,-,-,-,29.07444444,79.52222222,,03-08-2023 10:00,15.78
+792,Lal kuan (new),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lal kuan (new),-,-,-,-,-,-,29.07444444,79.52222222,,30-11-2023 10:00,6.92
+793,Lal kuan (new),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lal kuan (new),-,-,-,-,-,-,29.07444444,79.52222222,,30-01-2024 10:00,11.4
+794,Lalpuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,-,-,-,-,-,-,-,-,29.09638900,79.31000000,,30-01-2023 08:00,1.55
+795,Lalpuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,-,-,-,-,-,-,-,-,29.09638900,79.31000000,,30-05-2023 10:00,3.16
+796,Lalpuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,-,-,-,-,-,-,-,-,29.09638900,79.31000000,,30-11-2023 10:00,1.64
+797,Lalpuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,-,-,-,-,-,-,-,-,29.09638900,79.31000000,,30-01-2024 10:00,1.46
+798,Lal tapar,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Lal tapar,-,-,-,-,-,-,30.11972222,78.17388889,,10-01-2021 00:00,14.64
+799,Lal tapar,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Lal tapar,-,-,-,-,-,-,30.11972222,78.17388889,,31-08-2021 06:00,15.78
+800,Lal tapar,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Lal tapar,-,-,-,-,-,-,30.11972222,78.17388889,,30-01-2022 07:00,13.37
+801,Lal tapar,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Lal tapar,-,-,-,-,-,-,30.11972222,78.17388889,,30-05-2022 06:00,17.69
+802,Lal tapar,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Lal tapar,-,-,-,-,-,-,30.11972222,78.17388889,,30-08-2022 06:00,16.38
+803,Lal tapar,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Lal tapar,-,-,-,-,-,-,30.11972222,78.17388889,,30-11-2022 06:00,15.51
+804,Lal tapar,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Lal tapar,-,-,-,-,-,-,30.11972222,78.17388889,,30-01-2023 08:00,14.89
+805,Lal tapar,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Lal tapar,-,-,-,-,-,-,30.11972222,78.17388889,,30-05-2023 10:00,18.88
+806,Lal tapar,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Lal tapar,-,-,-,-,-,-,30.11972222,78.17388889,,30-08-2023 10:00,13.35
+807,Lal tapar,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Lal tapar,-,-,-,-,-,-,30.11972222,78.17388889,,30-11-2023 10:00,11.78
+808,Lal tapar,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Lal tapar,-,-,-,-,-,-,30.11972222,78.17388889,,30-01-2024 10:00,12.62
+809,Lamachaur (New),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lambachaur,-,-,-,-,-,-,29.22861111,79.41250000,,31-08-2021 06:00,53.78
+810,Lamachaur (New),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lambachaur,-,-,-,-,-,-,29.22861111,79.41250000,,30-05-2022 06:00,47.6
+811,Lamachaur (New),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lambachaur,-,-,-,-,-,-,29.22861111,79.41250000,,30-11-2022 06:00,41.74
+812,Lamachaur (New),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lambachaur,-,-,-,-,-,-,29.22861111,79.41250000,,30-05-2023 10:00,56.81
+813,Lamachaur (New),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lambachaur,-,-,-,-,-,-,29.22861111,79.41250000,,03-08-2023 10:00,56.81
+814,Lamachaur (New),CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lambachaur,-,-,-,-,-,-,29.22861111,79.41250000,,30-01-2024 10:00,48.53
+815,Lambachaur HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lambachaur,-,-,-,-,-,-,29.22861111,79.41305556,,30-11-2021 06:00,45.68
+816,Lambachaur HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lambachaur,-,-,-,-,-,-,29.22861111,79.41305556,,30-01-2023 08:00,42.36
+817,Lambachaur HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lambachaur,-,-,-,-,-,-,29.22861111,79.41305556,,30-11-2023 10:00,48.88
+818,Lambachaur HP,CGWB,5,Uttarakhand,51,Nainital,LALKUAN,Lalkuan,Lambachaur,-,-,-,-,-,-,29.22861111,79.41305556,,30-01-2024 10:00,48.53
+819,Landhaura_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.80833300,77.93000000,,30-01-2023 08:00,17.68
+820,Landhaura_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.80833300,77.93000000,,30-05-2023 10:00,18.07
+821,Landhaura_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.80833300,77.93000000,,30-08-2023 10:00,15.42
+822,Landhaura_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.80833300,77.93000000,,30-11-2023 10:00,14.84
+823,Landhaura_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.80833300,77.93000000,,30-01-2024 10:00,16
+824,Libhrahedi,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.76361100,77.86861100,,30-01-2023 08:00,6.89
+825,Libhrahedi,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.76361100,77.86861100,,30-05-2023 10:00,7.32
+826,Libhrahedi,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.76361100,77.86861100,,30-08-2023 10:00,3.29
+827,Libhrahedi,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.76361100,77.86861100,,30-11-2023 10:00,4.84
+828,Libhrahedi,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.76361100,77.86861100,,30-01-2024 10:00,5.42
+829,Lodh_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.78583300,79.52555600,,30-01-2023 08:00,8.57
+830,Lodh_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.78583300,79.52555600,,30-05-2023 10:00,8.02
+831,Lodh_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.78583300,79.52555600,,30-11-2023 10:00,5.45
+832,Lodh_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.78583300,79.52555600,,30-01-2024 10:00,2.4
+833,Luxmipur,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43777800,77.79000000,,30-01-2023 08:00,27.62
+834,Luxmipur,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43777800,77.79000000,,30-05-2023 10:00,30.52
+835,Luxmipur,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43777800,77.79000000,,30-11-2023 10:00,26.79
+836,Luxmipur,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.43777800,77.79000000,,30-01-2024 10:00,28.8
+837,Mahabir Nagar HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Mahabir Nagar,-,-,-,-,-,-,29.09250000,79.29305556,,10-01-2021 00:00,1.28
+838,Mahabir Nagar HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Mahabir Nagar,-,-,-,-,-,-,29.09250000,79.29305556,,31-08-2021 06:00,1.87
+839,Mahabir Nagar HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Mahabir Nagar,-,-,-,-,-,-,29.09250000,79.29305556,,30-11-2021 06:00,0.04
+840,Mahabir Nagar HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Mahabir Nagar,-,-,-,-,-,-,29.09250000,79.29305556,,30-05-2022 06:00,2.18
+841,Mahabir Nagar HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Mahabir Nagar,-,-,-,-,-,-,29.09250000,79.29305556,,30-08-2022 06:00,1.6
+842,Mahabir Nagar HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Mahabir Nagar,-,-,-,-,-,-,29.09250000,79.29305556,,30-11-2022 06:00,2.52
+843,Mahabir Nagar HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Mahabir Nagar,-,-,-,-,-,-,29.09250000,79.29305556,,30-01-2023 08:00,0.08
+844,Mahabir Nagar HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Mahabir Nagar,-,-,-,-,-,-,29.09250000,79.29305556,,30-05-2023 10:00,3.05
+845,Mahabir Nagar HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Mahabir Nagar,-,-,-,-,-,-,29.09250000,79.29305556,,30-11-2023 10:00,0.98
+846,Mahabir Nagar HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Mahabir Nagar,-,-,-,-,-,-,29.09250000,79.29305556,,30-01-2024 10:00,0.05
+847,Majhola HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Majhola,-,-,-,-,-,-,28.83111111,79.89750000,,01-01-2023 00:00,10
+848,Majhola HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Majhola,-,-,-,-,-,-,28.83111111,79.89750000,,30-01-2023 08:00,3.94
+849,Majhola HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Majhola,-,-,-,-,-,-,28.83111111,79.89750000,,30-05-2023 10:00,6.39
+850,Majhola HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Majhola,-,-,-,-,-,-,28.83111111,79.89750000,,30-11-2023 10:00,4.23
+851,Majhola HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,Jaspur,Majhola,-,-,-,-,-,-,28.83111111,79.89750000,,30-01-2024 10:00,4.56
+852,Majra,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Majra,-,-,-,-,-,-,30.29222222,78.00305556,,30-01-2023 08:00,31.98
+853,Majra,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Majra,-,-,-,-,-,-,30.29222222,78.00305556,,30-05-2023 10:00,36.79
+854,Majra,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Majra,-,-,-,-,-,-,30.29222222,78.00305556,,30-11-2023 10:00,30.37
+855,Majra,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Majra,-,-,-,-,-,-,30.29222222,78.00305556,,30-01-2024 10:00,33.29
+856,Malakpur Mazra,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.88140600,77.90735600,,30-01-2023 08:00,6.33
+857,Malakpur Mazra,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.88140600,77.90735600,,30-05-2023 10:00,7.32
+858,Malakpur Mazra,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.88140600,77.90735600,,30-08-2023 10:00,2.71
+859,Malakpur Mazra,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.88140600,77.90735600,,30-11-2023 10:00,4.62
+860,Malakpur Mazra,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.88140600,77.90735600,,30-01-2024 10:00,4.73
+861,Maldeota,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.34388900,78.12027800,,30-01-2023 08:00,12.5
+862,Maldeota,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.34388900,78.12027800,,30-05-2023 10:00,12.05
+863,Maldeota,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.34388900,78.12027800,,30-08-2023 10:00,4.47
+864,Maldeota,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.34388900,78.12027800,,30-11-2023 10:00,7.95
+865,Maldeota,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.34388900,78.12027800,,30-01-2024 10:00,12.21
+866,Maldhan Colony 1,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Maldhan Colony No One,-,-,-,-,-,-,29.31666667,78.98333333,,10-01-2021 00:00,2.43
+867,Maldhan Colony 1,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Maldhan Colony No One,-,-,-,-,-,-,29.31666667,78.98333333,,31-08-2021 06:00,5.98
+868,Maldhan Colony 1,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Maldhan Colony No One,-,-,-,-,-,-,29.31666667,78.98333333,,30-11-2021 06:00,2.58
+869,Maldhan Colony 1,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Maldhan Colony No One,-,-,-,-,-,-,29.31666667,78.98333333,,30-05-2022 06:00,5.5
+870,Maldhan Colony 1,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Maldhan Colony No One,-,-,-,-,-,-,29.31666667,78.98333333,,30-08-2022 06:00,5.53
+871,Maldhan Colony 1,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Maldhan Colony No One,-,-,-,-,-,-,29.31666667,78.98333333,,30-11-2022 06:00,2.22
+872,Maldhan Colony 1,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Maldhan Colony No One,-,-,-,-,-,-,29.31666667,78.98333333,,30-01-2023 08:00,2.56
+873,Maldhan Colony 1,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Maldhan Colony No One,-,-,-,-,-,-,29.31666667,78.98333333,,30-05-2023 10:00,6.43
+874,Maldhan Colony 1,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Maldhan Colony No One,-,-,-,-,-,-,29.31666667,78.98333333,,03-08-2023 10:00,6.43
+875,Maldhan Colony 1,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Maldhan Colony No One,-,-,-,-,-,-,29.31666667,78.98333333,,30-08-2023 10:00,0.06
+876,Maldhan Colony 1,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Maldhan Colony No One,-,-,-,-,-,-,29.31666667,78.98333333,,30-11-2023 10:00,3
+877,Maldhan Colony 1,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Maldhan Colony No One,-,-,-,-,-,-,29.31666667,78.98333333,,30-01-2024 10:00,3.1
+878,Maneri_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.73972200,78.52472200,,30-01-2023 08:00,28.76
+879,Maneri_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.73972200,78.52472200,,30-05-2023 10:00,30.2
+880,Maneri_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.73972200,78.52472200,,30-08-2023 10:00,24.21
+881,Maneri_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.73972200,78.52472200,,30-11-2023 10:00,28.41
+882,Maneri_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.73972200,78.52472200,,30-01-2024 10:00,27.48
+883,Mathrowala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.26527800,78.03250000,,30-01-2023 08:00,9.47
+884,Mathrowala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.26527800,78.03250000,,30-05-2023 10:00,12.02
+885,Mathrowala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.26527800,78.03250000,,30-08-2023 10:00,8.52
+886,Mathrowala,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.26527800,78.03250000,,30-11-2023 10:00,8.89
+887,Mehragaon (Someshwar),CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.78027800,79.60722200,,30-01-2023 08:00,1.09
+888,Mehragaon (Someshwar),CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.78027800,79.60722200,,30-05-2023 10:00,2.63
+889,Mehragaon (Someshwar),CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.78027800,79.60722200,,30-11-2023 10:00,8.35
+890,Mehragaon (Someshwar),CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.78027800,79.60722200,,30-01-2024 10:00,1.94
+891,Missarwala,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,-,-,-,-,-,-,-,-,29.22805600,78.93111100,,30-01-2023 08:00,9.47
+892,Missarwala,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,-,-,-,-,-,-,-,-,29.22805600,78.93111100,,30-05-2023 10:00,20.74
+893,Missarwala,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,-,-,-,-,-,-,-,-,29.22805600,78.93111100,,30-11-2023 10:00,11.27
+894,Missarwala,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Jaspur,-,-,-,-,-,-,-,-,29.22805600,78.93111100,,30-01-2024 10:00,9.27
+895,Mothrowala,CGWB,5,Uttarakhand,49,Dehradun,Rishikesh,DOIWALA,Dehradun,-,-,-,-,-,-,30.26527778,78.03250000,,30-01-2024 10:00,9.81
+896,Motichur,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Motichur,-,-,-,-,-,-,30.01250000,78.19388889,,30-05-2023 10:00,
+897,Mudlana,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.74416700,77.91388900,,30-01-2023 08:00,18.15
+898,Mudlana,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.74416700,77.91388900,,30-05-2023 10:00,18.88
+899,Mudlana,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.74416700,77.91388900,,30-08-2023 10:00,15.67
+900,Mudlana,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.74416700,77.91388900,,30-11-2023 10:00,16.32
+901,Mudlana,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.74416700,77.91388900,,30-01-2024 10:00,16.28
+902,Nagal_2,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.75888900,78.27777800,,30-01-2023 08:00,30.08
+903,Nagal_2,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.75888900,78.27777800,,30-05-2023 10:00,3.7
+904,Nagal_2,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.75888900,78.27777800,,30-08-2023 10:00,33.57
+905,Nagal_2,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.75888900,78.27777800,,30-11-2023 10:00,7.57
+906,Nagal_2,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.75888900,78.27777800,,30-01-2024 10:00,11.11
+907,Nanak Mata,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Nanak Mata,-,-,-,-,-,-,28.94750000,79.81305556,,10-01-2021 00:00,2.98
+908,Nanak Mata,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Nanak Mata,-,-,-,-,-,-,28.94750000,79.81305556,,31-08-2021 06:00,1.59
+909,Nanak Mata,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Nanak Mata,-,-,-,-,-,-,28.94750000,79.81305556,,30-11-2021 06:00,1.96
+910,Nanak Mata,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Nanak Mata,-,-,-,-,-,-,28.94750000,79.81305556,,30-01-2022 07:00,1.39
+911,Nanak Mata,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Nanak Mata,-,-,-,-,-,-,28.94750000,79.81305556,,30-05-2022 06:00,3.14
+912,Nanak Mata,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Nanak Mata,-,-,-,-,-,-,28.94750000,79.81305556,,30-08-2022 06:00,1.9
+913,Nanak Mata,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Nanak Mata,-,-,-,-,-,-,28.94750000,79.81305556,,30-11-2022 06:00,1.86
+914,Nanak Mata,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Nanak Mata,-,-,-,-,-,-,28.94750000,79.81305556,,30-01-2023 08:00,2.83
+915,Nanak Mata,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Nanak Mata,-,-,-,-,-,-,28.94750000,79.81305556,,30-05-2023 10:00,3.91
+916,Nanak Mata,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Nanak Mata,-,-,-,-,-,-,28.94750000,79.81305556,,30-08-2023 10:00,1.63
+917,Nanak Mata,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Nanak Mata,-,-,-,-,-,-,28.94750000,79.81305556,,30-11-2023 10:00,4.97
+918,Nanak Mata,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Nanak Mata,-,-,-,-,-,-,28.94750000,79.81305556,,30-01-2024 10:00,3.31
+919,Nanda ki Chauki,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Nanda ki Chauki,-,-,-,-,-,-,30.34666667,77.94666667,,10-01-2021 00:00,10.62
+920,Nanda ki Chauki,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Nanda ki Chauki,-,-,-,-,-,-,30.34666667,77.94666667,,31-08-2021 06:00,8.75
+921,Nanda ki Chauki,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Nanda ki Chauki,-,-,-,-,-,-,30.34666667,77.94666667,,30-11-2021 06:00,13.05
+922,Nanda ki Chauki,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Nanda ki Chauki,-,-,-,-,-,-,30.34666667,77.94666667,,30-01-2022 07:00,9.3
+923,Nanda ki Chauki,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Nanda ki Chauki,-,-,-,-,-,-,30.34666667,77.94666667,,30-05-2022 06:00,13.8
+924,Nanda ki Chauki,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Nanda ki Chauki,-,-,-,-,-,-,30.34666667,77.94666667,,30-08-2022 06:00,8.1
+925,Nanda ki Chauki,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Nanda ki Chauki,-,-,-,-,-,-,30.34666667,77.94666667,,30-11-2022 06:00,12.03
+926,Nanda ki Chauki,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Nanda ki Chauki,-,-,-,-,-,-,30.34666667,77.94666667,,30-01-2023 08:00,9.44
+927,Nanda ki Chauki,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Nanda ki Chauki,-,-,-,-,-,-,30.34666667,77.94666667,,30-05-2023 10:00,15.7
+928,Nanda ki Chauki,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Nanda ki Chauki,-,-,-,-,-,-,30.34666667,77.94666667,,30-08-2023 10:00,8.63
+929,Nanda ki Chauki,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Nanda ki Chauki,-,-,-,-,-,-,30.34666667,77.94666667,,30-11-2023 10:00,8.7
+930,Nanda ki Chauki,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Nanda ki Chauki,-,-,-,-,-,-,30.34666667,77.94666667,,30-01-2024 10:00,9.4
+931,Nanda ki Chowki,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.34666700,77.94666700,,30-01-2023 08:00,13.4
+932,Nanda ki Chowki,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.34666700,77.94666700,,30-05-2023 10:00,20
+933,Nanda ki Chowki,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.34666700,77.94666700,,30-08-2023 10:00,9.77
+934,Nanda ki Chowki,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.34666700,77.94666700,,30-11-2023 10:00,8.99
+935,Nanda ki Chowki,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.34666700,77.94666700,,30-01-2024 10:00,10.16
+936,Nanurkhera,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.33333300,78.08388900,,30-01-2023 08:00,60.09
+937,Nanurkhera,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.33333300,78.08388900,,30-05-2023 10:00,67.68
+938,Nanurkhera,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.33333300,78.08388900,,30-08-2023 10:00,57.21
+939,Nanurkhera,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.33333300,78.08388900,,30-11-2023 10:00,57.98
+940,Nanurkhera,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.33333300,78.08388900,,30-01-2024 10:00,61.31
+941,Naula_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.73583300,79.25194400,,30-01-2023 08:00,3.85
+942,Naula_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.73583300,79.25194400,,30-05-2023 10:00,1.27
+943,Nizampur_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.72805600,77.88333300,,30-01-2023 08:00,11.52
+944,Nizampur_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.72805600,77.88333300,,30-05-2023 10:00,10.8
+945,Nizampur_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.72805600,77.88333300,,30-08-2023 10:00,9.02
+946,Nizampur_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.72805600,77.88333300,,30-11-2023 10:00,12.23
+947,Palna_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.57083300,79.67638900,,30-01-2023 08:00,3.53
+948,Palna_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.57083300,79.67638900,,30-05-2023 10:00,1.45
+949,Palna_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.57083300,79.67638900,,30-08-2023 10:00,1.97
+950,Palna_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.57083300,79.67638900,,30-11-2023 10:00,3.36
+951,Palna_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.57083300,79.67638900,,30-01-2024 10:00,1.91
+952,Panjaheri,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.58694400,78.13500000,,30-01-2023 08:00,8.31
+953,Panjaheri,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.58694400,78.13500000,,30-05-2023 10:00,7.95
+954,Panjaheri,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.58694400,78.13500000,,30-08-2023 10:00,3.02
+955,Panjaheri,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.58694400,78.13500000,,30-11-2023 10:00,5.82
+956,Panjaheri,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.58694400,78.13500000,,30-01-2024 10:00,6.66
+957,Patali Malla,CGWB,5,Uttarakhand,45,Almora,RANIKHET,-,-,-,-,-,-,-,-,29.59638889,79.45111111,,30-01-2023 08:00,6.38
+958,Patali Malla,CGWB,5,Uttarakhand,45,Almora,RANIKHET,-,-,-,-,-,-,-,-,29.59638889,79.45111111,,30-05-2023 10:00,9.84
+959,Patali Malla,CGWB,5,Uttarakhand,45,Almora,RANIKHET,-,-,-,-,-,-,-,-,29.59638889,79.45111111,,30-08-2023 10:00,3.93
+960,Patali Malla,CGWB,5,Uttarakhand,45,Almora,RANIKHET,-,-,-,-,-,-,-,-,29.59638889,79.45111111,,30-11-2023 10:00,79.8
+961,Patali Malla,CGWB,5,Uttarakhand,45,Almora,RANIKHET,-,-,-,-,-,-,-,-,29.59638889,79.45111111,,30-01-2024 10:00,26.75
+962,Patali Talla,CGWB,5,Uttarakhand,45,Almora,RANIKHET,-,-,-,-,-,-,-,-,29.57083333,79.47972222,500.00,30-01-2023 08:00,7.89
+963,Patali Talla,CGWB,5,Uttarakhand,45,Almora,RANIKHET,-,-,-,-,-,-,-,-,29.57083333,79.47972222,500.00,30-05-2023 10:00,10.66
+964,Patali Talla,CGWB,5,Uttarakhand,45,Almora,RANIKHET,-,-,-,-,-,-,-,-,29.57083333,79.47972222,500.00,30-08-2023 10:00,13.02
+965,Patali Talla,CGWB,5,Uttarakhand,45,Almora,RANIKHET,-,-,-,-,-,-,-,-,29.57083333,79.47972222,500.00,30-11-2023 10:00,10.08
+966,Patali Talla,CGWB,5,Uttarakhand,45,Almora,RANIKHET,-,-,-,-,-,-,-,-,29.57083333,79.47972222,500.00,30-01-2024 10:00,2.18
+967,Patrampur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Patrampur,-,-,-,-,-,-,29.33166667,78.87833333,,10-01-2021 00:00,6.93
+968,Patrampur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Patrampur,-,-,-,-,-,-,29.33166667,78.87833333,,30-11-2021 06:00,3.11
+969,Patrampur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Patrampur,-,-,-,-,-,-,29.33166667,78.87833333,,30-01-2022 07:00,4.23
+970,Patrampur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Patrampur,-,-,-,-,-,-,29.33166667,78.87833333,,30-08-2022 06:00,15.63
+971,Patrampur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Patrampur,-,-,-,-,-,-,29.33166667,78.87833333,,30-11-2022 06:00,8.4
+972,Patrampur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Patrampur,-,-,-,-,-,-,29.33166667,78.87833333,,30-01-2023 08:00,7.96
+973,Patrampur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Patrampur,-,-,-,-,-,-,29.33166667,78.87833333,,30-05-2023 10:00,13.49
+974,Patrampur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Patrampur,-,-,-,-,-,-,29.33166667,78.87833333,,30-11-2023 10:00,9.5
+975,Patrampur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Patrampur,-,-,-,-,-,-,29.33166667,78.87833333,,30-01-2024 10:00,6.33
+976,Pattar Chatta HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Pattar Chatta,-,-,-,-,-,-,29.03055556,79.40805556,,10-01-2021 00:00,0.25
+977,Pattar Chatta HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Pattar Chatta,-,-,-,-,-,-,29.03055556,79.40805556,,31-08-2021 06:00,2.63
+978,Pattar Chatta HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Pattar Chatta,-,-,-,-,-,-,29.03055556,79.40805556,,30-11-2021 06:00,2.2
+979,Pattar Chatta HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Pattar Chatta,-,-,-,-,-,-,29.03055556,79.40805556,,30-08-2022 06:00,2.85
+980,Pattar Chatta HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Pattar Chatta,-,-,-,-,-,-,29.03055556,79.40805556,,30-11-2022 06:00,2.16
+981,Pattar Chatta HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Pattar Chatta,-,-,-,-,-,-,29.03055556,79.40805556,,30-01-2023 08:00,2.25
+982,Pattar Chatta HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Pattar Chatta,-,-,-,-,-,-,29.03055556,79.40805556,,30-05-2023 10:00,3.32
+983,Pattar Chatta HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Pattar Chatta,-,-,-,-,-,-,29.03055556,79.40805556,,30-08-2023 10:00,1.48
+984,Pattar Chatta HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Pattar Chatta,-,-,-,-,-,-,29.03055556,79.40805556,,30-11-2023 10:00,2.78
+985,Pattar Chatta HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Pattar Chatta,-,-,-,-,-,-,29.03055556,79.40805556,,30-01-2024 10:00,2.25
+986,Pattharpui,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,-,-,-,-,-,-,-,-,29.06888900,79.23444400,,30-01-2023 08:00,3.03
+987,Pattharpui,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,-,-,-,-,-,-,-,-,29.06888900,79.23444400,,30-05-2023 10:00,3.92
+988,Pattharpui,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,-,-,-,-,-,-,-,-,29.06888900,79.23444400,,30-11-2023 10:00,3.36
+989,Pattharpui,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,-,-,-,-,-,-,-,-,29.06888900,79.23444400,,30-01-2024 10:00,3.13
+990,Peepal Dhar,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.90694400,79.35472200,,30-01-2023 08:00,90
+991,Peepal Dhar,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.90694400,79.35472200,,30-05-2023 10:00,7.56
+992,Peepal Dhar,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.90694400,79.35472200,,30-08-2023 10:00,72.46
+993,Peepal Dhar,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.90694400,79.35472200,,30-11-2023 10:00,92.31
+994,Peepal Dhar,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.90694400,79.35472200,,30-01-2024 10:00,79.15
+995,Peeru Madara HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Peeru Madara,-,-,-,-,-,-,29.33638889,79.06333333,,10-01-2021 00:00,28.8
+996,Peeru Madara HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Peeru Madara,-,-,-,-,-,-,29.33638889,79.06333333,,31-08-2021 06:00,27.7
+997,Peeru Madara HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Peeru Madara,-,-,-,-,-,-,29.33638889,79.06333333,,30-11-2021 06:00,22.88
+998,Peeru Madara HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Peeru Madara,-,-,-,-,-,-,29.33638889,79.06333333,,30-05-2022 06:00,26.21
+999,Peeru Madara HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Peeru Madara,-,-,-,-,-,-,29.33638889,79.06333333,,30-08-2022 06:00,26.76
+1000,Peeru Madara HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Peeru Madara,-,-,-,-,-,-,29.33638889,79.06333333,,30-11-2022 06:00,23.41
+1001,Peeru Madara HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Peeru Madara,-,-,-,-,-,-,29.33638889,79.06333333,,30-01-2023 08:00,23.47
+1002,Peeru Madara HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Peeru Madara,-,-,-,-,-,-,29.33638889,79.06333333,,30-05-2023 10:00,27.4
+1003,Peeru Madara HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Peeru Madara,-,-,-,-,-,-,29.33638889,79.06333333,,03-08-2023 10:00,27.4
+1004,Peeru Madara HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Peeru Madara,-,-,-,-,-,-,29.33638889,79.06333333,,30-01-2024 10:00,21.77
+1005,Pipaliya_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Rudrapur,-,-,-,-,-,-,-,-,28.89805600,79.54055600,,30-01-2023 08:00,3.38
+1006,Pipaliya_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Rudrapur,-,-,-,-,-,-,-,-,28.89805600,79.54055600,,30-05-2023 10:00,9.85
+1007,Pipaliya_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Rudrapur,-,-,-,-,-,-,-,-,28.89805600,79.54055600,,30-08-2023 10:00,3.39
+1008,Pipaliya_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Rudrapur,-,-,-,-,-,-,-,-,28.89805600,79.54055600,,30-01-2024 10:00,3.68
+1009,Pritpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,-,-,-,-,-,-,-,-,-,29.19833300,78.11666700,,30-01-2023 08:00,3.66
+1010,Pritpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,-,-,-,-,-,-,-,-,-,29.19833300,78.11666700,,30-05-2023 10:00,7.17
+1011,Pritpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,-,-,-,-,-,-,-,-,-,29.19833300,78.11666700,,30-11-2023 10:00,3.54
+1012,Pritpur,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,-,-,-,-,-,-,-,-,-,29.19833300,78.11666700,,30-01-2024 10:00,4.17
+1013,Purukulgaon,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.41027800,78.06666700,,30-01-2023 08:00,25.37
+1014,Purukulgaon,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.41027800,78.06666700,,30-05-2023 10:00,26.31
+1015,Purukulgaon,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.41027800,78.06666700,,30-08-2023 10:00,17.78
+1016,Purukulgaon,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.41027800,78.06666700,,30-11-2023 10:00,24.28
+1017,Purukulgaon,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.41027800,78.06666700,,30-01-2024 10:00,25.55
+1018,Rajpura_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Rudrapur,-,-,-,-,-,-,-,-,28.94861100,79.52111100,,30-01-2023 08:00,2.25
+1019,Rajpura_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Rudrapur,-,-,-,-,-,-,-,-,28.94861100,79.52111100,,30-05-2023 10:00,5.02
+1020,Rajpura_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Rudrapur,-,-,-,-,-,-,-,-,28.94861100,79.52111100,,30-08-2023 10:00,3.6
+1021,Rajpura_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Rudrapur,-,-,-,-,-,-,-,-,28.94861100,79.52111100,,30-11-2023 10:00,1.85
+1022,Rajpura_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Rudrapur,-,-,-,-,-,-,-,-,28.94861100,79.52111100,,30-01-2024 10:00,2.68
+1023,Ramgarh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Ramgarh,-,-,-,-,-,-,30.33138889,77.88194444,,10-01-2021 00:00,6.44
+1024,Ramgarh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Ramgarh,-,-,-,-,-,-,30.33138889,77.88194444,,31-08-2021 06:00,5
+1025,Ramgarh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Ramgarh,-,-,-,-,-,-,30.33138889,77.88194444,,30-11-2021 06:00,6.1
+1026,Ramgarh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Ramgarh,-,-,-,-,-,-,30.33138889,77.88194444,,30-01-2022 07:00,6.58
+1027,Ramgarh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Ramgarh,-,-,-,-,-,-,30.33138889,77.88194444,,30-05-2022 06:00,9.05
+1028,Ramgarh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Ramgarh,-,-,-,-,-,-,30.33138889,77.88194444,,30-08-2022 06:00,6.05
+1029,Ramgarh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Ramgarh,-,-,-,-,-,-,30.33138889,77.88194444,,30-11-2022 06:00,6.15
+1030,Ramgarh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Ramgarh,-,-,-,-,-,-,30.33138889,77.88194444,,30-01-2023 08:00,6.39
+1031,Ramgarh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Ramgarh,-,-,-,-,-,-,30.33138889,77.88194444,,30-05-2023 10:00,
+1032,Ramgarh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Ramgarh,-,-,-,-,-,-,30.33138889,77.88194444,,30-08-2023 10:00,5.8
+1033,Ramgarh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Ramgarh,-,-,-,-,-,-,30.33138889,77.88194444,,30-11-2023 10:00,6.06
+1034,Ramghat_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.80000000,79.27305600,,30-01-2023 08:00,15
+1035,Ramghat_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.80000000,79.27305600,,30-05-2023 10:00,6.83
+1036,Ramghat_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.80000000,79.27305600,,30-11-2023 10:00,16.44
+1037,Ramghat_1,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.80000000,79.27305600,,30-01-2024 10:00,3.64
+1038,Ram Nagar HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Ram Nagar Hp,-,-,-,-,-,-,29.39472222,79.12722222,,31-08-2021 06:00,6.3
+1039,Ram Nagar HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Ram Nagar Hp,-,-,-,-,-,-,29.39472222,79.12722222,,30-11-2021 06:00,7.23
+1040,Ram Nagar HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Ram Nagar Hp,-,-,-,-,-,-,29.39472222,79.12722222,,30-05-2022 06:00,6.12
+1041,Ram Nagar HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Ram Nagar Hp,-,-,-,-,-,-,29.39472222,79.12722222,,30-08-2022 06:00,5.39
+1042,Ram Nagar HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Ram Nagar Hp,-,-,-,-,-,-,29.39472222,79.12722222,,30-11-2022 06:00,5.47
+1043,Ram Nagar HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Ram Nagar Hp,-,-,-,-,-,-,29.39472222,79.12722222,,30-01-2023 08:00,5.66
+1044,Ram Nagar HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Ram Nagar Hp,-,-,-,-,-,-,29.39472222,79.12722222,,30-05-2023 10:00,6.46
+1045,Ram Nagar HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Ram Nagar Hp,-,-,-,-,-,-,29.39472222,79.12722222,,03-08-2023 10:00,6.46
+1046,Ram Nagar HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Ram Nagar Hp,-,-,-,-,-,-,29.39472222,79.12722222,,30-08-2023 10:00,4.4
+1047,Ram Nagar HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Ram Nagar Hp,-,-,-,-,-,-,29.39472222,79.12722222,,30-11-2023 10:00,5.21
+1048,Ram Nagar HP,CGWB,5,Uttarakhand,51,Nainital,Ramnagar,Ramnagar,Ram Nagar Hp,-,-,-,-,-,-,29.39472222,79.12722222,,30-01-2024 10:00,5.36
+1049,Rampura,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rampura,-,-,-,-,-,-,30.36972222,77.84416667,,10-01-2021 00:00,5.26
+1050,Rampura,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rampura,-,-,-,-,-,-,30.36972222,77.84416667,,31-08-2021 06:00,8.2
+1051,Rampura,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rampura,-,-,-,-,-,-,30.36972222,77.84416667,,30-11-2021 06:00,9.85
+1052,Rampura,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rampura,-,-,-,-,-,-,30.36972222,77.84416667,,30-05-2022 06:00,11.85
+1053,Rampura,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rampura,-,-,-,-,-,-,30.36972222,77.84416667,,30-08-2022 06:00,7.85
+1054,Rampura,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rampura,-,-,-,-,-,-,30.36972222,77.84416667,,30-11-2022 06:00,9.6
+1055,Rampura,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rampura,-,-,-,-,-,-,30.36972222,77.84416667,,30-01-2023 08:00,11.93
+1056,Rampura,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rampura,-,-,-,-,-,-,30.36972222,77.84416667,,30-05-2023 10:00,11.33
+1057,Rampura,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rampura,-,-,-,-,-,-,30.36972222,77.84416667,,30-08-2023 10:00,7.74
+1058,Rampura,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rampura,-,-,-,-,-,-,30.36972222,77.84416667,,30-11-2023 10:00,9.99
+1059,Rampura,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rampura,-,-,-,-,-,-,30.36972222,77.84416667,,30-01-2024 10:00,10.47
+1060,Rathora,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,30.00972200,77.93777800,,30-01-2023 08:00,3.83
+1061,Rathora,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,30.00972200,77.93777800,,30-05-2023 10:00,4.35
+1062,Rathora,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,30.00972200,77.93777800,,30-08-2023 10:00,1.25
+1063,Rathora,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,30.00972200,77.93777800,,30-11-2023 10:00,2.95
+1064,Rathora,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,30.00972200,77.93777800,,30-01-2024 10:00,3.84
+1065,Ratodi Sar,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.74388900,78.35916700,,30-01-2023 08:00,52.6
+1066,Ratodi Sar,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.74388900,78.35916700,,30-05-2023 10:00,6.6
+1067,Ratodi Sar,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.74388900,78.35916700,,30-08-2023 10:00,10
+1068,Ratodi Sar,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.74388900,78.35916700,,30-11-2023 10:00,10.91
+1069,Ratodi Sar,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.74388900,78.35916700,,30-01-2024 10:00,12.24
+1070,Redapur,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Redapur,-,-,-,-,-,-,30.40444444,77.80055556,,31-08-2021 06:00,8.45
+1071,Redapur,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Redapur,-,-,-,-,-,-,30.40444444,77.80055556,,30-11-2021 06:00,7.05
+1072,Redapur,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Redapur,-,-,-,-,-,-,30.40444444,77.80055556,,30-01-2022 07:00,3.9
+1073,Redapur,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Redapur,-,-,-,-,-,-,30.40444444,77.80055556,,30-05-2022 06:00,9.59
+1074,Redapur,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Redapur,-,-,-,-,-,-,30.40444444,77.80055556,,30-08-2022 06:00,7.4
+1075,Redapur,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Redapur,-,-,-,-,-,-,30.40444444,77.80055556,,30-11-2022 06:00,6.12
+1076,Redapur,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Redapur,-,-,-,-,-,-,30.40444444,77.80055556,,30-01-2023 08:00,3.56
+1077,Redapur,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Redapur,-,-,-,-,-,-,30.40444444,77.80055556,,30-05-2023 10:00,6.79
+1078,Redapur,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Redapur,-,-,-,-,-,-,30.40444444,77.80055556,,30-08-2023 10:00,6.35
+1079,Redapur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.40583300,77.86333300,,30-01-2023 08:00,6.33
+1080,Redapur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.40583300,77.86333300,,30-05-2023 10:00,9.62
+1081,Redapur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.40583300,77.86333300,,30-08-2023 10:00,4.51
+1082,Redapur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.40583300,77.86333300,,30-11-2023 10:00,6.35
+1083,Redapur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.40583300,77.86333300,,30-01-2024 10:00,6.64
+1084,Rishikesh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rishikesh,-,-,-,-,-,-,30.10500000,78.29166667,,10-01-2021 00:00,6.49
+1085,Rishikesh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rishikesh,-,-,-,-,-,-,30.10500000,78.29166667,,31-08-2021 06:00,3.36
+1086,Rishikesh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rishikesh,-,-,-,-,-,-,30.10500000,78.29166667,,30-11-2021 06:00,5.41
+1087,Rishikesh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rishikesh,-,-,-,-,-,-,30.10500000,78.29166667,,30-01-2022 07:00,4.67
+1088,Rishikesh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rishikesh,-,-,-,-,-,-,30.10500000,78.29166667,,30-05-2022 06:00,9.23
+1089,Rishikesh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rishikesh,-,-,-,-,-,-,30.10500000,78.29166667,,30-08-2022 06:00,4.86
+1090,Rishikesh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rishikesh,-,-,-,-,-,-,30.10500000,78.29166667,,30-11-2022 06:00,4.88
+1091,Rishikesh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rishikesh,-,-,-,-,-,-,30.10500000,78.29166667,,30-01-2023 08:00,4.91
+1092,Rishikesh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rishikesh,-,-,-,-,-,-,30.10500000,78.29166667,,30-05-2023 10:00,8
+1093,Rishikesh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rishikesh,-,-,-,-,-,-,30.10500000,78.29166667,,30-08-2023 10:00,3.14
+1094,Rishikesh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rishikesh,-,-,-,-,-,-,30.10500000,78.29166667,,30-11-2023 10:00,4.13
+1095,Rishikesh,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Rishikesh,-,-,-,-,-,-,30.10500000,78.29166667,,30-01-2024 10:00,4.62
+1096,Roorkee_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.86472200,77.89833300,,30-01-2023 08:00,6.87
+1097,Roorkee_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.86472200,77.89833300,,30-05-2023 10:00,7.6
+1098,Roorkee_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.86472200,77.89833300,,30-08-2023 10:00,3.39
+1099,Roorkee_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.86472200,77.89833300,,30-11-2023 10:00,4.36
+1100,Roorkee_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.86472200,77.89833300,,30-01-2024 10:00,4.89
+1101,Sabhawala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Sabhawala,-,-,-,-,-,-,30.36888889,77.80000000,,31-08-2021 06:00,6.21
+1102,Sabhawala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Sabhawala,-,-,-,-,-,-,30.36888889,77.80000000,,30-11-2021 06:00,7.58
+1103,Sabhawala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Sabhawala,-,-,-,-,-,-,30.36888889,77.80000000,,30-05-2022 06:00,8.97
+1104,Sabhawala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Sabhawala,-,-,-,-,-,-,30.36888889,77.80000000,,30-08-2022 06:00,6.28
+1105,Sabhawala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Sabhawala,-,-,-,-,-,-,30.36888889,77.80000000,,30-11-2022 06:00,7.62
+1106,Sabhawala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Sabhawala,-,-,-,-,-,-,30.36888889,77.80000000,,30-01-2023 08:00,8.57
+1107,Sabhawala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Sabhawala,-,-,-,-,-,-,30.36888889,77.80000000,,30-05-2023 10:00,8.86
+1108,Sabhawala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Sabhawala,-,-,-,-,-,-,30.36888889,77.80000000,,30-08-2023 10:00,4.62
+1109,Sabhawala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Sabhawala,-,-,-,-,-,-,30.36888889,77.80000000,,30-11-2023 10:00,6.86
+1110,Sabhawala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Sabhawala,-,-,-,-,-,-,30.36888889,77.80000000,,30-01-2024 10:00,8.11
+1111,Sabhawala Replacement Well,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Sabhawala,-,-,-,-,-,-,30.36888889,77.80000000,,30-05-2023 10:00,
+1112,Sahaspur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.38666700,77.81250000,,30-01-2023 08:00,3.27
+1113,Sahaspur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.38666700,77.81250000,,30-05-2023 10:00,6.45
+1114,Sahaspur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.38666700,77.81250000,,30-08-2023 10:00,3.75
+1115,Sahaspur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.38666700,77.81250000,,30-11-2023 10:00,3.36
+1116,Sahaspur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.38666700,77.81250000,,30-01-2024 10:00,3.64
+1117,Sahidwala Grant,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,30.08611100,77.98333300,,30-01-2023 08:00,13.02
+1118,Sahidwala Grant,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,30.08611100,77.98333300,,30-05-2023 10:00,14.1
+1119,Sahidwala Grant,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,30.08611100,77.98333300,,30-08-2023 10:00,10.9
+1120,Sahidwala Grant,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,30.08611100,77.98333300,,30-11-2023 10:00,10.46
+1121,Sahidwala Grant,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,30.08611100,77.98333300,,30-01-2024 10:00,11.75
+1122,Salari,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.30833333,79.55333333,,30-01-2023 08:00,15.79
+1123,Salari,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.30833333,79.55333333,,30-05-2023 10:00,4.4
+1124,Salari,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.30833333,79.55333333,,03-08-2023 10:00,4.4
+1125,Salari,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.30833333,79.55333333,,30-11-2023 10:00,24
+1126,Salari,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.30833333,79.55333333,,30-01-2024 10:00,12.5
+1127,Sarai_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.90777800,78.09805600,,30-01-2023 08:00,14.17
+1128,Sarai_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.90777800,78.09805600,,30-05-2023 10:00,15.04
+1129,Sarai_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.90777800,78.09805600,,30-08-2023 10:00,8.01
+1130,Sarai_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.90777800,78.09805600,,30-11-2023 10:00,10.43
+1131,Sarai_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.90777800,78.09805600,,30-01-2024 10:00,12.26
+1132,Sarasariya,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Khatima,-,-,-,-,-,-,-,-,28.94000000,79.87833300,,30-01-2023 08:00,3.42
+1133,Sarasariya,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Khatima,-,-,-,-,-,-,-,-,28.94000000,79.87833300,,30-05-2023 10:00,7.64
+1134,Sarasariya,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Khatima,-,-,-,-,-,-,-,-,28.94000000,79.87833300,,30-08-2023 10:00,5.53
+1135,Sarasariya,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Khatima,-,-,-,-,-,-,-,-,28.94000000,79.87833300,,30-11-2023 10:00,5.39
+1136,Sarasariya,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Khatima,-,-,-,-,-,-,-,-,28.94000000,79.87833300,,30-01-2024 10:00,4.95
+1137,Selakui,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Selakui,-,-,-,-,-,-,30.35361111,77.86333333,,10-01-2021 00:00,15.74
+1138,Selakui,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Selakui,-,-,-,-,-,-,30.35361111,77.86333333,,31-08-2021 06:00,1
+1139,Selakui,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Selakui,-,-,-,-,-,-,30.35361111,77.86333333,,30-11-2021 06:00,9.06
+1140,Selakui,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Selakui,-,-,-,-,-,-,30.35361111,77.86333333,,30-01-2022 07:00,9.42
+1141,Selakui,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Selakui,-,-,-,-,-,-,30.35361111,77.86333333,,30-05-2022 06:00,16.24
+1142,Selakui,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Selakui,-,-,-,-,-,-,30.35361111,77.86333333,,30-08-2022 06:00,6.57
+1143,Selakui,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Selakui,-,-,-,-,-,-,30.35361111,77.86333333,,30-11-2022 06:00,8.2
+1144,Selakui,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Selakui,-,-,-,-,-,-,30.35361111,77.86333333,,30-01-2023 08:00,9.6
+1145,Selakui,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Selakui,-,-,-,-,-,-,30.35361111,77.86333333,,30-05-2023 10:00,
+1146,Selakui,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Selakui,-,-,-,-,-,-,30.35361111,77.86333333,,30-08-2023 10:00,6.66
+1147,Selakui,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Selakui,-,-,-,-,-,-,30.35361111,77.86333333,,30-11-2023 10:00,8.84
+1148,Selakui,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Selakui,-,-,-,-,-,-,30.35361111,77.86333333,,30-01-2024 10:00,9.85
+1149,Selakui_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.35361100,77.86333300,,30-01-2023 08:00,13.11
+1150,Selakui_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.35361100,77.86333300,,30-05-2023 10:00,16.68
+1151,Selakui_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.35361100,77.86333300,,30-08-2023 10:00,12.92
+1152,Selakui_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.35361100,77.86333300,,30-11-2023 10:00,14.56
+1153,Selakui_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.35361100,77.86333300,,30-01-2024 10:00,15.56
+1154,Shahidwala Grant,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Shahidwala Grant,-,-,-,-,-,-,30.09361111,77.89750000,,30-01-2023 08:00,13.06
+1155,Shahidwala Grant,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Shahidwala Grant,-,-,-,-,-,-,30.09361111,77.89750000,,30-05-2023 10:00,14.24
+1156,Shahidwala Grant,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Shahidwala Grant,-,-,-,-,-,-,30.09361111,77.89750000,,30-08-2023 10:00,11.51
+1157,Shahidwala Grant,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Shahidwala Grant,-,-,-,-,-,-,30.09361111,77.89750000,,30-11-2023 10:00,10.8
+1158,Shahidwala Grant,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Shahidwala Grant,-,-,-,-,-,-,30.09361111,77.89750000,,30-01-2024 10:00,11.65
+1159,Shahpur,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Shahpur,-,-,-,-,-,-,29.80500000,78.13805556,,30-01-2023 08:00,3.93
+1160,Shahpur,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Shahpur,-,-,-,-,-,-,29.80500000,78.13805556,,30-05-2023 10:00,5.72
+1161,Shahpur,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Shahpur,-,-,-,-,-,-,29.80500000,78.13805556,,30-08-2023 10:00,1.95
+1162,Shahpur,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Shahpur,-,-,-,-,-,-,29.80500000,78.13805556,,30-11-2023 10:00,4.06
+1163,Shahpur,CGWB,5,Uttarakhand,50,Haridwar,Haridwar,BAHADRABAD,Shahpur,-,-,-,-,-,-,29.80500000,78.13805556,,30-01-2024 10:00,4.73
+1164,Shand Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,-,-,-,-,-,-,-,-,29.17555600,79.01361100,,30-01-2023 08:00,5.58
+1165,Shand Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,-,-,-,-,-,-,-,-,29.17555600,79.01361100,,30-05-2023 10:00,13.26
+1166,Shand Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,-,-,-,-,-,-,-,-,29.17555600,79.01361100,,30-11-2023 10:00,5.44
+1167,Shand Khera,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,-,-,-,-,-,-,-,-,29.17555600,79.01361100,,30-01-2024 10:00,5.64
+1168,Shankarpur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.39027800,77.82805600,,30-01-2023 08:00,20.84
+1169,Shankarpur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.39027800,77.82805600,,30-05-2023 10:00,22.5
+1170,Shankarpur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.39027800,77.82805600,,30-08-2023 10:00,16.35
+1171,Shankarpur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.39027800,77.82805600,,30-11-2023 10:00,17.2
+1172,Shankarpur_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.39027800,77.82805600,,30-01-2024 10:00,18.78
+1173,Shantipuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Shantipuri,-,-,-,-,-,-,28.99861111,79.52166667,,10-01-2021 00:00,1.82
+1174,Shantipuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Shantipuri,-,-,-,-,-,-,28.99861111,79.52166667,,30-11-2021 06:00,1.21
+1175,Shantipuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Shantipuri,-,-,-,-,-,-,28.99861111,79.52166667,,30-01-2022 07:00,0.93
+1176,Shantipuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Shantipuri,-,-,-,-,-,-,28.99861111,79.52166667,,30-05-2022 06:00,2.13
+1177,Shantipuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Shantipuri,-,-,-,-,-,-,28.99861111,79.52166667,,30-08-2022 06:00,0.39
+1178,Shantipuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Shantipuri,-,-,-,-,-,-,28.99861111,79.52166667,,30-11-2022 06:00,1.42
+1179,Shantipuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Shantipuri,-,-,-,-,-,-,28.99861111,79.52166667,,30-01-2023 08:00,1.72
+1180,Shantipuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Shantipuri,-,-,-,-,-,-,28.99861111,79.52166667,,30-05-2023 10:00,2.1
+1181,Shantipuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Shantipuri,-,-,-,-,-,-,28.99861111,79.52166667,,30-08-2023 10:00,0.16
+1182,Shantipuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Shantipuri,-,-,-,-,-,-,28.99861111,79.52166667,,30-11-2023 10:00,1.77
+1183,Shantipuri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Gadarpur,Gadarpur,Shantipuri,-,-,-,-,-,-,28.99861111,79.52166667,,30-01-2024 10:00,1.56
+1184,Sharukhet,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.80444400,78.18777800,,30-01-2023 08:00,42.34
+1185,Sharukhet,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.80444400,78.18777800,,30-05-2023 10:00,43.8
+1186,Sharukhet,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.80444400,78.18777800,,30-08-2023 10:00,28.27
+1187,Sharukhet,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.80444400,78.18777800,,30-11-2023 10:00,31.77
+1188,Sharukhet,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.80444400,78.18777800,,30-01-2024 10:00,34.73
+1189,Shyampur_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.86583300,78.18083300,,30-01-2023 08:00,10.68
+1190,Shyampur_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.86583300,78.18083300,,30-05-2023 10:00,11
+1191,Shyampur_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.86583300,78.18083300,,30-08-2023 10:00,7.75
+1192,Shyampur_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.86583300,78.18083300,,30-11-2023 10:00,8.7
+1193,Shyampur_1,CGWB,5,Uttarakhand,50,Haridwar,-,-,-,-,-,-,-,-,-,29.86583300,78.18083300,,30-01-2024 10:00,9.79
+1194,Sikhar_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.76194400,77.92416700,,30-01-2023 08:00,16.38
+1195,Sikhar_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.76194400,77.92416700,,30-05-2023 10:00,17.47
+1196,Sikhar_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.76194400,77.92416700,,30-08-2023 10:00,13.61
+1197,Sikhar_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.76194400,77.92416700,,30-11-2023 10:00,13.19
+1198,Sikhar_1,CGWB,5,Uttarakhand,50,Haridwar,Roorkee,-,-,-,-,-,-,-,-,29.76194400,77.92416700,,30-01-2024 10:00,13.9
+1199,Simalkhet,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.96000000,79.34138900,,30-01-2023 08:00,10
+1200,Simalkhet,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.96000000,79.34138900,,30-05-2023 10:00,1.87
+1201,Simalkhet,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.96000000,79.34138900,,30-11-2023 10:00,11.88
+1202,Simalkhet,CGWB,5,Uttarakhand,45,Almora,-,-,-,-,-,-,-,-,-,29.96000000,79.34138900,,30-01-2024 10:00,5
+1203,Singhniwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Singhniwala,-,-,-,-,-,-,30.33055556,77.86222222,,10-01-2021 00:00,9.09
+1204,Singhniwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Singhniwala,-,-,-,-,-,-,30.33055556,77.86222222,,31-08-2021 06:00,7.04
+1205,Singhniwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Singhniwala,-,-,-,-,-,-,30.33055556,77.86222222,,30-11-2021 06:00,8.94
+1206,Singhniwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Singhniwala,-,-,-,-,-,-,30.33055556,77.86222222,,30-05-2022 06:00,9.65
+1207,Singhniwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Singhniwala,-,-,-,-,-,-,30.33055556,77.86222222,,30-08-2022 06:00,7.04
+1208,Singhniwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Singhniwala,-,-,-,-,-,-,30.33055556,77.86222222,,30-11-2022 06:00,8.84
+1209,Singhniwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Singhniwala,-,-,-,-,-,-,30.33055556,77.86222222,,30-01-2023 08:00,9.18
+1210,Singhniwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Singhniwala,-,-,-,-,-,-,30.33055556,77.86222222,,30-05-2023 10:00,9.54
+1211,Singhniwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Singhniwala,-,-,-,-,-,-,30.33055556,77.86222222,,30-08-2023 10:00,6.95
+1212,Singhniwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Singhniwala,-,-,-,-,-,-,30.33055556,77.86222222,,30-11-2023 10:00,7.74
+1213,Singhniwala,CGWB,5,Uttarakhand,49,Dehradun,Dehradun,RAIPUR,Singhniwala,-,-,-,-,-,-,30.33055556,77.86222222,,30-01-2024 10:00,9.36
+1214,Sipahidhara,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.37138889,79.46333333,,30-01-2023 08:00,270
+1215,Sipahidhara,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.37138889,79.46333333,,30-05-2023 10:00,46.75
+1216,Sipahidhara,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.37138889,79.46333333,,03-08-2023 10:00,46.75
+1217,Sipahidhara,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.37138889,79.46333333,,30-11-2023 10:00,461.54
+1218,Sipahidhara,CGWB,5,Uttarakhand,51,Nainital,HALDWANI,-,-,-,-,-,-,-,-,29.37138889,79.46333333,,30-01-2024 10:00,380.5
+1219,Sitaarganj (Abod),CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Sitaarganj,-,-,-,-,-,-,28.92222222,79.70416667,,30-01-2023 08:00,1.45
+1220,Sitaarganj (Abod),CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Sitaarganj,-,-,-,-,-,-,28.92222222,79.70416667,,30-11-2023 10:00,2.1
+1221,Sitaarganj (Abod),CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Sitaarganj,-,-,-,-,-,-,28.92222222,79.70416667,,30-01-2024 10:00,1.67
+1222,Sitaarganj HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Sitaarganj,-,-,-,-,-,-,28.92222222,79.70416667,,10-01-2021 00:00,1.81
+1223,Sitaarganj HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Sitaarganj,-,-,-,-,-,-,28.92222222,79.70416667,,31-08-2021 06:00,0.86
+1224,Sitaarganj HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Sitaarganj,-,-,-,-,-,-,28.92222222,79.70416667,,30-05-2022 06:00,2.89
+1225,Sitaarganj HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Sitaarganj,-,-,-,-,-,-,28.92222222,79.70416667,,30-08-2022 06:00,1.01
+1226,Sitaarganj HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Sitaarganj,-,-,-,-,-,-,28.92222222,79.70416667,,30-11-2022 06:00,0.86
+1227,Sitaarganj HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Sitaarganj,-,-,-,-,-,-,28.92222222,79.70416667,,30-05-2023 10:00,3.92
+1228,Sitaarganj HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Sitaarganj,-,-,-,-,-,-,28.92222222,79.70416667,,30-08-2023 10:00,0.65
+1229,Sitaarganj HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Sitaarganj,-,-,-,-,-,-,28.92222222,79.70416667,,30-11-2023 10:00,2.1
+1230,Sitaarganj HP,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,Kashipur,Sitaarganj,-,-,-,-,-,-,28.92222222,79.70416667,,30-01-2024 10:00,1.67
+1231,Soda Saroli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.26732200,78.13916700,,30-01-2023 08:00,11.86
+1232,Soda Saroli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.26732200,78.13916700,,30-05-2023 10:00,3
+1233,Soda Saroli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.26732200,78.13916700,,30-08-2023 10:00,30
+1234,Soda Saroli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.26732200,78.13916700,,30-11-2023 10:00,20
+1235,Soda Saroli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.26732200,78.13916700,,30-01-2024 10:00,7.32
+1236,Sultanpur Patti_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,-,-,-,-,-,-,-,-,29.15916700,79.05833300,,30-01-2023 08:00,4.48
+1237,Sultanpur Patti_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,-,-,-,-,-,-,-,-,29.15916700,79.05833300,,30-05-2023 10:00,9.53
+1238,Sultanpur Patti_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,-,-,-,-,-,-,-,-,29.15916700,79.05833300,,30-11-2023 10:00,4.5
+1239,Sultanpur Patti_1,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Kashipur,-,-,-,-,-,-,-,-,29.15916700,79.05833300,,30-01-2024 10:00,3.68
+1240,Tanakpur,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Tanakpur,-,-,-,-,-,-,29.09583333,80.08333333,,10-01-2021 00:00,10.7
+1241,Tanakpur,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Tanakpur,-,-,-,-,-,-,29.09583333,80.08333333,,30-11-2021 06:00,8.17
+1242,Tanakpur,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Tanakpur,-,-,-,-,-,-,29.09583333,80.08333333,,30-01-2022 07:00,9.84
+1243,Tanakpur,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Tanakpur,-,-,-,-,-,-,29.09583333,80.08333333,,30-05-2022 06:00,11.58
+1244,Tanakpur,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Tanakpur,-,-,-,-,-,-,29.09583333,80.08333333,,30-08-2022 06:00,7.4
+1245,Tanakpur,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Tanakpur,-,-,-,-,-,-,29.09583333,80.08333333,,30-11-2022 06:00,6.9
+1246,Tanakpur,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Tanakpur,-,-,-,-,-,-,29.09583333,80.08333333,,30-01-2023 08:00,9.83
+1247,Tanakpur,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Tanakpur,-,-,-,-,-,-,29.09583333,80.08333333,,30-05-2023 10:00,
+1248,Tanakpur,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Tanakpur,-,-,-,-,-,-,29.09583333,80.08333333,,30-08-2023 10:00,5.92
+1249,Tanakpur,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Tanakpur,-,-,-,-,-,-,29.09583333,80.08333333,,30-11-2023 10:00,9.55
+1250,Tanakpur,CGWB,5,Uttarakhand,48,Champawat,CHAMPAWAT,CHAMPAWAT,Tanakpur,-,-,-,-,-,-,29.09583333,80.08333333,,30-01-2024 10:00,10.63
+1251,Tarla Nagal,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37638900,78.09833300,,30-01-2023 08:00,53.66
+1252,Tarla Nagal,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37638900,78.09833300,,30-01-2023 08:00,70.48
+1253,Tarla Nagal,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37638900,78.09833300,,30-05-2023 10:00,53.11
+1254,Tarla Nagal,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37638900,78.09833300,,30-05-2023 10:00,75
+1255,Tarla Nagal,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37638900,78.09833300,,30-08-2023 10:00,43.99
+1256,Tarla Nagal,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37638900,78.09833300,,30-08-2023 10:00,62.43
+1257,Tarla Nagal,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37638900,78.09833300,,30-11-2023 10:00,67.11
+1258,Tarla Nagal,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37638900,78.09833300,,30-11-2023 10:00,49.37
+1259,Tarla Nagal,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37638900,78.09833300,,30-01-2024 10:00,71.41
+1260,Tarla Nagal,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37638900,78.09833300,,30-01-2024 10:00,52.4
+1261,Telpura,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.31222200,77.97944400,,30-01-2023 08:00,34.25
+1262,Telpura,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.31222200,77.97944400,,30-05-2023 10:00,38.68
+1263,Telpura,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.31222200,77.97944400,,30-08-2023 10:00,33.25
+1264,Telpura,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.31222200,77.97944400,,30-11-2023 10:00,32
+1265,Telpura,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.31222200,77.97944400,,30-01-2024 10:00,33.75
+1266,Timli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37194400,77.72222200,,30-01-2023 08:00,67.91
+1267,Timli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37194400,77.72222200,,30-05-2023 10:00,69.35
+1268,Timli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37194400,77.72222200,,30-08-2023 10:00,68.9
+1269,Timli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37194400,77.72222200,,30-11-2023 10:00,66.66
+1270,Timli,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.37194400,77.72222200,,30-01-2024 10:00,64.79
+1271,Trilokpur_1,CGWB,5,Uttarakhand,52,PAURI GARHWAL,-,-,-,-,-,-,-,-,-,29.77861100,78.44305600,,30-01-2023 08:00,70.78
+1272,Trilokpur_1,CGWB,5,Uttarakhand,52,PAURI GARHWAL,-,-,-,-,-,-,-,-,-,29.77861100,78.44305600,,30-05-2023 10:00,97.43
+1273,Trilokpur_1,CGWB,5,Uttarakhand,52,PAURI GARHWAL,-,-,-,-,-,-,-,-,-,29.77861100,78.44305600,,30-08-2023 10:00,96.09
+1274,Trilokpur_1,CGWB,5,Uttarakhand,52,PAURI GARHWAL,-,-,-,-,-,-,-,-,-,29.77861100,78.44305600,,30-11-2023 10:00,97.14
+1275,Tukri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,29.01611100,79.79083300,,30-01-2023 08:00,2.4
+1276,Tukri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,29.01611100,79.79083300,,30-05-2023 10:00,5.06
+1277,Tukri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,29.01611100,79.79083300,,30-08-2023 10:00,2.73
+1278,Tukri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,29.01611100,79.79083300,,30-11-2023 10:00,2.28
+1279,Tukri,CGWB,5,Uttarakhand,56,UDHAM SINGH NAGAR,Sitarganj,-,-,-,-,-,-,-,-,29.01611100,79.79083300,,30-01-2024 10:00,2.5
+1280,Uttarkashi_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.73222200,78.42111100,,30-01-2023 08:00,16.81
+1281,Uttarkashi_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.73222200,78.42111100,,30-05-2023 10:00,20.21
+1282,Uttarkashi_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.73222200,78.42111100,,30-08-2023 10:00,14.71
+1283,Uttarkashi_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.73222200,78.42111100,,30-11-2023 10:00,16.29
+1284,Uttarkashi_1,CGWB,5,Uttarakhand,57,Uttarkashi,-,-,-,-,-,-,-,-,-,30.73222200,78.42111100,,30-01-2024 10:00,24.91
+1285,Vikas Nagar_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.47777800,77.78833300,,30-01-2023 08:00,27.75
+1286,Vikas Nagar_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.47777800,77.78833300,,30-05-2023 10:00,28.04
+1287,Vikas Nagar_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.47777800,77.78833300,,30-08-2023 10:00,22.46
+1288,Vikas Nagar_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.47777800,77.78833300,,30-11-2023 10:00,26.34
+1289,Vikas Nagar_1,CGWB,5,Uttarakhand,49,Dehradun,-,-,-,-,-,-,-,-,-,30.47777800,77.78833300,,30-01-2024 10:00,26.92

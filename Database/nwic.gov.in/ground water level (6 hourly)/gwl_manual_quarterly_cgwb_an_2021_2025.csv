@@ -1,0 +1,307 @@
+SlNo,Station,Agency,State LGD Code,State,District LGD Code,District,Tehsil,Block,Village,River,Basin,Tributary,Subtributary,SubSubtributary,Local River,Latitude,Longitude,RL_MSL,Data Acquisition Time,Groundwater Level Quarterly Manual (meter)
+1,Annikat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Annikat,-,-,-,-,-,-,11.70861111,92.65000000,,30-11-2021 06:00,1.55
+2,Annikat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Annikat,-,-,-,-,-,-,11.70861111,92.65000000,,30-11-2022 06:00,1.5
+3,Annikat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Annikat,-,-,-,-,-,-,11.70861111,92.65000000,,01-04-2023 10:00,0.63
+4,Annikat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Annikat,-,-,-,-,-,-,11.70861111,92.65000000,,30-04-2023 10:00,1.03
+5,Austinabad Port Blair,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Austinabad Port Blair,-,-,-,-,-,-,11.62472222,92.73027778,,30-11-2021 06:00,0.43
+6,Austinabad Port Blair,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Austinabad Port Blair,-,-,-,-,-,-,11.62472222,92.73027778,,30-11-2022 06:00,0.53
+7,Austinabad Port Blair,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Austinabad Port Blair,-,-,-,-,-,-,11.62472222,92.73027778,,01-04-2023 10:00,2.58
+8,Austinabad Port Blair,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Austinabad Port Blair,-,-,-,-,-,-,11.62472222,92.73027778,,30-04-2023 10:00,2.58
+9,Bakultala,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Bakultala,-,-,-,-,-,-,12.50388889,92.85916667,,30-11-2021 06:00,1.14
+10,Bakultala,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Bakultala,-,-,-,-,-,-,12.50388889,92.85916667,,30-11-2022 06:00,0.99
+11,Bakultala,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Bakultala,-,-,-,-,-,-,12.50388889,92.85916667,,30-04-2023 10:00,1.56
+12,Bambooflat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Bambooflat,-,-,-,-,-,-,11.70555556,92.71583333,,30-11-2021 06:00,1.4
+13,Bambooflat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Bambooflat,-,-,-,-,-,-,11.70555556,92.71583333,,30-11-2022 06:00,0.45
+14,Bambooflat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Bambooflat,-,-,-,-,-,-,11.70555556,92.71583333,,01-04-2023 10:00,0.95
+15,Bambooflat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Bambooflat,-,-,-,-,-,-,11.70555556,92.71583333,,30-04-2023 10:00,0.95
+16,Baratang (Nilambur),CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Baratang,-,-,-,-,-,-,12.16694444,92.76555556,,30-11-2021 06:00,0.82
+17,Baratang (Nilambur),CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Baratang,-,-,-,-,-,-,12.16694444,92.76555556,,30-11-2022 06:00,0.39
+18,Baratang (Nilambur),CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Baratang,-,-,-,-,-,-,12.16694444,92.76555556,,30-04-2023 10:00,1.29
+19,Basantipur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Basantipur,-,-,-,-,-,-,12.72916667,92.88472222,,30-11-2021 06:00,0.83
+20,Basantipur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Basantipur,-,-,-,-,-,-,12.72916667,92.88472222,,30-11-2022 06:00,0.41
+21,Basantipur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Basantipur,-,-,-,-,-,-,12.72916667,92.88472222,,30-04-2023 10:00,3.06
+22,Beadnabad Tubewell,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Beadnabad Tubewell,-,-,-,-,-,-,11.53694444,92.72277778,,30-11-2021 06:00,1.96
+23,Beadnabad Tubewell,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Beadnabad Tubewell,-,-,-,-,-,-,11.53694444,92.72277778,,30-11-2022 06:00,2.16
+24,Beadnabad Tubewell,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Beadnabad Tubewell,-,-,-,-,-,-,11.53694444,92.72277778,,01-04-2023 10:00,2.36
+25,Beadnabad Tubewell,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Beadnabad Tubewell,-,-,-,-,-,-,11.53694444,92.72277778,,30-04-2023 10:00,2.36
+26,Betapur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Betapur,-,-,-,-,-,-,12.62222222,92.87277778,,30-11-2021 06:00,0.8
+27,Betapur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Betapur,-,-,-,-,-,-,12.62222222,92.87277778,,30-11-2022 06:00,0.8
+28,Betapur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Betapur,-,-,-,-,-,-,12.62222222,92.87277778,,30-04-2023 10:00,0.95
+29,Bharatpur I,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Bharatpur I,-,-,-,-,-,-,11.83035000,93.03838889,,30-11-2022 06:00,0.3
+30,Bharatpur I,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Bharatpur I,-,-,-,-,-,-,11.83035000,93.03838889,,30-04-2023 10:00,3.32
+31,Bharatpur II,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Bharatpur Ii,-,-,-,-,-,-,11.83618889,93.04466944,,30-11-2022 06:00,2.18
+32,Bharatpur II,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Bharatpur Ii,-,-,-,-,-,-,11.83618889,93.04466944,,30-04-2023 10:00,3.25
+33,Bindraban,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Bindraban,-,-,-,-,-,-,11.72222222,92.66083333,,30-11-2021 06:00,1.26
+34,Bindraban,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Bindraban,-,-,-,-,-,-,11.72222222,92.66083333,,30-11-2022 06:00,1.16
+35,Bindraban,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Bindraban,-,-,-,-,-,-,11.72222222,92.66083333,,30-04-2023 10:00,3.68
+36,Brichganj,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Brichganj,-,-,-,-,-,-,11.61111111,92.74250000,,30-11-2021 06:00,1.48
+37,Brichganj,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Brichganj,-,-,-,-,-,-,11.61111111,92.74250000,,30-11-2022 06:00,1.35
+38,Brichganj,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Brichganj,-,-,-,-,-,-,11.61111111,92.74250000,,30-04-2023 10:00,2.05
+39,Brookshabad,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Brookshabad,-,-,-,-,-,-,11.63555556,92.73527778,,30-11-2021 06:00,0.8
+40,Brookshabad,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Brookshabad,-,-,-,-,-,-,11.63555556,92.73527778,,30-11-2022 06:00,0.7
+41,Brookshabad,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Brookshabad,-,-,-,-,-,-,11.63555556,92.73527778,,30-04-2023 10:00,0.7
+42,Burmanala,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Burmanala,-,-,-,-,-,-,11.52694444,92.72277778,,30-11-2021 06:00,0.87
+43,Burmanala,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Burmanala,-,-,-,-,-,-,11.52694444,92.72277778,,30-11-2022 06:00,1.05
+44,Burmanala,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Burmanala,-,-,-,-,-,-,11.52694444,92.72277778,,30-04-2023 10:00,2.3
+45,Calicut,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Calicut,-,-,-,-,-,-,11.54083333,92.72500000,,30-11-2021 06:00,1.64
+46,Calicut,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Calicut,-,-,-,-,-,-,11.54083333,92.72500000,,30-11-2022 06:00,1.5
+47,Calicut,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Calicut,-,-,-,-,-,-,11.54083333,92.72500000,,30-04-2023 10:00,3.22
+48,Chauldari,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Chauldari,-,-,-,-,-,-,11.63111111,92.66722222,,30-11-2022 06:00,1.23
+49,Chauldari,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Chauldari,-,-,-,-,-,-,11.63111111,92.66722222,,30-04-2023 10:00,2.22
+50,Chidiyatapur,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Chidiyatapur,-,-,-,-,-,-,11.50944444,92.70222222,,30-11-2021 06:00,1.38
+51,Chidiyatapur,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Chidiyatapur,-,-,-,-,-,-,11.50944444,92.70222222,,30-11-2022 06:00,2.05
+52,Chidiyatapur,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Chidiyatapur,-,-,-,-,-,-,11.50944444,92.70222222,,30-04-2023 10:00,3.37
+53,Corbyns cove port blair,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Port Blair,-,-,-,-,-,-,11.64388889,92.74555556,,30-11-2022 06:00,0.52
+54,Corbyns cove port blair,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Port Blair,-,-,-,-,-,-,11.64388889,92.74555556,,30-04-2023 10:00,2.07
+55,Culicut Borewell,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Culicut Borewell,-,-,-,-,-,-,11.53805556,92.72361111,,30-11-2021 06:00,7.04
+56,Culicut Borewell,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Culicut Borewell,-,-,-,-,-,-,11.53805556,92.72361111,,30-04-2023 10:00,11.07
+57,Dandas Point,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Dandas Point,-,-,-,-,-,-,11.67000000,92.69944444,,30-11-2021 06:00,3.8
+58,Dandas Point,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Dandas Point,-,-,-,-,-,-,11.67000000,92.69944444,,30-11-2022 06:00,4.45
+59,Dandas Point,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Dandas Point,-,-,-,-,-,-,11.67000000,92.69944444,,30-04-2023 10:00,6.45
+60,Dhannikhari,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Dhannikhari,-,-,-,-,-,-,11.61277778,92.66722222,,30-11-2021 06:00,1.39
+61,Dhannikhari,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Dhannikhari,-,-,-,-,-,-,11.61277778,92.66722222,,30-11-2022 06:00,2.29
+62,Dhannikhari,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Dhannikhari,-,-,-,-,-,-,11.61277778,92.66722222,,30-04-2023 10:00,3.04
+63,Dollyganj Chawk,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Dollyganj Chawk,-,-,-,-,-,-,11.63416667,92.72277778,,30-11-2021 06:00,1.08
+64,Dollyganj Chawk,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Dollyganj Chawk,-,-,-,-,-,-,11.63416667,92.72277778,,30-04-2023 10:00,1.53
+65,Dolphine Yatri Nivas,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Dolphine Yatri Nivas,-,-,-,-,-,-,12.02583333,93.00138889,,30-11-2021 06:00,1.09
+66,Dolphine Yatri Nivas,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Dolphine Yatri Nivas,-,-,-,-,-,-,12.02583333,93.00138889,,30-11-2022 06:00,0.89
+67,Dolphine Yatri Nivas,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Dolphine Yatri Nivas,-,-,-,-,-,-,12.02583333,93.00138889,,30-04-2023 10:00,1.67
+68,Durgapur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Durgapur,-,-,-,-,-,-,13.23083333,92.95527778,,30-11-2021 06:00,0.86
+69,Durgapur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Durgapur,-,-,-,-,-,-,13.23083333,92.95527778,,30-11-2022 06:00,0.53
+70,Durgapur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Durgapur,-,-,-,-,-,-,13.23083333,92.95527778,,30-04-2023 10:00,1.93
+71,Ferrarganj,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Ferrarganj,-,-,-,-,-,-,11.71722222,92.65277778,,30-11-2021 06:00,0.46
+72,Ferrarganj,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Ferrarganj,-,-,-,-,-,-,11.71722222,92.65277778,,30-11-2022 06:00,0.34
+73,Ferrarganj,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Ferrarganj,-,-,-,-,-,-,11.71722222,92.65277778,,30-04-2023 10:00,2.04
+74,Garachamra,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Garachamra,-,-,-,-,-,-,11.61805556,92.71055556,,30-11-2021 06:00,1.13
+75,Garachamra,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Garachamra,-,-,-,-,-,-,11.61805556,92.71055556,,30-11-2022 06:00,0.73
+76,Garachamra,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Garachamra,-,-,-,-,-,-,11.61805556,92.71055556,,30-04-2023 10:00,2.43
+77,Govindnagar Vill No I,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Govindnagar Vill No I,-,-,-,-,-,-,12.00305556,92.98583333,,30-11-2021 06:00,1.07
+78,Govindnagar Vill No I,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Govindnagar Vill No I,-,-,-,-,-,-,12.00305556,92.98583333,,30-11-2022 06:00,0.92
+79,Govindnagar Vill No I,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Govindnagar Vill No I,-,-,-,-,-,-,12.00305556,92.98583333,,30-04-2023 10:00,1.52
+80,Govindnagar Vill No Iii,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Govindnagar Vill No Iii,-,-,-,-,-,-,11.98583333,92.98777778,,30-11-2021 06:00,0.75
+81,Govindnagar Vill No Iii,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Govindnagar Vill No Iii,-,-,-,-,-,-,11.98583333,92.98777778,,30-11-2022 06:00,0.45
+82,Govindnagar Vill No Iii,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Govindnagar Vill No Iii,-,-,-,-,-,-,11.98583333,92.98777778,,30-04-2023 10:00,1.05
+83,Gupta Para,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Gupta Para,-,-,-,-,-,-,11.57416667,92.66416667,,30-11-2021 06:00,2.23
+84,Gupta Para,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Gupta Para,-,-,-,-,-,-,11.57416667,92.66416667,,30-11-2022 06:00,2.13
+85,Gupta Para,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Gupta Para,-,-,-,-,-,-,11.57416667,92.66416667,,30-04-2023 10:00,1.68
+86,Haddo,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Haddo,-,-,-,-,-,-,11.66777778,92.72416667,,30-11-2022 06:00,0.87
+87,Haddo,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Haddo,-,-,-,-,-,-,11.66777778,92.72416667,,30-04-2023 10:00,1.52
+88,Haribeck,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Haribeck,-,-,-,-,-,-,12.98222222,92.84555556,,30-11-2021 06:00,0.91
+89,Haribeck,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Haribeck,-,-,-,-,-,-,12.98222222,92.84555556,,30-11-2022 06:00,0.62
+90,Hasunatabad,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Hasunatabad,-,-,-,-,-,-,11.59500000,92.64527778,,30-11-2022 06:00,0.43
+91,Hasunatabad,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Hasunatabad,-,-,-,-,-,-,11.59500000,92.64527778,,30-04-2023 10:00,0.93
+92,Havelock Island Jetty,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Havelock Island Jetty,-,-,-,-,-,-,12.03305556,92.98111111,,30-11-2021 06:00,1.86
+93,Havelock Island Jetty,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Havelock Island Jetty,-,-,-,-,-,-,12.03305556,92.98111111,,30-11-2022 06:00,1.6
+94,Havelock Island Jetty,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Havelock Island Jetty,-,-,-,-,-,-,12.03305556,92.98111111,,30-04-2023 10:00,2.45
+95,Hebertabad,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Hebertabad,-,-,-,-,-,-,11.70833333,92.63166667,,30-11-2021 06:00,0.73
+96,Hebertabad,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Hebertabad,-,-,-,-,-,-,11.70833333,92.63166667,,30-04-2023 10:00,2.09
+97,Hope Town Marmon Temple,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Hope Town Marmon Temple,-,-,-,-,-,-,11.69805556,92.72722222,,30-11-2021 06:00,1.69
+98,Hope Town Marmon Temple,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Hope Town Marmon Temple,-,-,-,-,-,-,11.69805556,92.72722222,,30-11-2022 06:00,1.49
+99,Hope Town Marmon Temple,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Hope Town Marmon Temple,-,-,-,-,-,-,11.69805556,92.72722222,,30-04-2023 10:00,2.16
+100,Joypur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Joypur,-,-,-,-,-,-,12.69916667,92.88166667,,30-11-2021 06:00,0.75
+101,Joypur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Joypur,-,-,-,-,-,-,12.69916667,92.88166667,,30-11-2022 06:00,0.75
+102,Joypur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Joypur,-,-,-,-,-,-,12.69916667,92.88166667,,30-04-2023 10:00,3.25
+103,Junglighat Vip Road,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Junglighat Vip Road,-,-,-,-,-,-,11.66083333,92.73250000,,30-11-2021 06:00,0.35
+104,Junglighat Vip Road,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Junglighat Vip Road,-,-,-,-,-,-,11.66083333,92.73250000,,30-04-2023 10:00,0.62
+105,Kadamtala,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Kadamtala,-,-,-,-,-,-,12.34472222,92.77888889,,30-11-2021 06:00,0.66
+106,Kadamtala,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Kadamtala,-,-,-,-,-,-,12.34472222,92.77888889,,30-11-2022 06:00,0.34
+107,Kadamtala,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Kadamtala,-,-,-,-,-,-,12.34472222,92.77888889,,30-04-2023 10:00,1.06
+108,Kalpathar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Kalpathar,-,-,-,-,-,-,11.97500000,93.00583333,,30-11-2021 06:00,1.87
+109,Kalpathar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Kalpathar,-,-,-,-,-,-,11.97500000,93.00583333,,30-11-2022 06:00,0.6
+110,Kalpathar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Kalpathar,-,-,-,-,-,-,11.97500000,93.00583333,,30-04-2023 10:00,2.78
+111,Kausalyanagar,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Kausalyanagar,-,-,-,-,-,-,12.39527778,92.78222222,,30-11-2021 06:00,0.16
+112,Kausalyanagar,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Kausalyanagar,-,-,-,-,-,-,12.39527778,92.78222222,,30-11-2022 06:00,0.06
+113,Kausalyanagar,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Kausalyanagar,-,-,-,-,-,-,12.39527778,92.78222222,,30-04-2023 10:00,0.81
+114,Keralapuram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Keralapuram,-,-,-,-,-,-,13.26027778,93.01361111,,30-11-2021 06:00,2.15
+115,Keralapuram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Keralapuram,-,-,-,-,-,-,13.26027778,93.01361111,,30-11-2022 06:00,0.45
+116,Keralapuram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Keralapuram,-,-,-,-,-,-,13.26027778,93.01361111,,30-04-2023 10:00,5.65
+117,Kishorinagar (Parangara),CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Kishorinagar (Parangara),-,-,-,-,-,-,13.16527778,92.88138889,,30-11-2021 06:00,2.85
+118,Kishorinagar (Parangara),CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Kishorinagar (Parangara),-,-,-,-,-,-,13.16527778,92.88138889,,30-11-2022 06:00,1.6
+119,Kishorinagar (Parangara),CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Kishorinagar (Parangara),-,-,-,-,-,-,13.16527778,92.88138889,,30-04-2023 10:00,2.75
+120,Knoppuram,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Knoppuram,-,-,-,-,-,-,11.73277778,92.70888889,,30-11-2021 06:00,0.17
+121,Knoppuram,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Knoppuram,-,-,-,-,-,-,11.73277778,92.70888889,,30-11-2022 06:00,0.07
+122,Knoppuram,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Knoppuram,-,-,-,-,-,-,11.73277778,92.70888889,,30-04-2023 10:00,2.84
+123,Kodiaghat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Kodiaghat,-,-,-,-,-,-,11.52388889,92.72166667,,30-11-2021 06:00,0.75
+124,Kodiaghat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Kodiaghat,-,-,-,-,-,-,11.52388889,92.72166667,,30-11-2022 06:00,1.1
+125,Kodiaghat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Kodiaghat,-,-,-,-,-,-,11.52388889,92.72166667,,30-04-2023 10:00,2.05
+126,Krishnanagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Krishnanagar,-,-,-,-,-,-,12.00027778,92.97611111,,30-11-2021 06:00,1.5
+127,Krishnanagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Krishnanagar,-,-,-,-,-,-,12.00027778,92.97611111,,30-11-2022 06:00,0.05
+128,Krishnanagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Krishnanagar,-,-,-,-,-,-,12.00027778,92.97611111,,30-04-2023 10:00,2.3
+129,Lamba Line,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Lamba Line,-,-,-,-,-,-,11.64250000,92.72666667,,30-11-2021 06:00,0.36
+130,Lamba Line,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Lamba Line,-,-,-,-,-,-,11.64250000,92.72666667,,30-11-2022 06:00,0.36
+131,Lamba Line,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Lamba Line,-,-,-,-,-,-,11.64250000,92.72666667,,30-04-2023 10:00,0.46
+132,Laxmanpur,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Laxmanpur,-,-,-,-,-,-,11.83194444,93.01722222,,30-11-2022 06:00,0.25
+133,Laxmanpur,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Laxmanpur,-,-,-,-,-,-,11.83194444,93.01722222,,30-04-2023 10:00,1.95
+134,Laxmipur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Laxmipur,-,-,-,-,-,-,13.28555556,93.00305556,,30-11-2021 06:00,0.07
+135,Laxmipur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Laxmipur,-,-,-,-,-,-,13.28555556,93.00305556,,30-11-2022 06:00,0.2
+136,Laxmipur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Laxmipur,-,-,-,-,-,-,13.28555556,93.00305556,,30-04-2023 10:00,2.42
+137,Light House,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Light House,-,-,-,-,-,-,11.66777778,92.73750000,,30-11-2021 06:00,1.4
+138,Light House,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Light House,-,-,-,-,-,-,11.66777778,92.73750000,,30-11-2022 06:00,0.75
+139,Light House,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Light House,-,-,-,-,-,-,11.66777778,92.73750000,,30-04-2023 10:00,1.65
+140,Long Island,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Long Island,-,-,-,-,-,-,12.36805556,92.92000000,,30-11-2021 06:00,0.92
+141,Long Island,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Long Island,-,-,-,-,-,-,12.36805556,92.92000000,,30-11-2022 06:00,0.4
+142,Long Island,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Long Island,-,-,-,-,-,-,12.36805556,92.92000000,,30-04-2023 10:00,1.79
+143,Long Island (Forest Area),CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Long Island Forest Area,-,-,-,-,-,-,12.36666667,92.92277778,,30-11-2021 06:00,1.72
+144,Long Island (Forest Area),CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Long Island Forest Area,-,-,-,-,-,-,12.36666667,92.92277778,,30-11-2022 06:00,1.46
+145,Long Island (Forest Area),CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Long Island Forest Area,-,-,-,-,-,-,12.36666667,92.92277778,,30-04-2023 10:00,2.01
+146,Long Island Sec School,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Long Island Sec School,-,-,-,-,-,-,12.36611111,92.92027778,,30-11-2021 06:00,1.4
+147,Long Island Sec School,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Long Island Sec School,-,-,-,-,-,-,12.36611111,92.92027778,,30-11-2022 06:00,1.2
+148,Long Island Sec School,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Long Island Sec School,-,-,-,-,-,-,12.36611111,92.92027778,,30-04-2023 10:00,2.04
+149,Mamyo,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Mamyo,-,-,-,-,-,-,11.59750000,92.63277778,,30-11-2021 06:00,1.04
+150,Mamyo,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Mamyo,-,-,-,-,-,-,11.59750000,92.63277778,,30-11-2022 06:00,1.91
+151,Mamyo,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Mamyo,-,-,-,-,-,-,11.59750000,92.63277778,,30-04-2023 10:00,2.24
+152,Manglutan,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Manglutan,-,-,-,-,-,-,11.57166667,92.66027778,,30-11-2021 06:00,0.63
+153,Manglutan,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Manglutan,-,-,-,-,-,-,11.57166667,92.66027778,,30-11-2022 06:00,0.69
+154,Manglutan,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Manglutan,-,-,-,-,-,-,11.57166667,92.66027778,,30-04-2023 10:00,1.79
+155,Manjeri,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Manjeri,-,-,-,-,-,-,11.53333333,92.65277778,,30-11-2021 06:00,1.95
+156,Manjeri,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Manjeri,-,-,-,-,-,-,11.53333333,92.65277778,,30-11-2022 06:00,1.2
+157,Manjeri,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Manjeri,-,-,-,-,-,-,11.53333333,92.65277778,,30-04-2023 10:00,1.55
+158,Mannar Ghat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Mannar Ghat,-,-,-,-,-,-,11.76722222,92.70583333,,30-11-2021 06:00,1.51
+159,Mannar Ghat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Mannar Ghat,-,-,-,-,-,-,11.76722222,92.70583333,,30-11-2022 06:00,1.51
+160,Mannar Ghat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Mannar Ghat,-,-,-,-,-,-,11.76722222,92.70583333,,30-04-2023 10:00,1.86
+161,Marina Park,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Marina Park,-,-,-,-,-,-,11.66055556,92.74333333,,30-11-2021 06:00,0.84
+162,Marina Park,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Marina Park,-,-,-,-,-,-,11.66055556,92.74333333,,30-11-2022 06:00,0.94
+163,Marina Park,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Marina Park,-,-,-,-,-,-,11.66055556,92.74333333,,30-04-2023 10:00,1.49
+164,Milangram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Milangram,-,-,-,-,-,-,13.31388889,92.94250000,,30-11-2021 06:00,0.5
+165,Milangram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Milangram,-,-,-,-,-,-,13.31388889,92.94250000,,30-11-2022 06:00,0.6
+166,Milangram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Milangram,-,-,-,-,-,-,13.31388889,92.94250000,,30-04-2023 10:00,1.35
+167,Mile Tilak,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Mile Tilak,-,-,-,-,-,-,11.79166667,92.60833333,,30-11-2021 06:00,1.1
+168,Mile Tilak,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Mile Tilak,-,-,-,-,-,-,11.79166667,92.60833333,,30-11-2022 06:00,1
+169,Mile Tilak,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Mile Tilak,-,-,-,-,-,-,11.79166667,92.60833333,,30-04-2023 10:00,2.4
+170,Mithakhari,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Mithakhari,-,-,-,-,-,-,11.66972222,92.67666667,,30-11-2021 06:00,1.08
+171,Mithakhari,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Mithakhari,-,-,-,-,-,-,11.66972222,92.67666667,,30-11-2022 06:00,1.06
+172,Mithakhari,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Mithakhari,-,-,-,-,-,-,11.66972222,92.67666667,,30-04-2023 10:00,2.51
+173,Mohanpur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Mohanpur,-,-,-,-,-,-,12.95460000,92.83567778,,30-11-2021 06:00,0.43
+174,Mohanpur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Mohanpur,-,-,-,-,-,-,12.95460000,92.83567778,,30-11-2022 06:00,0.33
+175,Mohanpur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Mohanpur,-,-,-,-,-,-,12.95460000,92.83567778,,30-04-2023 10:00,4.55
+176,Mount Harriyat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Mount Harriyat,-,-,-,-,-,-,11.72138889,92.73305556,,30-11-2021 06:00,3.47
+177,Mount Harriyat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Mount Harriyat,-,-,-,-,-,-,11.72138889,92.73305556,,30-11-2022 06:00,3.9
+178,Mount Harriyat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Mount Harriyat,-,-,-,-,-,-,11.72138889,92.73305556,,30-04-2023 10:00,6.2
+179,Nabagram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Nabagram,-,-,-,-,-,-,13.17333333,92.93194444,,30-11-2021 06:00,0.42
+180,Nabagram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Nabagram,-,-,-,-,-,-,13.17333333,92.93194444,,30-11-2022 06:00,0.52
+181,Nabagram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Nabagram,-,-,-,-,-,-,13.17333333,92.93194444,,30-04-2023 10:00,2.14
+182,Namunagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Namunagar,-,-,-,-,-,-,11.67111111,92.69861111,,30-11-2021 06:00,0.16
+183,Namunagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Namunagar,-,-,-,-,-,-,11.67111111,92.69861111,,30-11-2022 06:00,0.31
+184,Namunagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Namunagar,-,-,-,-,-,-,11.67111111,92.69861111,,30-04-2023 10:00,0.96
+185,Nayasahar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Nayasahar,-,-,-,-,-,-,11.57888889,92.67638889,,30-11-2021 06:00,0.89
+186,Nayasahar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Nayasahar,-,-,-,-,-,-,11.57888889,92.67638889,,30-04-2023 10:00,2.69
+187,Nell Kendra,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Nell Kendra,-,-,-,-,-,-,11.83277778,93.02888889,,30-11-2021 06:00,4.02
+188,Nell Kendra,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Nell Kendra,-,-,-,-,-,-,11.83277778,93.02888889,,30-11-2022 06:00,3.85
+189,Nell Kendra,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Nell Kendra,-,-,-,-,-,-,11.83277778,93.02888889,,30-04-2023 10:00,5.4
+190,New Bilinton,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,New Bilinton,-,-,-,-,-,-,11.57083333,92.69638889,,30-11-2022 06:00,1.85
+191,New Bilinton,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,New Bilinton,-,-,-,-,-,-,11.57083333,92.69638889,,30-04-2023 10:00,3.2
+192,Nimbutala,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Nimbutala,-,-,-,-,-,-,12.52472222,92.97027778,,30-11-2021 06:00,1.29
+193,Nimbutala,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Nimbutala,-,-,-,-,-,-,12.52472222,92.97027778,,30-11-2022 06:00,0.84
+194,Nimbutala,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Nimbutala,-,-,-,-,-,-,12.52472222,92.97027778,,30-04-2023 10:00,3.94
+195,Ograbraj,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,FERRARGUNJ,Ograbraj,-,-,-,-,-,-,11.66527778,92.65500000,,30-11-2021 06:00,0.36
+196,Ograbraj,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,FERRARGUNJ,Ograbraj,-,-,-,-,-,-,11.66527778,92.65500000,,30-11-2022 06:00,0.36
+197,Ograbraj,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,FERRARGUNJ,Ograbraj,-,-,-,-,-,-,11.66527778,92.65500000,,30-04-2023 10:00,0.66
+198,Padmanavapuram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Padmanavapuram,-,-,-,-,-,-,12.50833333,92.96055556,,30-11-2021 06:00,2.54
+199,Padmanavapuram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Padmanavapuram,-,-,-,-,-,-,12.50833333,92.96055556,,30-11-2022 06:00,2.27
+200,Padmanavapuram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Padmanavapuram,-,-,-,-,-,-,12.50833333,92.96055556,,30-04-2023 10:00,4.04
+201,Pahalgaon,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Pahalgaon,-,-,-,-,-,-,12.83944444,92.85333333,,30-11-2021 06:00,2.6
+202,Pahalgaon,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Pahalgaon,-,-,-,-,-,-,12.83944444,92.85333333,,30-11-2022 06:00,1.95
+203,Pahalgaon,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Pahalgaon,-,-,-,-,-,-,12.83944444,92.85333333,,30-04-2023 10:00,2.32
+204,Parnshala,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Parnshala,-,-,-,-,-,-,12.52333333,92.90666667,,30-11-2021 06:00,0.56
+205,Parnshala,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Parnshala,-,-,-,-,-,-,12.52333333,92.90666667,,30-11-2022 06:00,0.27
+206,Parnshala,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Parnshala,-,-,-,-,-,-,12.52333333,92.90666667,,30-04-2023 10:00,0.07
+207,Pearl Park Resort,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Pearl Park Resort,-,-,-,-,-,-,11.83138889,93.01888889,,30-11-2021 06:00,5.16
+208,Pearl Park Resort,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Pearl Park Resort,-,-,-,-,-,-,11.83138889,93.01888889,,30-11-2022 06:00,0.49
+209,Pearl Park Resort,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Pearl Park Resort,-,-,-,-,-,-,11.83138889,93.01888889,,30-04-2023 10:00,5.78
+210,Phooltala Basti,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Phooltala Basti,-,-,-,-,-,-,12.41111111,92.76222222,,30-11-2021 06:00,0.93
+211,Phooltala Basti,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Phooltala Basti,-,-,-,-,-,-,12.41111111,92.76222222,,30-11-2022 06:00,0.65
+212,Phooltala Basti,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Phooltala Basti,-,-,-,-,-,-,12.41111111,92.76222222,,30-04-2023 10:00,1.5
+213,Porlobjig-15,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Porlobjig,-,-,-,-,-,-,12.33583333,92.76555556,,30-11-2021 06:00,2.08
+214,Porlobjig-15,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Porlobjig,-,-,-,-,-,-,12.33583333,92.76555556,,30-11-2022 06:00,1.96
+215,Porlobjig-15,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Porlobjig,-,-,-,-,-,-,12.33583333,92.76555556,,30-04-2023 10:00,2.26
+216,Port Blair,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Port Blair,-,-,-,-,-,-,11.67000000,92.74250000,,30-11-2022 06:00,0.43
+217,Port Blair,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Port Blair,-,-,-,-,-,-,11.67000000,92.74250000,,30-04-2023 10:00,0.13
+218,Port Blair Dobhi Well,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Port Blair Dobhi Well,-,-,-,-,-,-,11.67111111,92.73500000,,30-11-2021 06:00,1.28
+219,Port Blair Dobhi Well,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Port Blair Dobhi Well,-,-,-,-,-,-,11.67111111,92.73500000,,30-11-2022 06:00,1.19
+220,Port Blair Dobhi Well,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Port Blair Dobhi Well,-,-,-,-,-,-,11.67111111,92.73500000,,30-04-2023 10:00,1.84
+221,Port Mout,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Port Mout,-,-,-,-,-,-,11.64416667,92.65611111,,30-11-2021 06:00,1.22
+222,Port Mout,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Port Mout,-,-,-,-,-,-,11.64416667,92.65611111,,30-11-2022 06:00,1.12
+223,Port Mout,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Port Mout,-,-,-,-,-,-,11.64416667,92.65611111,,30-04-2023 10:00,1.67
+224,Radhanagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Radhanagar,-,-,-,-,-,-,11.98694444,92.95472222,,30-11-2021 06:00,0.95
+225,Radhanagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Radhanagar,-,-,-,-,-,-,11.98694444,92.95472222,,30-11-2022 06:00,1.22
+226,Radhanagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Radhanagar,-,-,-,-,-,-,11.98694444,92.95472222,,30-04-2023 10:00,2.1
+227,Ramnagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Ramnagar,-,-,-,-,-,-,11.81916667,93.04166667,,30-11-2021 06:00,0.88
+228,Ramnagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Ramnagar,-,-,-,-,-,-,11.81916667,93.04166667,,30-11-2022 06:00,0.65
+229,Ramnagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Ramnagar,-,-,-,-,-,-,11.81916667,93.04166667,,30-04-2023 10:00,2.2
+230,Rangat,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Rangat,-,-,-,-,-,-,12.50555556,92.91166667,,30-11-2021 06:00,0.63
+231,Rangat,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Rangat,-,-,-,-,-,-,12.50555556,92.91166667,,30-11-2022 06:00,0.62
+232,Rangat,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Rangat,-,-,-,-,-,-,12.50555556,92.91166667,,30-04-2023 10:00,0.8
+233,Rangchanag,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Rangchanag,-,-,-,-,-,-,11.54194444,92.72527778,,30-11-2021 06:00,0.13
+234,Rangchanag,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Rangchanag,-,-,-,-,-,-,11.54194444,92.72527778,,30-11-2022 06:00,0.13
+235,Rangchanag,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Rangchanag,-,-,-,-,-,-,11.54194444,92.72527778,,30-04-2023 10:00,0.93
+236,Rest Camp,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Rest Camp,-,-,-,-,-,-,12.82777778,92.85777778,,30-11-2021 06:00,0.53
+237,Rest Camp,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Rest Camp,-,-,-,-,-,-,12.82777778,92.85777778,,30-11-2022 06:00,0.23
+238,Rest Camp,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Rest Camp,-,-,-,-,-,-,12.82777778,92.85777778,,30-04-2023 10:00,2.53
+239,Ross Island,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Ross Island,-,-,-,-,-,-,11.66305556,92.74611111,,30-11-2021 06:00,1.52
+240,Ross Island,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Ross Island,-,-,-,-,-,-,11.66305556,92.74611111,,30-11-2022 06:00,2.05
+241,Ross Island,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Ross Island,-,-,-,-,-,-,11.66305556,92.74611111,,30-04-2023 10:00,3.7
+242,Saitankhari,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Saitankhari,-,-,-,-,-,-,11.73000000,92.68000000,,30-11-2021 06:00,1.15
+243,Saitankhari,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Saitankhari,-,-,-,-,-,-,11.73000000,92.68000000,,30-11-2022 06:00,1
+244,Saitankhari,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Saitankhari,-,-,-,-,-,-,11.73000000,92.68000000,,30-04-2023 10:00,2.8
+245,Shadipur Port Blair,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Shadipur Port Blair,-,-,-,-,-,-,11.65888889,92.74750000,,30-11-2021 06:00,1.4
+246,Shadipur Port Blair,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Shadipur Port Blair,-,-,-,-,-,-,11.65888889,92.74750000,,30-11-2022 06:00,1.4
+247,Shadipur Port Blair,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Shadipur Port Blair,-,-,-,-,-,-,11.65888889,92.74750000,,30-04-2023 10:00,3.75
+248,Shibpur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Shibpur,-,-,-,-,-,-,13.24277778,93.04416667,,30-11-2021 06:00,0.62
+249,Shibpur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Shibpur,-,-,-,-,-,-,13.24277778,93.04416667,,30-04-2023 10:00,1.85
+250,Shoal Bay 12 No,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Shoal Bay Xii No,-,-,-,-,-,-,11.84666667,92.73583333,,30-11-2021 06:00,0.26
+251,Shoal Bay 12 No,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Shoal Bay Xii No,-,-,-,-,-,-,11.84666667,92.73583333,,30-11-2022 06:00,0.13
+252,Shoal Bay 12 No,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Shoal Bay Xii No,-,-,-,-,-,-,11.84666667,92.73583333,,30-04-2023 10:00,0.67
+253,Shoal Bay 15 No,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Shoal Bay Xv No,-,-,-,-,-,-,11.86638889,92.73611111,,30-11-2021 06:00,0.31
+254,Shoal Bay 15 No,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Shoal Bay Xv No,-,-,-,-,-,-,11.86638889,92.73611111,,30-04-2023 10:00,0.63
+255,Shoal Bay 8 No,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Shoal Bay Viii No,-,-,-,-,-,-,11.81222222,92.71750000,,30-11-2021 06:00,0.67
+256,Shoal Bay 8 No,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Shoal Bay Viii No,-,-,-,-,-,-,11.81222222,92.71750000,,30-11-2022 06:00,0.57
+257,Shoal Bay 8 No,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Shoal Bay Viii No,-,-,-,-,-,-,11.81222222,92.71750000,,30-04-2023 10:00,1.51
+258,Sippighat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Sippighat,-,-,-,-,-,-,11.60444444,92.68611111,,30-11-2021 06:00,0.21
+259,Sippighat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Sippighat,-,-,-,-,-,-,11.60444444,92.68611111,,30-11-2022 06:00,0.85
+260,Sippighat,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Sippighat,-,-,-,-,-,-,11.60444444,92.68611111,,30-04-2023 10:00,0.65
+261,Sitanagar NMA,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Sitanagar,-,-,-,-,-,-,13.23083333,92.95527778,,30-11-2021 06:00,0.4
+262,Sitanagar NMA,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Sitanagar,-,-,-,-,-,-,13.23083333,92.95527778,,30-11-2022 06:00,0.42
+263,Sitanagar SA,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Sitanagar,-,-,-,-,-,-,11.82000000,93.06000000,,30-04-2023 10:00,2.67
+264,South Creek Sundergarh,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,South Creek Sundergarh,-,-,-,-,-,-,12.18694444,92.79166667,,30-11-2022 06:00,0.75
+265,South Creek Sundergarh,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,South Creek Sundergarh,-,-,-,-,-,-,12.18694444,92.79166667,,30-04-2023 10:00,2.95
+266,South Point Port Blair,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,South Point Port Blair,-,-,-,-,-,-,11.65305556,92.74527778,,30-04-2023 10:00,2.41
+267,Stuwartganj,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Stuwartganj,-,-,-,-,-,-,11.72361111,92.71277778,,30-11-2021 06:00,0.3
+268,Stuwartganj,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Stuwartganj,-,-,-,-,-,-,11.72361111,92.71277778,,30-11-2022 06:00,0.31
+269,Stuwartganj,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Stuwartganj,-,-,-,-,-,-,11.72361111,92.71277778,,30-04-2023 10:00,1.4
+270,Subhasgram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Subhasgram,-,-,-,-,-,-,13.24083333,92.99055556,,30-11-2021 06:00,1.2
+271,Subhasgram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Subhasgram,-,-,-,-,-,-,13.24083333,92.99055556,,30-11-2022 06:00,0.33
+272,Subhasgram,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,DIGLIPUR,DIGLIPUR,Subhasgram,-,-,-,-,-,-,13.24083333,92.99055556,,30-04-2023 10:00,2.73
+273,Swadeshnagar,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Swadeshnagar,-,-,-,-,-,-,12.61444444,92.93194444,,30-11-2021 06:00,1.42
+274,Swadeshnagar,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Swadeshnagar,-,-,-,-,-,-,12.61444444,92.93194444,,30-11-2022 06:00,0.99
+275,Swadeshnagar,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Swadeshnagar,-,-,-,-,-,-,12.61444444,92.93194444,,30-04-2023 10:00,2.36
+276,Teylarabad,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Teylarabad,-,-,-,-,-,-,11.60472222,92.70333333,,30-11-2021 06:00,1.24
+277,Teylarabad,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Teylarabad,-,-,-,-,-,-,11.60472222,92.70333333,,30-11-2022 06:00,1.19
+278,Teylarabad,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Teylarabad,-,-,-,-,-,-,11.60472222,92.70333333,,30-04-2023 10:00,1.89
+279,Tikadera,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Tikadera,-,-,-,-,-,-,12.45666667,92.77361111,,30-11-2021 06:00,2.47
+280,Tikadera,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Tikadera,-,-,-,-,-,-,12.45666667,92.77361111,,30-11-2022 06:00,2.27
+281,Tikadera,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Tikadera,-,-,-,-,-,-,12.45666667,92.77361111,,30-04-2023 10:00,2.73
+282,Tirur,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Tirur,-,-,-,-,-,-,11.72416667,92.61361111,,30-11-2021 06:00,1.14
+283,Tirur,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Tirur,-,-,-,-,-,-,11.72416667,92.61361111,,30-11-2022 06:00,1.09
+284,Tirur,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Tirur,-,-,-,-,-,-,11.72416667,92.61361111,,30-04-2023 10:00,1.77
+285,Tugapur no 8,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Tugapur,-,-,-,-,-,-,12.83972222,92.85388889,,30-11-2022 06:00,0.17
+286,Tugapur no 8,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Tugapur,-,-,-,-,-,-,12.83972222,92.85388889,,30-04-2023 10:00,2.14
+287,Tushnabad,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Tushnabad,-,-,-,-,-,-,11.68222222,92.63638889,,30-11-2021 06:00,0.47
+288,Tushnabad,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Tushnabad,-,-,-,-,-,-,11.68222222,92.63638889,,30-11-2022 06:00,0.45
+289,Tushnabad,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Tushnabad,-,-,-,-,-,-,11.68222222,92.63638889,,30-04-2023 10:00,1.28
+290,Uttara,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Uttara,-,-,-,-,-,-,12.31611111,92.78888889,,30-11-2021 06:00,0.49
+291,Uttara,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Uttara,-,-,-,-,-,-,12.31611111,92.78888889,,30-11-2022 06:00,0.29
+292,Uttara,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,RONGET,RONGET,Uttara,-,-,-,-,-,-,12.31611111,92.78888889,,30-04-2023 10:00,1.04
+293,Vijaynagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Vijaynagar,-,-,-,-,-,-,12.00472222,93.00472222,,30-11-2021 06:00,1.24
+294,Vijaynagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Vijaynagar,-,-,-,-,-,-,12.00472222,93.00472222,,30-11-2022 06:00,1
+295,Vijaynagar,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Vijaynagar,-,-,-,-,-,-,12.00472222,93.00472222,,30-04-2023 10:00,1.5
+296,Vi No Forest Camp,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Vi No Forest Camp,-,-,-,-,-,-,12.00861111,92.96333333,,30-04-2023 10:00,6.6
+297,Wandur,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Wandur,-,-,-,-,-,-,11.59777778,92.62305556,,30-11-2022 06:00,0.35
+298,Wandur,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,PORT BLAIR,PORT BLAIR,Wandur,-,-,-,-,-,-,11.59777778,92.62305556,,30-04-2023 10:00,5.15
+299,Webi Debipur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Webi Debipur,-,-,-,-,-,-,12.86694444,92.87194444,,30-11-2021 06:00,0.48
+300,Webi Debipur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Webi Debipur,-,-,-,-,-,-,12.86694444,92.87194444,,30-11-2022 06:00,0.2
+301,Webi Debipur,CGWB,35,Andaman And Nicobar Islands,632,North Middle Andaman,MAYABUNDER,MAYABUNDER,Webi Debipur,-,-,-,-,-,-,12.86694444,92.87194444,,30-04-2023 10:00,1.15
+302,Wimberleyganj,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Wimberleyganj,-,-,-,-,-,-,11.73916667,92.70777778,,30-11-2021 06:00,0.75
+303,Wimberleyganj,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Wimberleyganj,-,-,-,-,-,-,11.73916667,92.70777778,,30-11-2022 06:00,0.7
+304,Wrightmyo,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Wrightmyo,-,-,-,-,-,-,11.78138889,92.70944444,,30-11-2021 06:00,1.99
+305,Wrightmyo,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Wrightmyo,-,-,-,-,-,-,11.78138889,92.70944444,,30-11-2022 06:00,2.49
+306,Wrightmyo,CGWB,35,Andaman And Nicobar Islands,602,South Andaman,FERRARGUNJ,FERRARGUNJ,Wrightmyo,-,-,-,-,-,-,11.78138889,92.70944444,,30-04-2023 10:00,3.51

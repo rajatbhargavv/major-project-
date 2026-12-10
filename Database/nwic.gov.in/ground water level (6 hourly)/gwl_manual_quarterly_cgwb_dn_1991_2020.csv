@@ -1,0 +1,653 @@
+SlNo,Station,Agency,State LGD Code,State,District LGD Code,District,Tehsil,Block,Village,River,Basin,Tributary,Subtributary,SubSubtributary,Local River,Latitude,Longitude,RL_MSL,Data Acquisition Time,Groundwater Level Quarterly Manual (meter)
+1,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-01-2005 06:00,1.8
+2,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,15-05-2005 06:00,2.67
+3,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,25-08-2005 06:00,1.53
+4,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-11-2005 06:00,2.3
+5,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-01-2006 06:00,1.4
+6,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,15-05-2006 06:00,2.87
+7,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,25-08-2006 06:00,1.48
+8,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-11-2006 06:00,1.62
+9,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-01-2007 06:00,1.75
+10,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,15-05-2007 06:00,2.3
+11,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,25-08-2007 06:00,1.32
+12,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-11-2007 06:00,1.7
+13,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-01-2008 06:00,2.15
+14,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,15-05-2008 06:00,2
+15,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,25-08-2008 06:00,1.65
+16,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-11-2008 06:00,2.71
+17,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-01-2009 06:00,2.08
+18,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,15-05-2009 06:00,3.2
+19,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,25-08-2009 06:00,1.75
+20,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-11-2009 06:00,2.86
+21,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-01-2010 06:00,1.88
+22,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,15-05-2010 06:00,2.9
+23,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,25-08-2010 06:00,2.1
+24,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-11-2010 06:00,1.9
+25,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-01-2011 06:00,2
+26,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,15-05-2011 06:00,2.35
+27,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,25-08-2011 06:00,2.5
+28,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-11-2011 06:00,2.7
+29,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-01-2012 06:00,3.63
+30,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,15-05-2012 06:00,3.8
+31,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-11-2012 06:00,1.75
+32,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-01-2013 06:00,1.86
+33,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,15-05-2013 06:00,1.65
+34,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,25-08-2013 06:00,0.34
+35,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-11-2013 06:00,1.55
+36,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-01-2014 06:00,1.75
+37,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,15-05-2014 06:00,2.55
+38,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,25-08-2014 06:00,1.15
+39,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-11-2014 06:00,2.8
+40,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-01-2015 06:00,2.5
+41,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,15-05-2015 06:00,8.9
+42,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,25-08-2015 06:00,2
+43,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-11-2015 06:00,1.55
+44,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,15-05-2016 06:00,9.1
+45,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,25-08-2016 06:00,1.24
+46,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-11-2016 06:00,1.8
+47,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-01-2017 06:00,0.95
+48,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,15-05-2017 06:00,2.82
+49,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,25-08-2017 06:00,1.5
+50,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,05-11-2017 06:00,2.5
+51,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,10-01-2018 06:00,2.5
+52,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,20-05-2018 06:00,4.1
+53,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,20-08-2018 00:00,1.9
+54,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,10-01-2019 06:00,5
+55,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,20-05-2019 06:00,4.2
+56,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,20-08-2019 06:00,0.92
+57,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,10-11-2019 06:00,1.53
+58,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,10-01-2020 00:00,2.15
+59,Chinsda,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Chinsda,-,-,-,-,-,-,20.09027778,73.15805556,,30-11-2020 00:00,2.53
+60,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-01-2005 06:00,9.25
+61,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,15-05-2005 06:00,10.8
+62,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,25-08-2005 06:00,8.87
+63,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-11-2005 06:00,10.7
+64,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-01-2006 06:00,11.15
+65,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,15-05-2006 06:00,10.64
+66,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,25-08-2006 06:00,7.25
+67,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-11-2006 06:00,8.39
+68,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-01-2007 06:00,9.3
+69,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,15-05-2007 06:00,10.3
+70,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,25-08-2007 06:00,7.92
+71,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-11-2007 06:00,8
+72,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-01-2008 06:00,9.27
+73,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,15-05-2008 06:00,10.45
+74,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,25-08-2008 06:00,7.53
+75,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-11-2008 06:00,8.8
+76,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-01-2009 06:00,9.17
+77,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,15-05-2009 06:00,10.69
+78,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,25-08-2009 06:00,0.01
+79,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-11-2009 06:00,4.4
+80,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-01-2010 06:00,9.55
+81,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,15-05-2010 06:00,10.45
+82,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,25-08-2010 06:00,7.9
+83,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-11-2010 06:00,8.35
+84,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-01-2011 06:00,8.8
+85,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,15-05-2011 06:00,9.95
+86,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,25-08-2011 06:00,8.2
+87,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-11-2011 06:00,8.68
+88,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-01-2012 06:00,10.4
+89,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,15-05-2012 06:00,10.61
+90,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-11-2012 06:00,7.96
+91,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-01-2013 06:00,9.03
+92,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,15-05-2013 06:00,10.65
+93,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,25-08-2013 06:00,6.55
+94,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-11-2013 06:00,6.66
+95,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-01-2014 06:00,7.66
+96,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,15-05-2014 06:00,9.85
+97,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,25-08-2014 06:00,5.83
+98,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-11-2014 06:00,8.9
+99,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-01-2015 06:00,9.2
+100,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,15-05-2015 06:00,10
+101,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,25-08-2015 06:00,9.3
+102,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-11-2015 06:00,6.95
+103,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,15-05-2016 06:00,10.55
+104,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,25-08-2016 06:00,6.93
+105,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-11-2016 06:00,7.55
+106,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-01-2017 06:00,8.88
+107,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,15-05-2017 06:00,10.37
+108,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,25-08-2017 06:00,7.8
+109,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,05-11-2017 06:00,8.2
+110,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,10-01-2018 06:00,9.3
+111,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,15-05-2018 06:00,10.63
+112,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,20-08-2018 00:00,7.4
+113,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,10-01-2019 06:00,9.9
+114,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,20-05-2019 06:00,11.14
+115,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,20-08-2019 06:00,8
+116,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,10-11-2019 06:00,7.6
+117,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,10-01-2020 00:00,8.85
+118,Dapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dapada,-,-,-,-,-,-,20.18750000,73.02361111,,30-11-2020 00:00,8.08
+119,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-01-2005 06:00,5
+120,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,15-05-2005 06:00,14.3
+121,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,25-08-2005 06:00,6.15
+122,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-11-2005 06:00,3.4
+123,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-01-2006 06:00,5.2
+124,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,15-05-2006 06:00,11.45
+125,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,25-08-2006 06:00,5.28
+126,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-11-2006 06:00,2.98
+127,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-01-2007 06:00,5.1
+128,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,15-05-2007 06:00,11.4
+129,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,25-08-2007 06:00,7.4
+130,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-11-2007 06:00,3
+131,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-01-2008 06:00,5.5
+132,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,15-05-2008 06:00,14.3
+133,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,25-08-2008 06:00,6.85
+134,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-11-2008 06:00,4
+135,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-01-2009 06:00,5.8
+136,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,15-05-2009 06:00,12.55
+137,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,25-08-2009 06:00,1
+138,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-11-2009 06:00,3.01
+139,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-01-2010 06:00,3.8
+140,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,15-05-2010 06:00,9.55
+141,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,25-08-2010 06:00,6.95
+142,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-11-2010 06:00,3.15
+143,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-01-2011 06:00,3.8
+144,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,25-08-2011 06:00,8.5
+145,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-11-2011 06:00,4.16
+146,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-01-2012 06:00,7.6
+147,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-11-2012 06:00,3.1
+148,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-01-2013 06:00,5.84
+149,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,25-08-2013 06:00,6.84
+150,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-11-2013 06:00,3.1
+151,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-01-2014 06:00,5.42
+152,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,25-08-2014 06:00,4.94
+153,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-11-2014 06:00,4.5
+154,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-01-2015 06:00,6.55
+155,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,15-05-2015 06:00,14.25
+156,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,25-08-2015 06:00,7.5
+157,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-11-2015 06:00,3.28
+158,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,15-05-2016 06:00,14.29
+159,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,25-08-2016 06:00,6.72
+160,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-11-2016 06:00,3.15
+161,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-01-2017 06:00,5.14
+162,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,15-05-2017 06:00,13.18
+163,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,25-08-2017 06:00,7.1
+164,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,05-11-2017 06:00,3.75
+165,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,10-01-2018 06:00,5.2
+166,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,20-05-2018 06:00,13.2
+167,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,20-08-2018 00:00,4.9
+168,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,10-01-2019 06:00,8.6
+169,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,20-05-2019 06:00,14.29
+170,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,20-08-2019 06:00,5.35
+171,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,10-11-2019 06:00,3.1
+172,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,10-01-2020 00:00,4.73
+173,Dudhani,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dudhani,-,-,-,-,-,-,20.17361111,73.15833333,,30-11-2020 00:00,3.6
+174,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,15-05-2014 06:00,10.81
+175,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,25-08-2014 06:00,3.01
+176,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,05-11-2014 06:00,4.3
+177,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,05-01-2015 06:00,2
+178,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,15-05-2015 06:00,10.8
+179,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,25-08-2015 06:00,3.85
+180,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,05-11-2015 06:00,4.23
+181,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,05-01-2016 06:00,4.95
+182,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,15-05-2016 06:00,7.2
+183,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,25-08-2016 06:00,3.1
+184,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,05-11-2016 06:00,1.82
+185,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,05-01-2017 06:00,4.9
+186,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,15-05-2017 06:00,11.12
+187,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,25-08-2017 06:00,3.8
+188,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,05-11-2017 06:00,2.55
+189,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,10-01-2018 06:00,2.82
+190,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,17-05-2018 06:00,3.86
+191,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,20-08-2018 00:00,4
+192,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,10-01-2019 06:00,5.7
+193,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,20-05-2019 06:00,12.1
+194,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,20-08-2019 06:00,3.3
+195,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,10-11-2019 06:00,4.03
+196,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,10-01-2020 00:00,4.41
+197,Khedi Ghodamba,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Khedi Ghodamba,-,-,-,-,-,-,20.11111111,73.04722222,,30-11-2020 00:00,4.12
+198,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,25-08-2015 06:00,0.75
+199,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,05-11-2015 06:00,2.05
+200,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,05-01-2016 06:00,2.1
+201,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,15-05-2016 06:00,5
+202,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,25-08-2016 06:00,0.27
+203,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,05-11-2016 06:00,4.46
+204,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,05-01-2017 06:00,2.25
+205,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,15-05-2017 06:00,3.2
+206,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,25-08-2017 06:00,1.5
+207,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,05-11-2017 06:00,2.5
+208,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,10-01-2018 06:00,2.55
+209,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,17-05-2018 06:00,3.02
+210,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,20-08-2018 00:00,1
+211,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,10-01-2019 06:00,2
+212,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,20-05-2019 06:00,3.8
+213,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,20-08-2019 06:00,0.01
+214,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,10-11-2019 06:00,3.1
+215,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,10-01-2020 00:00,2.16
+216,Kherdi Kathepada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kherdi Kathepada,-,-,-,-,-,-,20.11305556,73.03194444,,30-11-2020 00:00,2.1
+217,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,25-08-2015 06:00,1.4
+218,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,05-11-2015 06:00,1.7
+219,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,05-01-2016 06:00,3.85
+220,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,15-05-2016 06:00,14.05
+221,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,25-08-2016 06:00,0.88
+222,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,05-11-2016 06:00,1.48
+223,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,05-01-2017 06:00,3.02
+224,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,15-05-2017 06:00,11.5
+225,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,25-08-2017 06:00,2.4
+226,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,05-11-2017 06:00,2.5
+227,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,10-01-2018 06:00,3.7
+228,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,17-05-2018 06:00,8.17
+229,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,20-08-2018 00:00,1.4
+230,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,20-05-2019 06:00,19.99
+231,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,20-08-2019 06:00,0.01
+232,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,10-11-2019 06:00,1.41
+233,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,10-01-2020 00:00,3.76
+234,Kilvani Sharyapada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Kilvani Sharyapada,-,-,-,-,-,-,20.30027778,73.09055556,,30-11-2020 00:00,2.8
+235,Luhari_Dungaripada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Luhari,-,-,-,-,-,-,20.19250000,72.96527778,,15-05-2017 06:00,10.68
+236,Luhari_Dungaripada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Luhari,-,-,-,-,-,-,20.19250000,72.96527778,,25-08-2017 06:00,1.9
+237,Luhari_Dungaripada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Luhari,-,-,-,-,-,-,20.19250000,72.96527778,,05-11-2017 06:00,6.1
+238,Luhari_Dungaripada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Luhari,-,-,-,-,-,-,20.19250000,72.96527778,,10-01-2018 06:00,4.6
+239,Luhari_Dungaripada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Luhari,-,-,-,-,-,-,20.19250000,72.96527778,,17-05-2018 06:00,12.84
+240,Luhari_Dungaripada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Luhari,-,-,-,-,-,-,20.19250000,72.96527778,,20-08-2018 00:00,2.6
+241,Luhari_Dungaripada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Luhari,-,-,-,-,-,-,20.19250000,72.96527778,,10-01-2019 06:00,9.9
+242,Luhari_Dungaripada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Luhari,-,-,-,-,-,-,20.19250000,72.96527778,,20-05-2019 06:00,13.49
+243,Luhari_Dungaripada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Luhari,-,-,-,-,-,-,20.19250000,72.96527778,,20-08-2019 06:00,1.2
+244,Luhari_Dungaripada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Luhari,-,-,-,-,-,-,20.19250000,72.96527778,,10-11-2019 06:00,2.43
+245,Luhari_Dungaripada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Luhari,-,-,-,-,-,-,20.19250000,72.96527778,,10-01-2020 00:00,5.78
+246,Luhari_Dungaripada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Luhari,-,-,-,-,-,-,20.19250000,72.96527778,,30-11-2020 00:00,4.92
+247,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,25-08-2015 06:00,1.8
+248,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,05-01-2016 06:00,2.85
+249,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,15-05-2016 06:00,17
+250,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,25-08-2016 06:00,1.23
+251,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,05-11-2016 06:00,2.05
+252,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,05-01-2017 06:00,2.87
+253,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,15-05-2017 06:00,8.75
+254,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,25-08-2017 06:00,1.9
+255,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,05-11-2017 06:00,2.95
+256,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,10-01-2018 06:00,3.6
+257,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,17-05-2018 06:00,9.62
+258,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,20-08-2018 00:00,1.9
+259,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,10-01-2019 06:00,2.3
+260,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,20-05-2019 06:00,9.4
+261,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,20-08-2019 06:00,0.92
+262,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,10-11-2019 06:00,1.96
+263,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,10-01-2020 00:00,3.03
+264,Mandoni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Mandoni,-,-,-,-,-,-,20.11111111,73.13666667,,30-11-2020 00:00,4.92
+265,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,05-01-2005 06:00,2.31
+266,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,15-05-2005 06:00,3.6
+267,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,25-08-2005 06:00,0.28
+268,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,05-11-2005 06:00,0.25
+269,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,05-01-2006 06:00,2.2
+270,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,15-05-2006 06:00,3.72
+271,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,25-08-2006 06:00,0.41
+272,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,05-11-2006 06:00,0.57
+273,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,05-01-2007 06:00,2.12
+274,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,15-05-2007 06:00,3.71
+275,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,25-08-2007 06:00,0.37
+276,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,05-11-2007 06:00,0.35
+277,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,05-11-2008 06:00,2.92
+278,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,05-01-2009 06:00,3.9
+279,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,05-01-2011 06:00,1.5
+280,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,15-05-2011 06:00,12.7
+281,Modpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Modpada,-,-,-,-,-,-,20.30916667,73.15944444,,25-08-2011 06:00,1.5
+282,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,05-11-2014 06:00,1.8
+283,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,05-01-2015 06:00,2.1
+284,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,15-05-2015 06:00,11.9
+285,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,25-08-2015 06:00,0.85
+286,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,05-11-2015 06:00,0.72
+287,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,05-01-2016 06:00,3.1
+288,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,15-05-2016 06:00,10.4
+289,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,25-08-2016 06:00,0.42
+290,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,05-11-2016 06:00,0.61
+291,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,05-01-2017 06:00,2.05
+292,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,15-05-2017 06:00,4.62
+293,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,25-08-2017 06:00,1
+294,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,05-11-2017 06:00,1.55
+295,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,10-01-2018 06:00,2.5
+296,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,20-05-2018 06:00,15.91
+297,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,20-08-2018 00:00,0.9
+298,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,20-05-2019 06:00,13.2
+299,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,20-08-2019 06:00,1
+300,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,10-11-2019 06:00,1.03
+301,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,10-01-2020 00:00,2.07
+302,Moolpada,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Moolpada,-,-,-,-,-,-,20.12305556,73.09638889,,30-11-2020 00:00,1.35
+303,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,05-01-2005 06:00,5.62
+304,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,15-05-2005 06:00,8.75
+305,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,25-08-2005 06:00,3.35
+306,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,05-11-2005 06:00,3.3
+307,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,05-01-2006 06:00,5.6
+308,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,15-05-2006 06:00,8.75
+309,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,25-08-2006 06:00,7.25
+310,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,05-11-2006 06:00,3.04
+311,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,05-01-2007 06:00,5.15
+312,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,15-05-2007 06:00,8.75
+313,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,25-08-2007 06:00,1.5
+314,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,05-11-2007 06:00,3
+315,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,05-01-2008 06:00,5.62
+316,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,05-11-2008 06:00,4.2
+317,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,25-08-2009 06:00,0.01
+318,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,05-11-2009 06:00,3.03
+319,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,05-01-2010 06:00,4.37
+320,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,05-11-2010 06:00,3.1
+321,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,05-01-2011 06:00,3.7
+322,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,15-05-2011 06:00,5.2
+323,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,05-11-2011 06:00,3.22
+324,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,15-05-2017 06:00,8.75
+325,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,25-08-2017 06:00,2.2
+326,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,05-11-2017 06:00,1.9
+327,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,10-01-2018 06:00,3.3
+328,Morkhal (Chowki Falia),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Morkhal (Chowki Falia),-,-,-,-,-,-,20.32777778,73.10138889,,20-05-2019 06:00,8.74
+329,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,15-05-2014 06:00,9.14
+330,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,25-08-2014 06:00,0.58
+331,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,05-11-2014 06:00,4.5
+332,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,05-01-2015 06:00,4.1
+333,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,15-05-2015 06:00,6.65
+334,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,25-08-2015 06:00,1.3
+335,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,05-11-2015 06:00,3.33
+336,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,05-01-2016 06:00,4.82
+337,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,15-05-2016 06:00,6.72
+338,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,25-08-2016 06:00,0.33
+339,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,05-11-2016 06:00,2.73
+340,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,05-01-2017 06:00,4.87
+341,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,15-05-2017 06:00,8.38
+342,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,25-08-2017 06:00,1.8
+343,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,05-11-2017 06:00,3.6
+344,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,10-01-2018 06:00,3
+345,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,17-05-2018 06:00,4.27
+346,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,20-08-2018 00:00,2.9
+347,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,10-01-2019 06:00,5.5
+348,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,20-05-2019 06:00,8.7
+349,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,20-08-2019 06:00,1.28
+350,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,10-11-2019 06:00,2.61
+351,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,10-01-2020 00:00,4.44
+352,Naroli-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Naroli,-,-,-,-,-,-,20.22083333,72.96555556,,30-11-2020 00:00,4.03
+353,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,05-01-2005 06:00,4.92
+354,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,15-05-2005 06:00,6.42
+355,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,25-08-2005 06:00,1.95
+356,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,05-11-2005 06:00,8.15
+357,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,05-01-2006 06:00,4.45
+358,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,15-05-2006 06:00,4.82
+359,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,25-08-2006 06:00,1.6
+360,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,05-11-2006 06:00,3.67
+361,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,05-01-2007 06:00,4.05
+362,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,15-05-2007 06:00,4.72
+363,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,25-08-2007 06:00,0.15
+364,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,05-11-2007 06:00,2.6
+365,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,05-01-2008 06:00,4.22
+366,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,15-05-2008 06:00,3.7
+367,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,25-08-2008 06:00,1.07
+368,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,05-11-2008 06:00,4.6
+369,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,05-01-2009 06:00,4.25
+370,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,15-05-2009 06:00,10.13
+371,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,25-08-2009 06:00,1.1
+372,NAROLI (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,NAROLI (NEW),-,-,-,-,-,-,20.26250000,72.94722222,,05-11-2009 06:00,3.11
+373,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,15-05-2014 06:00,5.54
+374,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,25-08-2014 06:00,1.04
+375,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,05-11-2014 06:00,5.9
+376,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,05-01-2015 06:00,5.9
+377,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,15-05-2015 06:00,6.4
+378,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,25-08-2015 06:00,4.25
+379,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,05-11-2015 06:00,5.3
+380,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,05-01-2016 06:00,5.95
+381,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,15-05-2016 06:00,5.8
+382,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,25-08-2016 06:00,2.15
+383,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,05-11-2016 06:00,4.98
+384,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,05-01-2017 06:00,6.05
+385,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,15-05-2017 06:00,6.1
+386,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,25-08-2017 06:00,3.2
+387,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,05-11-2017 06:00,4.75
+388,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,10-01-2018 06:00,8.1
+389,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,17-05-2018 06:00,6.02
+390,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,20-08-2018 00:00,5
+391,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,10-01-2019 06:00,6.5
+392,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,20-05-2019 06:00,7.1
+393,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,20-08-2019 06:00,1.6
+394,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,10-11-2019 06:00,4.31
+395,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,10-01-2020 00:00,4.52
+396,Rakhali,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22222222,73.02777778,,30-11-2020 00:00,4.95
+397,Rakhali-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22555556,73.02750000,,25-08-2015 06:00,4.25
+398,Rakhali-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22555556,73.02750000,,05-11-2015 06:00,5.2
+399,Rakhali-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22555556,73.02750000,,05-01-2016 06:00,5.95
+400,Rakhali-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22555556,73.02750000,,15-05-2016 06:00,5.8
+401,Rakhali-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22555556,73.02750000,,25-08-2016 06:00,2.05
+402,Rakhali-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22555556,73.02750000,,05-11-2016 06:00,4.88
+403,Rakhali-1,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rakhali,-,-,-,-,-,-,20.22555556,73.02750000,,25-08-2017 06:00,0.55
+404,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,15-05-2014 06:00,9.43
+405,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,25-08-2014 06:00,0.3
+406,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,05-11-2014 06:00,3
+407,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,05-01-2015 06:00,3.8
+408,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,15-05-2015 06:00,11.2
+409,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,25-08-2015 06:00,1.3
+410,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,05-11-2015 06:00,1.9
+411,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,05-01-2016 06:00,2.7
+412,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,15-05-2016 06:00,6.4
+413,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,25-08-2016 06:00,0.01
+414,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,05-11-2016 06:00,1.6
+415,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,05-01-2017 06:00,2.53
+416,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,15-05-2017 06:00,8.74
+417,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,25-08-2017 06:00,1
+418,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,05-11-2017 06:00,2.6
+419,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,10-01-2018 06:00,3.25
+420,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,17-05-2018 06:00,7.78
+421,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,20-08-2018 00:00,1.5
+422,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,10-01-2019 06:00,4
+423,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,20-05-2019 06:00,14.2
+424,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,20-08-2019 06:00,0.3
+425,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,10-11-2019 06:00,3.34
+426,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,10-01-2020 00:00,3.35
+427,Rudana,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Rudana,-,-,-,-,-,-,20.12638889,73.06861111,,30-11-2020 00:00,2.3
+428,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-01-2005 06:00,3
+429,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,15-05-2005 06:00,3.84
+430,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,25-08-2005 06:00,2.92
+431,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-11-2005 06:00,6.8
+432,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-01-2006 06:00,3.1
+433,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,15-05-2006 06:00,3.3
+434,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,25-08-2006 06:00,2.56
+435,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-11-2006 06:00,3.76
+436,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-01-2007 06:00,2.78
+437,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,15-05-2007 06:00,3.43
+438,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,25-08-2007 06:00,1.45
+439,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-11-2007 06:00,2.65
+440,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-01-2008 06:00,3
+441,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,15-05-2008 06:00,3.12
+442,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,25-08-2008 06:00,2.18
+443,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-11-2008 06:00,3.5
+444,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-01-2009 06:00,3.05
+445,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,15-05-2009 06:00,4.5
+446,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,25-08-2009 06:00,1.9
+447,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-11-2009 06:00,2.8
+448,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,15-05-2010 06:00,6.05
+449,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,25-08-2010 06:00,1.85
+450,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-11-2010 06:00,3.4
+451,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-01-2011 06:00,3.1
+452,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,15-05-2011 06:00,3.6
+453,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,25-08-2011 06:00,2.5
+454,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-11-2011 06:00,3.6
+455,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-01-2012 06:00,4.19
+456,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,15-05-2012 06:00,4.63
+457,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-11-2012 06:00,2.83
+458,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-01-2013 06:00,3.82
+459,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,15-05-2013 06:00,2.9
+460,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,25-08-2013 06:00,1.61
+461,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-11-2013 06:00,2.13
+462,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-01-2014 06:00,2.67
+463,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,15-05-2014 06:00,3.5
+464,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,25-08-2014 06:00,0.74
+465,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-11-2014 06:00,3.9
+466,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-01-2015 06:00,3.8
+467,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,15-05-2015 06:00,3.7
+468,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,25-08-2015 06:00,2.5
+469,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-11-2015 06:00,3.1
+470,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,15-05-2016 06:00,4.91
+471,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,25-08-2016 06:00,0.85
+472,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-11-2016 06:00,3.52
+473,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,15-05-2017 06:00,8.65
+474,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,25-08-2017 06:00,4
+475,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,05-11-2017 06:00,4.9
+476,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,10-01-2018 06:00,5.25
+477,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,20-05-2018 06:00,9.2
+478,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,20-08-2018 00:00,9.5
+479,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,10-01-2019 06:00,9.5
+480,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,20-05-2019 06:00,9.9
+481,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,20-08-2019 06:00,1.3
+482,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,10-11-2019 06:00,3.05
+483,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,10-01-2020 00:00,3.72
+484,Samarvarni,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Samarvarni,-,-,-,-,-,-,20.25138889,73.00833333,,30-11-2020 00:00,3.4
+485,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-01-2005 06:00,2.85
+486,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,15-05-2005 06:00,7.25
+487,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,25-08-2005 06:00,1.52
+488,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-11-2005 06:00,2.5
+489,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-01-2006 06:00,2.1
+490,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,15-05-2006 06:00,5.35
+491,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,25-08-2006 06:00,1.07
+492,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-01-2007 06:00,4.08
+493,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,15-05-2007 06:00,7.02
+494,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,25-08-2007 06:00,1.2
+495,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-11-2007 06:00,2.45
+496,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-01-2008 06:00,2.85
+497,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,15-05-2008 06:00,5.65
+498,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,25-08-2008 06:00,1.63
+499,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-11-2008 06:00,2.8
+500,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-01-2009 06:00,1.65
+501,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,15-05-2009 06:00,6.2
+502,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,25-08-2009 06:00,0.7
+503,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-11-2009 06:00,2.3
+504,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-01-2010 06:00,2.46
+505,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,15-05-2010 06:00,6.2
+506,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,25-08-2010 06:00,1.3
+507,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-11-2010 06:00,3
+508,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-01-2011 06:00,3.1
+509,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,15-05-2011 06:00,4.55
+510,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-11-2011 06:00,2.95
+511,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-01-2012 06:00,3.28
+512,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,15-05-2012 06:00,5.05
+513,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-11-2012 06:00,2.05
+514,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-01-2013 06:00,2.81
+515,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,15-05-2013 06:00,1.3
+516,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,25-08-2013 06:00,0.75
+517,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-11-2013 06:00,1.84
+518,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-01-2014 06:00,2.1
+519,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,15-05-2014 06:00,3.81
+520,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,25-08-2014 06:00,0.61
+521,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-11-2014 06:00,2.9
+522,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-01-2015 06:00,2.9
+523,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,15-05-2015 06:00,3.1
+524,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,25-08-2015 06:00,1.4
+525,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-11-2015 06:00,2.05
+526,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,15-05-2016 06:00,3.36
+527,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,25-08-2016 06:00,0.74
+528,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-11-2016 06:00,2
+529,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-01-2017 06:00,2.42
+530,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,15-05-2017 06:00,7.28
+531,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,25-08-2017 06:00,1.2
+532,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,05-11-2017 06:00,2.45
+533,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,10-01-2018 06:00,2.95
+534,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,20-05-2018 06:00,4.11
+535,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,20-08-2018 00:00,1.2
+536,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,10-01-2019 06:00,3
+537,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,20-05-2019 06:00,4.6
+538,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,20-08-2019 06:00,1.5
+539,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,10-11-2019 06:00,2.08
+540,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,10-01-2020 00:00,3.07
+541,Shelti,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Shelti,-,-,-,-,-,-,20.14166667,73.09722222,,30-11-2020 00:00,2.9
+542,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,05-01-2005 06:00,8.85
+543,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,15-05-2005 06:00,10.6
+544,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,25-08-2005 06:00,5.35
+545,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,05-11-2005 06:00,7.4
+546,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,05-01-2006 06:00,9.15
+547,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,15-05-2006 06:00,10.6
+548,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,25-08-2006 06:00,5.62
+549,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,05-11-2006 06:00,8.12
+550,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,05-01-2007 06:00,10.1
+551,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,15-05-2007 06:00,10.6
+552,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,25-08-2007 06:00,1.35
+553,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,05-11-2007 06:00,6.55
+554,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,05-01-2008 06:00,10.46
+555,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,15-05-2008 06:00,4.75
+556,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,25-08-2008 06:00,5.65
+557,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,05-11-2008 06:00,8.8
+558,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,05-01-2009 06:00,9.48
+559,SILVASA (NEW),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,SILVASA (NEW),-,-,-,-,-,-,20.26944444,73.00833333,,25-08-2009 06:00,0.01
+560,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,15-05-2014 06:00,8.86
+561,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,25-08-2014 06:00,4.1
+562,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,05-11-2014 06:00,6.2
+563,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,05-01-2015 06:00,7.3
+564,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,15-05-2015 06:00,9
+565,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,25-08-2015 06:00,4.1
+566,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,05-11-2015 06:00,7.6
+567,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,05-01-2016 06:00,8.5
+568,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,15-05-2016 06:00,12.3
+569,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,25-08-2016 06:00,3.1
+570,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,05-11-2016 06:00,5.35
+571,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,05-01-2017 06:00,7.87
+572,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,15-05-2017 06:00,12.5
+573,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,25-08-2017 06:00,4.1
+574,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,05-11-2017 06:00,4.3
+575,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,10-01-2018 06:00,5.7
+576,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,17-05-2018 06:00,7.85
+577,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,20-08-2018 00:00,5.4
+578,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,10-01-2019 06:00,12.3
+579,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,20-05-2019 06:00,12.2
+580,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,20-08-2019 06:00,3
+581,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,10-11-2019 06:00,4.8
+582,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,10-01-2020 00:00,6.45
+583,Surangi,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Surangi,-,-,-,-,-,-,20.16111111,73.02500000,,30-11-2020 00:00,6.7
+584,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-01-2005 06:00,5.2
+585,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,15-05-2005 06:00,8
+586,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,25-08-2005 06:00,1.63
+587,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-11-2005 06:00,2.1
+588,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-01-2006 06:00,4.95
+589,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,15-05-2006 06:00,10.3
+590,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,25-08-2006 06:00,1.95
+591,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-11-2006 06:00,2.22
+592,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-01-2007 06:00,4.8
+593,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,15-05-2007 06:00,8.02
+594,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,25-08-2007 06:00,0.28
+595,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-11-2007 06:00,2.1
+596,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-01-2008 06:00,5.55
+597,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,15-05-2008 06:00,7.95
+598,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,25-08-2008 06:00,0.8
+599,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-11-2008 06:00,3.2
+600,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-01-2009 06:00,5.52
+601,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,15-05-2009 06:00,7.9
+602,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,25-08-2009 06:00,0.01
+603,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-11-2009 06:00,2.9
+604,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-01-2010 06:00,5.11
+605,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,15-05-2010 06:00,8.1
+606,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,25-08-2010 06:00,1.3
+607,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-11-2010 06:00,2.4
+608,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-01-2011 06:00,3.3
+609,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,15-05-2011 06:00,7.45
+610,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,25-08-2011 06:00,1.1
+611,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-01-2012 06:00,5.81
+612,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,15-05-2012 06:00,9.55
+613,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-11-2012 06:00,2.63
+614,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-01-2013 06:00,5.2
+615,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,15-05-2013 06:00,6.75
+616,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,25-08-2013 06:00,3.25
+617,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-11-2013 06:00,4.31
+618,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-01-2014 06:00,7.01
+619,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,15-05-2014 06:00,7.71
+620,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,25-08-2014 06:00,0.2
+621,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-11-2014 06:00,6.8
+622,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-01-2015 06:00,5.5
+623,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,15-05-2015 06:00,9
+624,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,25-08-2015 06:00,2.9
+625,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-11-2015 06:00,2.9
+626,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,15-05-2016 06:00,8.4
+627,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,25-08-2016 06:00,0.13
+628,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-11-2016 06:00,1.91
+629,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,15-05-2017 06:00,8.33
+630,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,25-08-2017 06:00,0.5
+631,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,05-11-2017 06:00,2.1
+632,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,10-01-2018 06:00,4.5
+633,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,20-05-2018 06:00,8.36
+634,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,20-08-2018 00:00,0.5
+635,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,10-01-2019 06:00,5.9
+636,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,20-05-2019 06:00,10.29
+637,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,20-08-2019 06:00,0.1
+638,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,10-11-2019 06:00,1.58
+639,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,10-01-2020 00:00,3.5
+640,Umarkui (Hathpada),CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Umarkui (Hathpada),-,-,-,-,-,-,20.26388889,73.07361111,,30-11-2020 00:00,2.8
+641,Waghchipa,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Waghchipa,-,-,-,-,-,-,20.30972222,73.00972222,,15-05-2017 06:00,5.02
+642,Waghchipa,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Waghchipa,-,-,-,-,-,-,20.30972222,73.00972222,,25-08-2017 06:00,1.2
+643,Waghchipa,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Waghchipa,-,-,-,-,-,-,20.30972222,73.00972222,,05-11-2017 06:00,6.95
+644,Waghchipa,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Waghchipa,-,-,-,-,-,-,20.30972222,73.00972222,,10-01-2018 06:00,4.35
+645,Waghchipa,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Waghchipa,-,-,-,-,-,-,20.30972222,73.00972222,,17-05-2018 06:00,6.93
+646,Waghchipa,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Waghchipa,-,-,-,-,-,-,20.30972222,73.00972222,,20-08-2018 00:00,1.6
+647,Waghchipa,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Waghchipa,-,-,-,-,-,-,20.30972222,73.00972222,,10-01-2019 06:00,4.6
+648,Waghchipa,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Waghchipa,-,-,-,-,-,-,20.30972222,73.00972222,,20-05-2019 06:00,5.9
+649,Waghchipa,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Waghchipa,-,-,-,-,-,-,20.30972222,73.00972222,,20-08-2019 06:00,1.1
+650,Waghchipa,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Waghchipa,-,-,-,-,-,-,20.30972222,73.00972222,,10-11-2019 06:00,1.8
+651,Waghchipa,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Waghchipa,-,-,-,-,-,-,20.30972222,73.00972222,,10-01-2020 00:00,3.57
+652,Waghchipa,CGWB,38,Dadra And Nagar Haveli,465,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Dadra And Nagar Haveli,Waghchipa,-,-,-,-,-,-,20.30972222,73.00972222,,30-11-2020 00:00,3.32
